@@ -1,0 +1,261 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/lead-trader.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/account-admin.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../management/location-marketplace.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <div class="accordion" id="leadTraderMenu">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingBuyVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseBuyVehicles" aria-expanded="true" aria-controls="collapseBuyVehicles">
+              <img src="../../assets/images/buy-cars-white.png" alt="Buy Vehicles"> <span>Buy Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseBuyVehicles" class="accordion-collapse collapse show" aria-labelledby="headingBuyVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu">
+                <li>
+                  <a href="../marketplace/marketplace.html">
+                    <img src="../../assets/images/side-menu/marketplace.svg" alt="">
+                    <span>Marketplace</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-purchases/pending-purchase-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offer-sent/offer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Offers Sent</span>
+                    <span class="count blue-count">11</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-received/counteroffer-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Counters Received</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../purchased-vehicles/purchase-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Purchased Vehicles</span>
+                    <span class="count blue-count">52</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingSellVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseSellVehicles" aria-expanded="true" aria-controls="collapseSellVehicles">
+              <img src="../../assets/images/sell-cars-white.png" alt="Sell Vehicles"> <span>Sell Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseSellVehicles" class="accordion-collapse collapse show" aria-labelledby="headingSellVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu2">
+                <li>
+                  <a href="../active-listing/active-listings-home.html">
+                    <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+                    <span>Active Listings</span>
+                    <span class="count blue-count">12</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-sales/pending-sales-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offers-received/offers-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Offers Received</span>
+                    <span class="count">9</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-sent/counteroffer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Counters Sent</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../sold-vehicles/sold-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Sold Vehicles</span>
+                    <span class="count blue-count">83</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../draft/draft-home.html">
+                    <img src="../../assets/images/side-menu/cars-white.svg" alt="">
+                    <span>Draft</span>
+                    <span class="count blue-count">9</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingManagement">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseManagement" aria-expanded="true" aria-controls="collapseManagement">
+              <img src="../../assets/images/management-white.png" alt="Management"> <span>Management</span>
+            </button>
+          </h2>
+          <div id="collapseManagement" class="accordion-collapse collapse show" aria-labelledby="headingManagement">
+            <div class="accordion-body">
+              <ul class="sidebar-menu">
+                <li>
+                  <a href="../approvals/approvals.html">
+                    <img src="../../assets/images/side-menu/approval.svg" alt="">
+                    <span>Approvals</span>
+                    <span class="count">3</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../settings/setting.html">
+                    <img src="../../assets/images/side-menu/settings.svg" alt="">
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+
+
+
+  <main class="dashboard-main market-data">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Seller Centric</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0"> James Johnson </h5>
+            <a href=" $1 " class="notification notification-trigger"><img src="../../assets/images/notification.svg" alt="notification">
+              <div class="notification-popup notification-green">
+                <div class="notification-card">
+                  <button class="btn-close"></button>
+                  <div class="notification-title">
+                    Vehicle Sold!
+                  </div>
+                  <div class="notification-desc">
+                    <strong>Make, Model</strong> - you have successfully sold this vehicle.
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<div class="bg-white min-vh-100 px-3 px-md-4 py-20 d-flex flex-column  login-form">
+            <div class=" d-flex justify-content-between w-100">
+              <span></span>
+              <div class="logo">
+                    <img src="../../assets/images/motor-space-blue-logo.png" class="img-fluid" alt="logo">
+                </div>
+            </div>
+
+            <div class="login-form-box">
+                <form action=" method="get" class="pt-30 h-100 d-flex flex-column justify-content-between">
+                    <div class="flex-grow-1 d-flex align-items-center justify-content-center">
+                        <div class="w-100 otp-card d-flex align-items-center justify-content-center flex-column" style="max-width: 540px;">
+                            <h1 class="signup-title mb-4 text-center pt-10 pb-10">Start listing vehicles <span class="text-orange">now</span> </h1>
+                            <div class="d-flex align-items-center">
+                                <img src="../../assets/images/orange-car.png" class="img-fluid text-center" alt="Car">
+                                <img src="../../assets/images/orange-car.png" class="img-fluid text-center" alt="Car">
+                                <img src="../../assets/images/orange-car.png" class="img-fluid text-center" alt="Car">
+                                <img src="../../assets/images/orange-car.png" class="img-fluid text-center" alt="Car">
+                            </div>
+                            <button type="submit" class="btn-lg btn-primary  mt-30 min-w-150">Let's go!</button>
+                        </div>
+                    </div>
+                    <div class="text-center mb-5">
+                        <p class="text-20 fw-medium text-primary text-center pt-0">Want to do this later? </p>
+                        <button type="submit" class="btn-lg btn-white mt-10">Skip for Now</button>
+                    </div>
+                </form>
+            </div>
+
+          </div>
+
+
+  <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  
+
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

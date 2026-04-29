@@ -1,0 +1,561 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Live Offers Popup</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body">
+    <div class="container-fluid p-0 admin-page">
+        <div class="row g-2">
+
+
+            <div class="col-xl-6">
+                <!-- popup 1 -->
+                <h2>Incoming Offers</h2>
+                <div class="freeze-cms-popup text-center">
+                    <div class="freeze-cms-cont">
+                        <h2 id="freezeCmsUserLabel" class=" fx-800">Incoming Offers</h2>
+                        <p class="fw-medium f-12">
+                            View incoming offers sent by other Motorspace Users.
+                        </p>
+                        <div class="d-flex align-items-center justify-content-center gap-10 mb-15">
+                            <h6 class="text-secondary-light mb-0">submitted by </h6>
+                            <img src="../../assets/images/business-icon-light.jpg" alt="user" class="img-fluid rounded-1 h-w-14">
+                            <h6 class=" mb-0 fw-medium">Business Name Here</h6>
+                        </div>
+
+                        <!-- Listing Price -->
+                        <div class="bg-lightblue text-blue popup-price-badge mw-100 my-2">
+                            <span>Incoming Offer:</span>
+                            <span>£15,200</span>
+                        </div>
+                        <div class="freeze-popup-actions mt-20 mt-2 d-flex gap-10">
+                            <button type="button" class="btn freeze-cancel-btn w-50 text-red " data-bs-dismiss="modal">Decline</button>
+                            <button type="button" class="btn freeze-submit-btn w-50 text-blue " id="freezeCmsUserConfirm">Counter</button>
+                            <button type="button" class="btn freeze-submit-btn w-50 text-green " id="freezeCmsUserConfirm55">Accept Offer</button>
+                        </div>
+                        <p class="fw-medium text-secondary m-2">2h 25m remaining</p>
+                        <div class="d-flex align-items-center justify-content-center gap-10 mb-15 mt-30 pt-20">
+                            <h6 class="text-secondary-light mb-0">submitted by </h6>
+                            <img src="../../assets/images/business-icon-light.jpg" alt="user" class="img-fluid rounded-1 h-w-14">
+                            <h6 class=" mb-0 fw-medium">Business Name Here</h6>
+                        </div>
+                        <!-- Listing Price -->
+                        <div class="bg-lightblue text-blue popup-price-badge mw-100 my-2">
+                            <span>Incoming Counteroffer:</span>
+                            <span>£15,350</span>
+                        </div>
+                        <div class="freeze-popup-actions mt-20 mt-2 d-flex gap-10">
+                            <button type="button" class="btn freeze-cancel-btn w-50 text-red " data-bs-dismiss="modal">Decline</button>
+                            <button type="button" class="btn freeze-submit-btn w-50 text-blue " id="freezeCmsUserConfirm2">Counter</button>
+                            <button type="button" class="btn freeze-submit-btn w-50 text-green " id="freezeCmsUserConfirm3">Accept Offer</button>
+                        </div>
+                        <p class="fw-medium text-secondary m-2">2h 48m remaining</p>
+                        <div class="d-flex align-items-center justify-content-center gap-10 mb-15 mt-30 pt-20">
+                            <h6 class="text-secondary-light mb-0">submitted by </h6>
+                            <img src="../../assets/images/business-icon-light.jpg" alt="user" class="img-fluid rounded-1 h-w-14">
+                            <h6 class=" mb-0 fw-medium">Business Name Here</h6>
+                        </div>
+                        <!-- Listing Price -->
+                        <div class="bg-lightblue text-blue popup-price-badge mw-100 my-2">
+                            <span>Incoming Offer:</span>
+                            <span>£15,000</span>
+                        </div>
+                        <div class="freeze-popup-actions mt-20 mt-2 d-flex gap-10">
+                            <button type="button" class="btn freeze-cancel-btn w-50 text-red " data-bs-dismiss="modal">Decline</button>
+                            <button type="button" class="btn freeze-submit-btn w-50 text-blue " id="freezeCmsUserConfirm2e">Counter</button>
+                            <button type="button" class="btn freeze-submit-btn w-50 text-green " id="freezeCmsUserConfirm34">Accept Offer</button>
+                        </div>
+                        <p class="fw-medium text-secondary m-2">3h 36m remaining</p>
+                    </div>
+                    <div class="freeze-popup-actions mt-20 d-flex gap-10">
+                        <button type="button" class="btn freeze-cancel-btn w-50 " data-bs-dismiss="modal">Go Back</button>
+                        <button type="button" class="btn freeze-submit-btn w-50 text-red " id="freezeCmsUserConfirmDeclineAll">Decline All Offers</button>
+                    </div>
+                </div>
+
+                <!-- popup 2 -->
+                <h2 class="text-center mt-20">Accept Offer</h2>
+                <div class="freeze-cms-popup text-center">
+                    <div class="freeze-cms-cont">
+                        <h2 id="freezeCmsUserLabel3" class="text-green fx-800">Accept Offer?</h2>
+                        <p class="fw-medium fs-14">
+                            Do you wish to accept the following offer for this vehicle?
+                        </p>
+                        <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+                        <div class="f-12 text-lightblue">
+                            140kW AMG Line Premium 66.5kWh 5dr Auto
+                        </div>
+                        <div class="active-plate-badge m-2"> AB12 CDE</div>
+
+                        <div class="bg-blue-background popup-price-badge my-2 mt-3">
+                            <span>Listing Price:</span>
+                            <span>£15,550</span>
+                        </div>
+                        <div class="green-badge text-green popup-price-badge my-2">
+                            <span>Accept Offer:</span>
+                            <span>£15,350</span>
+                        </div>
+
+                    </div>
+                    <div class="freeze-popup-actions mt-20 d-flex gap-10">
+                        <button type="button" class="btn freeze-cancel-btn w-50 " data-bs-dismiss="modal">Go Back</button>
+                        <button type="button" class="btn freeze-submit-btn text-green w-50" id="freezeCmsUserConfirmt">Accept Offer</button>
+                    </div>
+                </div>
+
+                <!-- popup 3 -->
+                <h2 class="text-center mt-20">Offer Accepted!</h2>
+                <div class="freeze-cms-popup text-center">
+                    <div class="freeze-cms-cont">
+                        <h2 id="freezeCmsUserLabel4" class="text-green fx-800 fw-bold">Offer Accepted!</h2>
+                        <p class="fw-medium fs-14">
+                            You successfully accepted the offer!
+                        </p>
+                        <h4 class="text-dark fs-5 mx-auto">Mercedes–Benz EQA 250</h4>
+                        <div class=" text-secondary-light text-12">
+                            140kW AMG Line Premium 66.5kWh 5dr Auto
+                        </div>
+                        <div class="active-plate-badge m-2"> AB12 CDE</div>
+                        <div class="green-badge text-green popup-price-badge my-2 mt-3">
+                            <span>Accept Offer:</span>
+                            <span>£15,350</span>
+                        </div>
+                        <p class="freeze-note text-12 pt-20 text-dark ">
+                            <strong>NOTE:</strong> The vehicles seller will be notified about the sale.
+                        </p>
+                    </div>
+                    <div class="freeze-popup-actions mt-20 ">
+                        <button type="button" class="btn freeze-cancel-btn w-100 text-msblue " data-bs-dismiss="modal">Okay</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-6">
+                <!-- popup 4 -->
+                <h2 class="text-center">Submit Counteroffer?</h2>
+                <div class="freeze-cms-popup text-center">
+                    <div class="freeze-cms-cont">
+                        <h2 id="freezeCmsUserLabel5" class=" fx-800">Submit Counteroffer?</h2>
+                        <p class="fw-medium fs-14">
+                            Submit a counteroffer more within your price range!
+                        </p>
+                        <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+                        <div class="f-12 text-lightblue text-12">
+                            140kW AMG Line Premium 66.5kWh 5dr Auto
+                        </div>
+
+                        <div class="active-plate-badge m-2"> AB12 CDE</div>
+                        <div class="bg-lightblue popup-price-badge my-2 mt-3">
+                            <span>Incoming Offer:</span>
+                            <span>£15,350</span>
+                        </div>
+                        <div class="popup-price-badge border my-2 py-1 text-14">
+
+                            <label class="mb-0 fw-semibold me-3 text-nowrap">
+                                Counteroffer:
+                            </label>
+
+                            <input type="text"
+                                class="form-control border-0 shadow-none bg-transparent flex-grow-1">
+                        </div>
+
+
+                        <p class="freeze-note text-12 pt-20 text-dark ">
+                            <strong>NOTE:</strong> The buyer will be notified about the counteroffer, and will be given the
+                            chance to accept, decline, or send another counteroffer.
+                        </p>
+                    </div>
+                    <div class="freeze-popup-actions mt-20 d-flex gap-10">
+                        <button type="button" class="btn freeze-cancel-btn w-50 " data-bs-dismiss="modal">Go Back</button>
+                        <button type="button" class="btn freeze-submit-btn w-50 text-blue fw-bold" id="freezeCmsUserConfirm">Send Counteroffer</button>
+                    </div>
+                </div>
+                <!-- popup 5 -->
+
+                <h2 class="mt-3 text-center">Counteroffer Sent</h2>
+                <div class="freeze-cms-popup text-center">
+                    <div class="freeze-cms-cont">
+                        <h2 id="freezeCmsUserLabel7" class=" fx-800">Counteroffer Sent</h2>
+                        <p class="fw-medium fs-14">
+                            The counteroffer has been successfully submitted
+                        </p>
+                        <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+                        <div class=" text-lightblue text-12 w-100 mx-auto">
+                            140kW AMG Line Premium 66.5kWh 5dr Auto
+                        </div>
+                        <div class="active-plate-badge m-2"> AB12 CDE</div>
+                        <div class="blue-badge popup-price-badge my-2 mt-3">
+                            <span>Decline Offer:</span>
+                            <span>£15,450</span>
+                        </div>
+                        <p class="freeze-note text-12 pt-20 text-dark ">
+                            <strong>NOTE:</strong> The vehicles seller will be notified about the submitted counteroffer.
+                        </p>
+
+
+                    </div>
+                    <div class="freeze-popup-actions mt-20 ">
+                        <button type="button" class="btn freeze-cancel-btn w-100 text-msblue " data-bs-dismiss="modal">OKay</button>
+                    </div>
+                </div>
+
+                <!-- popup 6 -->
+                <h2 class="mt-3 text-center">Decline Offer?</h2>
+                <div class="freeze-cms-popup text-center">
+                    <div class="freeze-cms-cont">
+                        <h2 id="freezeCmsUserLabel45" class="text-red fx-800">Decline Offer?</h2>
+                        <p class="fw-medium fs-14">
+                            The counteroffer has been successfully submitted
+                        </p>
+                        <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+                        <div class="text-12 text-secondary-light">
+                            140kW AMG Line Premium 66.5kWh 5dr Auto
+                        </div>
+                        <div class="active-plate-badge m-2"> AB12 CDE</div>
+
+                        <div class="bg-lightblue popup-price-badge my-2 mt-3">
+                            <span>Listing Price:</span>
+                            <span>£15,550</span>
+                        </div>
+                        <div class="red-badge text-red popup-price-badge my-2">
+                            <span>Decline Offer:</span>
+                            <span>£15,000</span>
+                        </div>
+
+
+                    </div>
+                    <div class="freeze-popup-actions mt-20 d-flex gap-10">
+                        <button type="button" class="btn freeze-cancel-btn w-50 " data-bs-dismiss="modal">Go Back</button>
+                        <button type="button" class="btn freeze-submit-btn w-50 text-red " id="freezeCmsUserConfirm">Decline Offer</button>
+                    </div>
+                </div>
+
+                <!-- popup 7 -->
+                <h2 class="mt-3 text-center">Offer Declined</h2>
+                <div class="freeze-cms-popup text-center">
+                    <div class="freeze-cms-cont">
+                        <h2 id="freezeCmsUserLabel56" class="text-red fx-800">Offer Declined</h2>
+                        <p class="fw-medium fs-14">
+                            The offer has been successfully declined.
+                        </p>
+                        <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+                        <div class="text-12 text-secondary-light">
+                            140kW AMG Line Premium 66.5kWh 5dr Auto
+                        </div>
+                        <div class="active-plate-badge m-2"> AB12 CDE</div>
+                        <div class="red-badge text-red popup-price-badge my-2 mt-3">
+                            <span>Declined Offer:</span>
+                            <span>£15,000</span>
+                        </div>
+                        <p class="freeze-note text-12 pt-20 text-dark ">
+                            <strong>NOTE:</strong> The vehicles seller will be notified about the declined offer.
+                        </p>
+                    </div>
+                    <div class="freeze-popup-actions mt-20 ">
+                        <button type="button" class="btn freeze-cancel-btn w-100 text-msblue " data-bs-dismiss="modal">OK</button>
+                    </div>
+                </div>
+
+                <!-- popup 8 -->
+                <h2 class="mt-3 text-center">Decline All Offers?</h2>
+                <div class="freeze-cms-popup text-center">
+                    <div class="freeze-cms-cont">
+                        <h2 id="freezeCmsUserLabel" class="text-red fx-800">Decline All Offers?</h2>
+                        <p class="fw-medium fs-14">
+                            Do you wish to decline all offers <br>
+
+                            received for this listing?
+                        </p>
+                        <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+                        <div class="text-12 text-secondary-light">
+                            140kW AMG Line Premium 66.5kWh 5dr Auto
+                        </div>
+                        <div class="active-plate-badge m-2"> AB12 CDE</div>
+
+                        <p class="freeze-note text-12 pt-20 text-dark ">
+                            <strong>NOTE:</strong> This action CANNOT be reversed.
+                        </p>
+                    </div>
+                    <div class="freeze-popup-actions mt-20 d-flex gap-10">
+                        <button type="button" class="btn freeze-cancel-btn w-50 " data-bs-dismiss="modal">Go Back</button>
+                        <button type="button" class="btn freeze-submit-btn w-50 text-red " id="freezeCmsUserConfirm4">Decline All</button>
+                    </div>
+
+                </div>
+
+                <!-- popup 9 -->
+                <h2 class="mt-3 text-center">All Offers Declined</h2>
+                <div class="freeze-cms-popup text-center">
+                    <div class="freeze-cms-cont">
+                        <h2 id="freezeCmsUserLabeld" class="text-red fx-800 fw-bold">All Offers Declined</h2>
+                        <p class="fw-medium fs-14">
+                            You have successfully declined all
+                            <br>
+                            incoming offers for this listing
+                        </p>
+                        <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+                        <div class="text-12 text-secondary-light">
+                            140kW AMG Line Premium 66.5kWh 5dr Auto
+                        </div>
+                        <div class="active-plate-badge m-2"> AB12 CDE</div>
+                    </div>
+                    <div class="freeze-popup-actions mt-20 ">
+                        <button type="button" class="btn freeze-cancel-btn w-100 text-msblue " data-bs-dismiss="modal">OK</button>
+                    </div>
+                </div>
+
+                <!-- popup 10 -->
+                <h2 class="mt-3 text-center">Purchase Request</h2>
+                <div class="freeze-cms-popup text-center">
+                    <div class="freeze-cms-cont">
+                        <h2 id="freezeCmsUserLabelcd" class="text-green fx-800">Purchase Request</h2>
+                        <p class="fw-medium fs-14">
+                            Do you wish to approve the request to purchase this vehicle?
+                        </p>
+                        <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+                        <div class="text-12 text-secondary-light">
+                            140kW AMG Line Premium 66.5kWh 5dr Auto
+                        </div>
+                        <div class="active-plate-badge m-2"> AB12 CDE</div>
+                        <div class="fs-14 pt-2 pb-2  incoming-offers w-100 ">
+                            <div class="d-flex align-items-center justify-content-center gap-10">
+                                <h6 class="text-secondary-light mb-0">submitted by </h6>
+                                <img src="../../assets/images/business-icon-light.jpg" alt="user" class="img-fluid rounded-1 h-w-14">
+                                <h6 class=" mb-0 fw-medium">Business Name Here</h6>
+                            </div>
+                        </div>
+                        <div class="green-badge text-green popup-price-badge my-2 mt-3">
+                            <span>Purchase Request:</span>
+                            <span>£15,550</span>
+                        </div>
+                    </div>
+
+                    <div class="freeze-popup-actions mt-20 d-flex gap-10">
+                        <button type="button" class="btn freeze-cancel-btn w-50 " data-bs-dismiss="modal">Go Back</button>
+                        <button type="button" class="btn freeze-cancel-btn w-50 text-red" data-bs-dismiss="modal">Decline</button>
+                        <button type="button" class="btn freeze-submit-btn text-green w-50 " id="freezeCmsUserConfirm">Approve Purchase</button>
+                    </div>
+                </div>
+
+                <!-- popup 11 -->
+                <h2 class="mt-3 text-center">Purchase Approved!</h2>
+                <div class="freeze-cms-popup text-center">
+                    <div class="freeze-cms-cont">
+                        <h2 id="freezeCmsUserLabeldt" class="text-green fx-800">Purchase Approved!</h2>
+                        <p class="fw-medium fs-14">
+                            You successfully approved this purchase request!
+                        </p>
+                        <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+                        <div class="text-12 text-secondary-light">
+                            140kW AMG Line Premium 66.5kWh 5dr Auto
+                        </div>
+
+                        <div class="active-plate-badge m-2"> AB12 CDE</div>
+
+
+                        <div class="col-md-8 mx-auto mt-2 mb-4">
+                            <div class="green-badge text-green popup-price-badge my-2">
+                                <span>Purchase Request:</span>
+                                <span>£15,550</span>
+                            </div>
+                        </div>
+                        <p class="freeze-note text-12 pt-20 text-dark ">
+                            <strong>NOTE:</strong> The vehicles seller will be notified about the sale.
+                        </p>
+                    </div>
+                    <div class="freeze-popup-actions mt-20 ">
+                        <button type="button" class="btn freeze-cancel-btn w-100 text-msblue " data-bs-dismiss="modal">Okay</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,953 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/lead-trader.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/account-admin.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+
+</head>
+
+<body>
+<aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../management/location-marketplace.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <div class="accordion" id="leadTraderMenu">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingBuyVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseBuyVehicles" aria-expanded="true" aria-controls="collapseBuyVehicles">
+              <img src="../../assets/images/buy-cars-white.png" alt="Buy Vehicles"> <span>Buy Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseBuyVehicles" class="accordion-collapse collapse show" aria-labelledby="headingBuyVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu">
+                <li>
+                  <a href="../marketplace/marketplace.html">
+                    <img src="../../assets/images/side-menu/marketplace.svg" alt="">
+                    <span>Marketplace</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-purchases/pending-purchase-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offer-sent/offer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Offers Sent</span>
+                    <span class="count blue-count">11</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-received/counteroffer-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Counters Received</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../purchased-vehicles/purchase-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Purchased Vehicles</span>
+                    <span class="count blue-count">52</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingSellVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseSellVehicles" aria-expanded="true" aria-controls="collapseSellVehicles">
+              <img src="../../assets/images/sell-cars-white.png" alt="Sell Vehicles"> <span>Sell Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseSellVehicles" class="accordion-collapse collapse show" aria-labelledby="headingSellVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu2">
+                <li>
+                  <a href="../active-listing/active-listings-home.html">
+                    <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+                    <span>Active Listings</span>
+                    <span class="count blue-count">12</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-sales/pending-sales-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offers-received/offers-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Offers Received</span>
+                    <span class="count">9</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-sent/counteroffer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Counters Sent</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../sold-vehicles/sold-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Sold Vehicles</span>
+                    <span class="count blue-count">83</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../draft/draft-home.html">
+                    <img src="../../assets/images/side-menu/cars-white.svg" alt="">
+                    <span>Draft</span>
+                    <span class="count blue-count">9</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingManagement">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseManagement" aria-expanded="true" aria-controls="collapseManagement">
+              <img src="../../assets/images/management-white.png" alt="Management"> <span>Management</span>
+            </button>
+          </h2>
+          <div id="collapseManagement" class="accordion-collapse collapse show" aria-labelledby="headingManagement">
+            <div class="accordion-body">
+              <ul class="sidebar-menu">
+                <li>
+                  <a href="../approvals/approvals.html">
+                    <img src="../../assets/images/side-menu/approval.svg" alt="">
+                    <span>Approvals</span>
+                    <span class="count">3</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../settings/setting.html">
+                    <img src="../../assets/images/side-menu/settings.svg" alt="">
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+  <main class="dashboard-main market-data">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Setting</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0"> James Johnson </h5>
+            <a href=" $1 " class="notification notification-trigger"><img src="../../assets/images/notification.svg" alt="notification">
+              <div class="notification-popup notification-green">
+                <div class="notification-card">
+                  <button class="btn-close"></button>
+                  <div class="notification-title">
+                    Vehicle Sold!
+                  </div>
+                  <div class="notification-desc">
+                    <strong>Make, Model</strong> - you have successfully sold this vehicle.
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<style>
+  #setTimescaleBox .flatpickr-calendar.inline {
+    display: block;
+    position: relative;
+    top: 0;
+    width: 100%;
+    min-width: 100%;
+    background: #eef3fb;
+    border-radius: 26px;
+    box-shadow: none;
+    margin: 0 auto;
+    padding: 8px 10px 12px;
+  }
+
+  #setTimescaleBox span.flatpickr-weekday {
+    color: #0137A1;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: none;
+  }
+
+  #setTimescaleBox .timescale-calendar-card {
+    background: #eef3fb !important;
+    border-color: transparent !important;
+    border-radius: 26px !important;
+  }
+
+  #setTimescaleBox .flatpickr-months {
+    align-items: center;
+    margin-bottom: 8px;
+  }
+
+  #setTimescaleBox .flatpickr-months .flatpickr-month {
+    color: #0137A1;
+    font-size: 18px;
+    font-weight: 700;
+    height: 42px;
+  }
+
+  #setTimescaleBox .flatpickr-current-month {
+    color: #0137A1;
+    font-size: 18px;
+    font-weight: 700;
+    padding-top: 10px;
+  }
+
+  #setTimescaleBox .flatpickr-current-month .cur-month,
+  #setTimescaleBox .flatpickr-current-month input.cur-year {
+    color: #0137A1;
+    font-weight: 700;
+  }
+
+  #setTimescaleBox .flatpickr-current-month input.cur-year,
+  #setTimescaleBox .flatpickr-monthDropdown-months {
+    pointer-events: none;
+  }
+
+  #setTimescaleBox .flatpickr-months .flatpickr-prev-month,
+  #setTimescaleBox .flatpickr-months .flatpickr-next-month {
+    top: 7px;
+    padding: 8px;
+    color: #0137A1;
+  }
+
+  #setTimescaleBox .flatpickr-months .flatpickr-prev-month:hover,
+  #setTimescaleBox .flatpickr-months .flatpickr-next-month:hover {
+    color: #0137A1;
+  }
+
+  #setTimescaleBox .flatpickr-months .flatpickr-prev-month svg,
+  #setTimescaleBox .flatpickr-months .flatpickr-next-month svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+  }
+
+  #setTimescaleBox .flatpickr-weekdays,
+  #setTimescaleBox .flatpickr-days,
+  #setTimescaleBox .dayContainer,
+  #setTimescaleBox .flatpickr-rContainer {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  #setTimescaleBox .flatpickr-days {
+    overflow: visible;
+  }
+
+  #setTimescaleBox .dayContainer {
+    gap:0;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #setTimescaleBox .flatpickr-day {
+    color: #000000;
+    font-size: 10px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: none;
+    height: 46px;
+    line-height: 46px;
+    border-radius: 0;
+    width: 100%;
+    border: none;
+  }
+
+  #setTimescaleBox .flatpickr-day-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    line-height: 1;
+    pointer-events: none;
+    border-radius: 100%;
+    background: transparent;
+    color: inherit;
+    transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  #setTimescaleBox .flatpickr-day.flatpickr-disabled,
+  #setTimescaleBox .flatpickr-day.flatpickr-disabled:hover,
+  #setTimescaleBox .flatpickr-day.prevMonthDay,
+  #setTimescaleBox .flatpickr-day.nextMonthDay {
+    color: #000000;
+    opacity: 1;
+  }
+
+  #setTimescaleBox .flatpickr-day:hover,
+  #setTimescaleBox .flatpickr-day:focus {
+    background: transparent;
+    border-color: transparent;
+  }
+
+  #setTimescaleBox .flatpickr-day:hover .flatpickr-day-text,
+  #setTimescaleBox .flatpickr-day:focus .flatpickr-day-text {
+    background: rgba(133, 169, 243, 0.25);
+  }
+
+  #setTimescaleBox .flatpickr-day.inRange,
+  #setTimescaleBox .flatpickr-day.prevMonthDay.inRange,
+  #setTimescaleBox .flatpickr-day.nextMonthDay.inRange {
+    background: transparent;
+    border-color: #84A9F3;
+    box-shadow: none;
+    color: #ffffff;
+  }
+  #setTimescaleBox .flatpickr-day .flatpickr-day-text{position: relative;}
+  #setTimescaleBox .flatpickr-day.inRange .flatpickr-day-text::before,
+  #setTimescaleBox .flatpickr-day.prevMonthDay.inRange .flatpickr-day-text::before,
+  #setTimescaleBox .flatpickr-day.nextMonthDay.inRange .flatpickr-day-text::before {
+    background: #84A9F3;
+    color: #ffffff;
+    border-radius: 0;
+    box-shadow: -30px 0 0 #84A9F3, 28px 0 0 #84A9F3;
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+  }
+
+  #setTimescaleBox .flatpickr-day.startRange,
+  #setTimescaleBox .flatpickr-day.endRange,
+  #setTimescaleBox .flatpickr-day.selected,
+  #setTimescaleBox .flatpickr-day.startRange:hover,
+  #setTimescaleBox .flatpickr-day.endRange:hover,
+  #setTimescaleBox .flatpickr-day.selected:hover {
+    background: transparent;
+    border-color: #0137A1;
+    color: #ffffff;
+    box-shadow: none;
+  }
+
+  #setTimescaleBox .flatpickr-day.startRange .flatpickr-day-text,
+  #setTimescaleBox .flatpickr-day.endRange .flatpickr-day-text,
+  #setTimescaleBox .flatpickr-day.selected .flatpickr-day-text,
+  #setTimescaleBox .flatpickr-day.startRange:hover .flatpickr-day-text,
+  #setTimescaleBox .flatpickr-day.endRange:hover .flatpickr-day-text,
+  #setTimescaleBox .flatpickr-day.selected:hover .flatpickr-day-text {
+    background: #0137A1;
+    color: #ffffff;
+    box-shadow: none;
+  }
+
+  #setTimescaleBox .flatpickr-day.startRange {
+    border-radius: 999px;
+    z-index: 99;
+  }
+
+  #setTimescaleBox .flatpickr-day.startRange .flatpickr-day-text {
+    border-radius: 999px;
+  }
+
+  #setTimescaleBox .flatpickr-day.endRange {
+    border-radius: 999px;
+    z-index: 99;
+  }
+
+  #setTimescaleBox .flatpickr-day.endRange .flatpickr-day-text {
+    border-radius: 999px;
+  }
+
+  #setTimescaleBox .flatpickr-day.startRange.endRange,
+  #setTimescaleBox .flatpickr-day.selected.startRange.endRange {
+    border-radius: 999px;
+  }
+
+  #setTimescaleBox .flatpickr-day.startRange+.endRange:not(:nth-child(7n + 1)) {
+    box-shadow: none;
+  }
+
+  #setTimescaleBox .flatpickr-day.startRange+.endRange:not(:nth-child(7n + 1)) .flatpickr-day-text {
+    box-shadow: -30px 0 0 #84A9F3;
+  }
+
+  #setTimescaleBox .flatpickr-day.today {
+    border-color: transparent;
+  }
+  .promotion-top-active-box {
+    position: fixed;
+    z-index: 9;
+    left: 44%;
+    max-width: 520px;
+    top: 30px;
+}
+</style>
+<div class="col-md-5 promotion-top-active-box"  style="z-index: 9;">
+<div class="d-flex flex-wrap align-items-center promotion-top-active w-100">
+<button type="button" class="btn btn-green w-80 mx-auto">
+<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+<path d="M0 15.1579V12.5053C0 11.9684 0.138316 11.4752 0.414947 11.0255C0.691579 10.5758 1.05853 10.2322 1.51579 9.99474C2.49474 9.50526 3.48947 9.13832 4.5 8.89389C5.51053 8.64947 6.53684 8.52695 7.57895 8.52632C7.89474 8.52632 8.21053 8.53832 8.52632 8.56232C8.84211 8.58632 9.1579 8.62168 9.47368 8.66842C9.41053 9.58421 9.57632 10.4488 9.97105 11.2623C10.3658 12.0758 10.9421 12.7427 11.7 13.2632V15.1579H0ZM15.1579 18L13.7368 16.5789V12.1737C13.0421 11.9684 12.4737 11.5778 12.0316 11.0018C11.5895 10.4258 11.3684 9.75853 11.3684 9C11.3684 8.08421 11.6921 7.30263 12.3395 6.65526C12.9868 6.00789 13.7684 5.68421 14.6842 5.68421C15.6 5.68421 16.3816 6.00789 17.0289 6.65526C17.6763 7.30263 18 8.08421 18 9C18 9.71053 17.7985 10.3421 17.3956 10.8947C16.9926 11.4474 16.4836 11.8421 15.8684 12.0789L17.0526 13.2632L15.6316 14.6842L17.0526 16.1053L15.1579 18ZM7.57895 7.57895C6.53684 7.57895 5.64474 7.20789 4.90263 6.46579C4.16053 5.72368 3.78947 4.83158 3.78947 3.78947C3.78947 2.74737 4.16053 1.85526 4.90263 1.11316C5.64474 0.371053 6.53684 0 7.57895 0C8.62105 0 9.51316 0.371053 10.2553 1.11316C10.9974 1.85526 11.3684 2.74737 11.3684 3.78947C11.3684 4.83158 10.9974 5.72368 10.2553 6.46579C9.51316 7.20789 8.62105 7.57895 7.57895 7.57895ZM14.6842 9.47368C14.9526 9.47368 15.1778 9.38274 15.3597 9.20084C15.5416 9.01895 15.6322 8.79411 15.6316 8.52632C15.6309 8.25853 15.54 8.03368 15.3587 7.85179C15.1775 7.6699 14.9526 7.57895 14.6842 7.57895C14.4158 7.57895 14.1909 7.6699 14.0097 7.85179C13.8284 8.03368 13.7375 8.25853 13.7368 8.52632C13.7362 8.79411 13.8272 9.01926 14.0097 9.20179C14.1922 9.38432 14.4171 9.47495 14.6842 9.47368Z" fill="white"></path>
+</svg>
+                Account Access <span class="pro-active">ACTIVE</span>
+</button>
+</div>
+</div>
+<div class="dashboard-main-body">
+  <div class="container-fluid p-0">
+    <div class="row">
+      <div class="col-xxl-6 col-xl-10">
+        <div class="accordion d-flex flex-column gap-10" id="settingsAccordion">
+          <!-- Edit Profile -->
+          <div class="accordion-item border-0 shadow-sm rounded-4 bg-white">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed bg-white rounded-10 py-10 px-20" type="button"
+                data-bs-toggle="collapse" data-bs-target="#org">
+                <div class="d-flex flex-column text-start">
+                  <span class="fw-semibold text-18 text-primary-700">
+                    Edit Profile
+                  </span>
+
+                  <span class="text-ms-click text-10 mt-2">
+                    Update your profile details.
+                  </span>
+                </div>
+              </button>
+            </h2>
+
+            <div id="org" class="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
+              <div class="accordion-body border-top">
+                <div class="mt-20">
+                  <div class="card p-1">
+                    <form action=" method="get">
+                      <div class="row align-items-start text-primary-700 g-4">
+                        <!-- LEFT SIDE -->
+                        <div class="col-md-6 mt-0 pr-20">
+
+                          <!-- First Name -->
+                          <div class="d-flex mb-3">
+                            <label class="form-label fw-semibold text-12 text-nowrap w-50 text-dark">
+                              First Name
+                            </label>
+                            <input type="text" class="form-control border-primary-subtle text-10 w-50 p-1"
+                              placeholder="John" />
+                          </div>
+
+                          <!-- Last Name -->
+                          <div class="d-flex mb-3">
+                            <label class="form-label fw-semibold text-12 text-nowrap w-50 text-dark">
+                              Last Name
+                            </label>
+                            <input type="text" class="form-control border-primary-subtle text-10 w-50 p-1"
+                              placeholder="Smith" />
+                          </div>
+
+                          <!-- Email Address -->
+                          <div class="d-flex mb-3">
+                            <label class="form-label fw-semibold text-12 text-nowrap w-50 text-dark">
+                              Email Address
+                            </label>
+                            <input type="email" class="form-control border-primary-subtle text-10 w-50 p-1"
+                              placeholder="john@kangarouk.com" />
+                          </div>
+
+                          <!-- Phone Number -->
+                          <div class="d-flex mb-3">
+                            <label class="form-label fw-semibold text-12 text-nowrap w-50 text-dark">
+                              Phone Number
+                            </label>
+                            <input type="text" class="form-control border-primary-subtle text-10 w-50 p-1"
+                              placeholder="07123456789" />
+                          </div>
+
+                        </div>
+                        <!-- RIGHT SIDE -->
+                        <div class="col-md-6 mt-0 pl-20">
+
+                          <!-- Reset Password Title -->
+                          <div class="d-flex mb-3">
+                            <label class="form-label fw-bold text-nowrap text-12 text-dark">
+                              Reset Password
+                            </label>
+                          </div>
+
+                          <!-- Current Password -->
+                          <div class="d-flex mb-3">
+                            <label class="form-label fw-semibold text-12 text-nowrap w-50 text-dark">
+                              Current Password
+                            </label>
+                            <input type="password" class="form-control border-primary-subtle text-10 w-50 p-1"
+                              placeholder="07123456789" />
+                          </div>
+
+                          <!-- New Password -->
+                          <div class="d-flex mb-3">
+                            <label class="form-label fw-semibold text-12 text-nowrap w-50 text-dark">
+                              New Password
+                            </label>
+                            <input type="password" class="form-control border-primary-subtle text-10 w-50 p-1"
+                              placeholder="07123456789" />
+                          </div>
+
+                          <!-- Confirm Password -->
+                          <div class="d-flex mb-3">
+                            <label class="form-label fw-semibold text-12 text-nowrap w-50 text-dark">
+                              Confirm Password
+                            </label>
+                            <input type="password" class="form-control border-primary-subtle text-10 w-50 p-1"
+                              placeholder="07123456789" />
+                          </div>
+
+                        </div>
+
+                      </div>
+
+                      <!-- Buttons -->
+                      <div class="d-flex justify-content-between mt-4">
+                        <button type="button" class="btn btn-red">
+                          Delete Account
+                        </button>
+
+                        <button type="submit" class="btn btn-primary px-4">
+                          Save Changes
+                        </button>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Account Access -->
+          <div class="accordion-item border-0 shadow-sm rounded-4 bg-white">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed bg-white rounded-10 py-10 px-20" type="button"
+                data-bs-toggle="collapse" data-bs-target="#communications">
+                <div class="d-flex flex-column text-start">
+                  <span class="fw-semibold text-18 text-primary-700">
+                    Account Access
+                  </span>
+
+                  <span class="text-ms-click text-10 mt-2">
+                    Give an Account Admin complete access to your account whilst you're away.
+                  </span>
+                </div>
+              </button>
+            </h2>
+
+            <div id="communications" class="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
+              <div class="accordion-body border-top">
+                <div class="my-1">
+                  <div class="card p-1">
+                    <form action=" method="get">
+                      <h6 class="fw-semibold text-primary text-14 mb-2">
+                        Planned absence? Cover yourself.
+                      </h6>
+                      <p class="text-12 text-light-gray mb-15 fw-medium">
+                        Give an Account Admin complete access to your account and trades to make sure you do not
+                        miss out on any deals whilst you are away. Do not worry, you will still have access.
+                      </p>
+
+                      <div class="row g-3 align-items-center mb-30 w-75">
+                        <div class="col-md-3">
+                          <label class="form-label fw-semibold text-12 mb-0 text-dark">Account Admin</label>
+                        </div>
+                        <div class="col-md-5">
+                          <select class="form-select border-primary-subtle text-10">
+                            <option selected disabled>Select...</option>
+                            <option>Admin 1</option>
+                            <option>Admin 2</option>
+                          </select>
+                        </div>
+                      </div>
+
+                      <h6 class="fw-semibold text-primary text-14 mb-2">How long for?</h6>
+                      <p class=" text-12 text-light-gray mb-15 fw-medium">
+                        How long will you allow access to your account for? Set a start and end date, or manually
+                        toggle access yourself.
+                      </p>
+
+                      <div class="row g-3 align-items-center mb-20 w-75">
+                        <div class="col-md-3">
+                          <label class="form-label fw-semibold text-12 mb-0 text-dark">Set Time</label>
+                        </div>
+                        <div class="col-md-5">
+                          <select class="form-select border-primary-subtle text-10" id="setTimeSelect">
+                            <option value=" selected>Manual Toggle / Set Timescale</option>
+                            <option value="manual">Manual Toggle</option>
+                            <option value="timescale">Set Timescale</option>
+                          </select>
+                        </div>
+                      </div>
+
+                      <div class="mb-20 w-75 d-none" id="setTimescaleBox" style="max-width: 350px;">
+                        <div class="d-flex align-items-center justify-content-between gap-3 mb-8">
+                          <span class="fw-semibold text-12 text-dark">Set Timescale</span>
+                          <small class="text-primary text-10 fw-semibold text-end" id="timescaleSelectedLabel">
+                            Select start and end date
+                          </small>
+                        </div>
+
+                        <div class="timescale-calendar-card border rounded-4 p-15 bg-primary-50">
+                          <div id="timescaleCalendar"></div>
+                          <input type="text" id="timescaleRangeInput" class="d-none" />
+                          <div class="text-10 text-primary-700 mt-2 d-none" id="timescaleRangeValue">
+                            Select start and end date
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="form-check mb-3 custom-option">
+                        <div class="d-flex gap-10" style="max-width: 280px;">
+                          <input class="form-check-input radio-check mt-2" type="radio"
+                            name="derivative" id="opt1" checked />
+                          <label class="form-check-label text-10 fw-medium ps-1" for="opt1">
+                            By ticking this box, you confirm that you’ve read and
+                            agreed to the Motorspace Terms & Conditions
+                          </label>
+                        </div>
+                        <a href="#" class="text-primary text-10-primary fw-semibold ps-4 ">Click for Full T&Cs
+                        </a>
+                      </div>
+                      <div class="text-end mt-0">
+                        <button type="submit" class="btn btn-green px-4">
+                          Activate
+                        </button>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQs -->
+          <div class="accordion-item border-0 shadow-sm rounded-4 bg-white">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed bg-white rounded-10 py-10 px-20" type="button"
+                data-bs-toggle="collapse" data-bs-target="#billing">
+                <div class="d-flex flex-column text-start">
+                  <span class="fw-semibold text-18 text-primary-700">
+                    FAQs
+                  </span>
+
+                  <span class="text-ms-click text-10 mt-2">
+                    Answers to frequently asked questions.
+                  </span>
+                </div>
+              </button>
+            </h2>
+
+            <div id="billing" class="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
+              <div class="accordion-body border-top">
+                <div class="my-1">
+                  <div class="card p-1">
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Terms & Conditions -->
+          <div class="accordion-item border-0 shadow-sm rounded-4 bg-white">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed bg-white rounded-10 py-10 px-20" type="button"
+                data-bs-toggle="collapse" data-bs-target="#legal">
+                <div class="d-flex flex-column text-start">
+                  <span class="fw-semibold text-18 text-primary-700">
+                    Terms & Conditions
+                  </span>
+
+                  <span class="text-ms-click text-10 mt-2">
+                    Review the Motorspace Terms & Conditions
+                  </span>
+                </div>
+              </button>
+            </h2>
+
+            <div id="legal" class="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
+              <div class="accordion-body border-top">
+                <div class="my-1">
+                  <div class="card p-1">
+                    <form action=" method="get">
+
+                      <div class="row align-items-center text-primary-700 text-12 g-4">
+                        <div class="col-md-4 mt-2">
+                          <h6 class="fw-bold text-primary-700 mb-0">
+                            Terms & Conditions
+                          </h6>
+                        </div>
+                        <div class="col-md-8 mt-2">
+                          <button type="button" class="btn btn-view px-4 me-2" data-bs-toggle="collapse"
+                            data-bs-target="#termsPreviewPane" aria-expanded="false"
+                            aria-controls="termsPreviewPane">
+                            Preview
+                          </button>
+                        </div>
+                      </div>
+
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Update My Business Details -->
+          <div class="accordion-item border-0 shadow-sm rounded-4 bg-white">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed bg-white rounded-10 py-10 px-20" type="button"
+                data-bs-toggle="collapse" data-bs-target="#notifications">
+                <div class="d-flex flex-column text-start">
+                  <span class="fw-semibold text-18 text-primary-700">
+                    Update My Business Details
+                  </span>
+
+                  <span class="text-ms-click text-10 mt-2">
+                    Update key business information
+                  </span>
+                </div>
+              </button>
+            </h2>
+
+            <div id="notifications" class="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
+              <div class="accordion-body border-top">
+                <div class="my-1">
+                  <div class="card p-1">
+                    <form action=" method="get">
+                      <h6 class="text-600 text-primary-700 mb-2">
+                        Need to update your businesses information?
+                      </h6>
+                      <p class="text-12 text-light-gray fw-medium mb-10">Contact your Account Manager for help with updating your businesses details.</p>
+                      <div>
+                        <div class="active-seller-card border-0">
+                          <div class="active-seller-row">
+                            <img src="../../assets/images/profile-ac.png" alt="Seller profile" class="active-seller-img">
+                            <div>
+                              <h4 class="mb-1 text-20 fw-semibold">James Murphy</h4>
+                              <span class="orange-badge text-10">Account Manager</span>
+                            </div>
+                          </div>
+                          <div class="active-contact-row mt-15 fw-medium mb-10"><img src="../../assets/images/trader/msg-26.svg" alt="Envelope icon"> james@motorspace.co.uk</div>
+                          <div class="active-contact-row fw-medium"><img src="../../assets/images/trader/call-26.svg" alt="Phone icon"> 07589544123</div>
+                        </div>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sign Out -->
+          <div class="accordion-item border-0 shadow-sm rounded-4 bg-white">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed bg-white rounded-10 py-10 px-20" type="button"
+                data-bs-toggle="collapse" data-bs-target="#security">
+                <div class="d-flex flex-column text-start">
+                  <span class="fw-semibold text-18 text-primary-700">
+                    Sign Out
+                  </span>
+                  <span class="text-ms-click text-10 mt-2">
+                    Sign out of Motorspace
+                  </span>
+                </div>
+              </button>
+            </h2>
+
+            <div id="security" class="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
+              <div class="accordion-body border-top">
+                <div class="my-1">
+                  <div class="w-max-content">
+                    <div class="d-flex flex-column gap-15 mt-1">
+                      <button type="submit" class="btn btn-primary w-auto text-10"> Sign Out of Motorspace</button>
+                      <button type="submit" class="btn btn-red w-auto align-self-start text-10"> Delete Account</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="col-lg-6 col-12">
+        <div class="term-condition-box" id="termsModePanels">
+          <div class="collapse" id="termsPreviewPane" data-bs-parent="#termsModePanels">
+            <div class="card border-0 shadow-sm rounded-4">
+              <div class="card-body p-3 p-md-4">
+                <div class="border rounded-4 px-30 py-25" style="max-height: 780px; overflow-y: auto;">
+                  <div class="d-flex justify-content-between align-items-start gap-10 mb-3">
+                    <div>
+                      <h3 class=" text-primary mb-1 text-24">Terms &amp; Conditions</h3>
+                    </div>
+                    <div class="text-end">
+                      <div class="d-inline-flex align-items-center rounded-2 overflow-hidden mb-1">
+                        <img src="../../assets/images/motor-space-blue-logo.png" class="img-fluid" alt="logo">
+                      </div>
+                      <div class="text-primary text-12-primary fst-italic mt-2">V1.1 - 12/03/2025</div>
+                    </div>
+                  </div>
+
+                  <div class="term-condition-box text-dark">
+                    <ol class="ps-3 mb-0">
+                      <li class="mb-3">
+                        <div class="fw-medium mb-2 text-12">Lorem Introduction</div>
+                        <p class="mb-0 text-12">
+                          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                          ut labore et dolore magna aliqua. Viverra aliquet eget sit amet tellus cras adipiscing
+                          enim.
+                        </p>
+                      </li>
+                      <li class="mb-3">
+                        <div class="fw-medium mb-2 text-12">Ipsum Acceptance</div>
+                        <p class="mb-2 text-12">
+                          Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                          commodo consequat. Aenean euismod elementum nisi quis eleifend quam adipiscing vitae.
+                        </p>
+                        <p class="mb-0 text-12">
+                          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                          nulla pariatur. Gravida neque convallis a cras semper auctor neque vitae.
+                        </p>
+                      </li>
+                      <li class="mb-3">
+                        <div class="fw-medium mb-2 text-12">Dolor Usage</div>
+                        <p class="mb-0 text-12">
+                          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                          nulla pariatur. Gravida neque convallis a cras semper auctor neque vitae.
+                        </p>
+                      </li>
+                      <li class="mb-3">
+                        <div class="fw-medium mb-2 text-12">Sit Content</div>
+                        <p class="mb-2 text-12">
+                          Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit
+                          anim id est laborum. Sed viverra tellus in hac habitasse platea dictumst.
+                        </p>
+                        <p class="mb-0 text-12">
+                          Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                          commodo consequat. Aenean euismod elementum nisi quis eleifend quam adipiscing vitae.
+                        </p>
+                      </li>
+                      <li class="mb-3">
+                        <div class="fw-medium mb-2 text-12">Amet Submissions</div>
+                        <p class="mb-2 text-12">
+                          Lorem donec massa sapien faucibus et molestie ac feugiat sed. Tellus integer feugiat
+                          scelerisque varius morbi enim nunc faucibus a.
+                        </p>
+                        <p class="mb-0 text-12">
+                          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                          nulla pariatur. Gravida neque convallis a cras semper auctor neque vitae.
+                        </p>
+                      </li>
+                      <li class="mb-3">
+                        <div class="fw-medium mb-2 text-12">Consectetur Liability</div>
+                        <p class="mb-0 text-12">
+                          Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque
+                          laudantium. Tortor dignissim convallis aenean et tortor at risus viverra.
+                        </p>
+                      </li>
+                      <li class="mb-3">
+                        <div class="fw-medium mb-2 text-12">Adipiscing Links</div>
+                        <p class="mb-0 text-12">
+                          At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium.
+                          Eget magna fermentum iaculis eu non diam phasellus vestibulum.
+                        </p>
+                      </li>
+                      <li class="mb-0">
+                        <div class="fw-medium mb-2 text-12">Elit Termination</div>
+                        <p class="mb-0 text-12">
+                          Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus.
+                          Nisl nunc mi ipsum faucibus vitae aliquet nec ullamcorper.
+                        </p>
+                      </li>
+                    </ol>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  
+
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

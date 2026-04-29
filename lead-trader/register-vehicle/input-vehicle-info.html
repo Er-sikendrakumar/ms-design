@@ -1,0 +1,521 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/lead-trader.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/account-admin.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../management/location-marketplace.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <div class="accordion" id="leadTraderMenu">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingBuyVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseBuyVehicles" aria-expanded="true" aria-controls="collapseBuyVehicles">
+              <img src="../../assets/images/buy-cars-white.png" alt="Buy Vehicles"> <span>Buy Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseBuyVehicles" class="accordion-collapse collapse show" aria-labelledby="headingBuyVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu">
+                <li>
+                  <a href="../marketplace/marketplace.html">
+                    <img src="../../assets/images/side-menu/marketplace.svg" alt="">
+                    <span>Marketplace</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-purchases/pending-purchase-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offer-sent/offer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Offers Sent</span>
+                    <span class="count blue-count">11</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-received/counteroffer-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Counters Received</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../purchased-vehicles/purchase-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Purchased Vehicles</span>
+                    <span class="count blue-count">52</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingSellVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseSellVehicles" aria-expanded="true" aria-controls="collapseSellVehicles">
+              <img src="../../assets/images/sell-cars-white.png" alt="Sell Vehicles"> <span>Sell Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseSellVehicles" class="accordion-collapse collapse show" aria-labelledby="headingSellVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu2">
+                <li>
+                  <a href="../active-listing/active-listings-home.html">
+                    <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+                    <span>Active Listings</span>
+                    <span class="count blue-count">12</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-sales/pending-sales-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offers-received/offers-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Offers Received</span>
+                    <span class="count">9</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-sent/counteroffer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Counters Sent</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../sold-vehicles/sold-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Sold Vehicles</span>
+                    <span class="count blue-count">83</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../draft/draft-home.html">
+                    <img src="../../assets/images/side-menu/cars-white.svg" alt="">
+                    <span>Draft</span>
+                    <span class="count blue-count">9</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingManagement">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseManagement" aria-expanded="true" aria-controls="collapseManagement">
+              <img src="../../assets/images/management-white.png" alt="Management"> <span>Management</span>
+            </button>
+          </h2>
+          <div id="collapseManagement" class="accordion-collapse collapse show" aria-labelledby="headingManagement">
+            <div class="accordion-body">
+              <ul class="sidebar-menu">
+                <li>
+                  <a href="../approvals/approvals.html">
+                    <img src="../../assets/images/side-menu/approval.svg" alt="">
+                    <span>Approvals</span>
+                    <span class="count">3</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../settings/setting.html">
+                    <img src="../../assets/images/side-menu/settings.svg" alt="">
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+
+
+
+  <main class="dashboard-main market-data">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Input Vehicle Info</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0"> James Johnson </h5>
+            <a href=" $1 " class="notification notification-trigger"><img src="../../assets/images/notification.svg" alt="notification">
+              <div class="notification-popup notification-green">
+                <div class="notification-card">
+                  <button class="btn-close"></button>
+                  <div class="notification-title">
+                    Vehicle Sold!
+                  </div>
+                  <div class="notification-desc">
+                    <strong>Make, Model</strong> - you have successfully sold this vehicle.
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<div class="bg-white min-vh-100 px-3 px-md-4 py-20 d-flex flex-column registration-form">
+      <div class=" d-flex justify-content-between">
+        <a href="../../super-admin/dashboard/index.html" class="text-orange text-16 ">
+          <img src="../../assets/images/left-blue-arrow.png" class="img-fluid" alt="logo">
+        </a>
+        <div class="logo">
+          <img src="../../assets/images/motor-space-blue-logo.png" class="img-fluid" alt="logo">
+        </div>
+      </div>
+
+      <div class="pb-20">
+        <form action=" method="get" class="pt-30 h-100 d-flex flex-column justify-content-between " data-lock-filled-fields>
+          <div class="flex-grow-1 d-flex align-items-center justify-content-start">
+            <div class="container" style="max-width: 1400px;">
+
+              <h1 class="signup-title mb-20 text-orange d-flex align-items-center gap-20 " data-vehicle-form-title>
+                <span data-vehicle-form-title-text>Input vehicle info</span>
+                <span class="field-help mb-0 text-orange align-items-center" style="max-width: 420px;" data-vehicle-form-help>
+                  <img src="../../assets/images/lead/material-info.png" alt="info icon" class="m-0">
+                  Your vehicle will be sent for a manual review before being registered.
+                </span>
+              </h1>
+              <div class="row g-4">
+                <div class="col-xxl-10 col-xxl-11">
+                  <div class="row gx-100">
+                    <div class="col-12 col-xl-4">
+                      <div class="field-row">
+                        <label for=" class="form-label">Vehicle Reg. Plate <span class="required-mark">*</span></label>
+                        <input type="text" name="vehicleRegPlate" class="form-control form-control-sm input-blue"
+                          placeholder="Input Text">
+                      </div>
+
+                      <div class="field-row">
+                        <label for=" class="form-label">Make <span class="required-mark">*</span></label>
+                        <input type="text" class="form-control form-control-sm input-blue" placeholder=">
+                      </div>
+
+                      <div class="field-row">
+                        <label for=" class="form-label">Model <span class="required-mark">*</span></label>
+                        <input type="text" class="form-control form-control-sm input-blue" placeholder=">
+                      </div>
+
+                      <div class="field-row">
+                        <label for=" class="form-label">Vehicle Variant <span class="required-mark">*</span></label>
+                        <input type="text" class="form-control form-control-sm input-blue" placeholder=">
+                      </div>
+
+                      <div class="field-row">
+                        <label for=" class="form-label">Vehicle Type <span class="required-mark">*</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">Car</button>
+                          <button class="btn btn-view">LCV</button>
+                        </div>
+                      </div>
+
+                      <div class="field-row mt-20">
+                        <label for=" class="form-label">Mileage <span class="required-mark">*</span> (Current)</label>
+                        <input type="text" class="form-control form-control-sm input-blue" placeholder=">
+                      </div>
+
+                      <div class="field-row">
+                        <label for=" class="form-label">Mileage Warranted? <span class="required-mark">*</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view active">Yes</button>
+                          <button class="btn btn-view">No</button>
+                        </div>
+                      </div>
+
+                      <div class="field-row mt-20">
+                        <label for=" class="form-label">Number of Services <span class="required-mark">*</span></label>
+                        <input type="text" class="form-control form-control-sm input-blue" placeholder=">
+                      </div>
+
+                      <div class="field-row">
+                        <label for=" class="form-label">Last Service Date<span class="required-mark">*</span></label>
+                        <input type="text" class="form-control form-control-sm input-blue" placeholder=">
+                      </div>
+
+                      <div class="field-row">
+                        <label for=" class="form-label">Keys <span class="required-mark">*</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">1</button>
+                          <button class="btn btn-view">2</button>
+                          <button class="btn btn-view">3</button>
+                          <button class="btn btn-view">4+</button>
+                        </div>
+                      </div>
+
+                    </div>
+                    <div class="col-12 col-xl-4">
+                      <div class="field-row">
+                        <label for=" class="form-label">Vehicle Status <span class="required-mark">*</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">Physical</button>
+                          <button class="btn btn-view">Dealt & Due in</button>
+                          <button class="btn btn-view">Underwrite</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Timescale <span class="required-mark">*</span> <span
+                            class="text-red float-end">only visible if (Status = Dealt & Due in)</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">2-7 days</button>
+                          <button class="btn btn-view">8-14 days</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Timescale <span class="required-mark">*</span> <span
+                            class="text-red float-end"> only visible if (Status = Underwrite)</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">2-7 days</button>
+                          <button class="btn btn-view">8-14 days</button>
+                          <button class="btn btn-view">14-28 days</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Vehicle Colour<span class="required-mark">*</span></label>
+                        <input type="text" class="form-control form-control-sm input-blue" placeholder=">
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Transmission <span class="required-mark">*</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">Manual</button>
+                          <button class="btn btn-view">Automatic</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Fuel Type <span class="required-mark">*</span> </label>
+                        <div class="grid-3">
+                          <button class="btn btn-view">Petrol</button>
+                          <button class="btn btn-view">Diesel</button>
+                          <button class="btn btn-view">Electric</button>
+                          <button class="btn btn-view">Petrol Hybrid</button>
+                          <button class="btn btn-view">Diesel Hybrid</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Body Type <span class="required-mark">*</span> <span
+                            class="text-red float-end"> selection determined by (Vehicle Type = Car/LCV)</span></label>
+                        <div class="grid-4">
+                          <button class="btn btn-view">Convertible</button>
+                          <button class="btn btn-view">Coupe</button>
+                          <button class="btn btn-view">Estate</button>
+                          <button class="btn btn-view">Hatchback</button>
+                          <button class="btn btn-view">MPV</button>
+                          <button class="btn btn-view">Pickup</button>
+                          <button class="btn btn-view">Saloon</button>
+                          <button class="btn btn-view">SUV</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Engine Size<span class="required-mark">*</span></label>
+                        <input type="text" class="form-control form-control-sm input-blue" placeholder=">
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Number of Previous Owners<span
+                            class="required-mark">*</span></label>
+                        <input type="text" class="form-control form-control-sm input-blue" placeholder=">
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Last Registration Date<span
+                            class="required-mark">*</span></label>
+                        <input type="text" class="form-control form-control-sm input-blue" placeholder=">
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Reg. Plate Number</label>
+                        <input type="text" class="form-control form-control-sm input-blue" placeholder=">
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Private Plate? <span class="required-mark">*</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">Yes</button>
+                          <button class="btn btn-view">No</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Is it staying ont the vehicle? <span
+                            class="required-mark">*</span>
+                          <span class="text-red float-end"> only visible if (Priv. Plate = Yes)</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">Yes</button>
+                          <button class="btn btn-view">No</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Original Reg. Plate <span class="required-mark">*</span> <span
+                            class="text-red float-end"> only visible if (Priv. Plate = Yes)</span></label>
+                        <input type="text" class="form-control form-control-sm input-blue" placeholder=">
+                      </div>
+                    </div>
+                    <div class="col-12 col-xl-4">
+                      <div class="field-row">
+                        <label for=" class="form-label">V5 Available? <span class="required-mark">*</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">Yes</button>
+                          <button class="btn btn-view">No</button>
+                          <button class="btn btn-view">V5 number only</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">How many V5 pages? <span class="required-mark">*</span> <span
+                            class="text-red float-end">only visible if (V5? = Yes)</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">1</button>
+                          <button class="btn btn-view">2</button>
+                          <button class="btn btn-view">3</button>
+                        </div>
+                      </div>
+                      <div class="field-row mt-30">
+                        <label for=" class="form-label">Showing Finance? <span class="required-mark">*</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">Yes</button>
+                          <button class="btn btn-view">No</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">HPI Clear? <span class="required-mark">*</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">Yes</button>
+                          <button class="btn btn-view">No</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Ex-Taxi? <span class="required-mark">*</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">Yes</button>
+                          <button class="btn btn-view">No</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Import? <span class="required-mark">*</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">Yes</button>
+                          <button class="btn btn-view">No</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Is the vehicle modified? <span
+                            class="required-mark">*</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">Yes</button>
+                          <button class="btn btn-view">No</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Describe modifications <span class="required-mark">*</span>
+                          <span class="text-red float-end">only visible if (Modified? = Yes)</span></label>
+                        <textarea class="form-control input-blue notes-input" rows="5"
+                          style="height: 100px !important; min-height: 100px;"></textarea>
+                      </div>
+                      <div class="field-row mt-30">
+                        <label for=" class="form-label">VAT Type <span class="required-mark">*</span> <span
+                            class="text-red float-end">only visible if (Vehicle = Car)</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">VAT Marginal</button>
+                          <button class="btn btn-view">VAT Qualifying</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">VAT Type <span class="required-mark">*</span> <span
+                            class="text-red float-end">only visible if (Vehicle = LCV)</span></label>
+                        <div class="d-flex gap-10">
+                          <button class="btn btn-view">Plus VAT</button>
+                          <button class="btn btn-view">No VAT</button>
+                        </div>
+                      </div>
+                      <div class="field-row">
+                        <label for=" class="form-label">Vehicle Location <span class="required-mark">*</span> <span
+                            class="text-red float-end"> IF only one branch = pre fill with branch name</span></label>
+                        <select class="form-select form-select-sm input-blue">
+                          <option selected=">Autofill</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-10 col-12">
+                  <div class="text-end mb-5">
+                    <button type="submit" class="btn-lg btn-view" data-draft-action>Save as Draft</button>
+                    <button type="button" class="btn-lg btn-view d-none" data-undo-changes>Undo Changes</button>
+                    <button type="submit" class="btn-lg btn-orange" data-submit-action>Submit</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </form>
+      </div>
+    </div>
+
+
+  <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  
+
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

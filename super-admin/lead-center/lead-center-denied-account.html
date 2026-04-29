@@ -1,0 +1,280 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Lead Center Denied Account</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body pb-40">
+      <div class="container-fluid px-0 create-account-page pb-40">
+        <section class="account-form-card mb-3 bg-white px-40">
+          <div class="account-card-header">
+            <div class="d-flex align-items-center gap-10">
+              <h2 class="account-main-title text-red mb-0">Denied Account</h2>
+              <div class="d-flex align-items-center gap-10 ms-2">
+                <h4 class="mb-0">Julien Carter</h4>
+                <div class="violet-badge gap-10"><img src="../../assets/images/lead/office-manger.svg" class="violet-badge-icon"> Office Manager</div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-green btn-view border-0 min-w-100  text-12">Exit</button>
+          </div>
+
+          <hr class="section-divider">
+
+          <div class="d-flex justify-content-between align-items-center flex-wrap gap-10 mb-3">
+            <h3 class="title-18 mb-0">Basic Information</h3>
+          </div>
+          <div class="row g-60">
+          <div class="col-12 col-lg-4">
+            <div class="field-row">
+              <label for="fullName" class="form-label">Full Name <span class="required-mark">*</span></label>
+              <input id="fullName" type="text" class="form-control form-control-sm input-blue input-text-blue" placeholder="Full Name" value="Jacob Marshall" readonly>
+            </div>
+            <div class="field-row">
+              <label for="emailAddress" class="form-label">Email Address <span class="required-mark">*</span></label>
+              <input id="emailAddress" type="email" class="form-control form-control-sm input-blue input-text-blue"
+                placeholder="Email Address" value="jacob@wheelerdealer.co.uk" readonly>
+            </div>
+            <div class="field-row">
+              <label for="mobileNumber" class="form-label">Mobile Number <span class="required-mark">*</span></label>
+              <input id="mobileNumber" type="text" class="form-control form-control-sm input-blue input-text-blue"
+                placeholder="Mobile Number" value="07123456789" readonly>
+            </div>
+            <div class="field-row mb-0">
+              <label for="telNumber" class="form-label">Tel. Number</label>
+              <input id="telNumber" type="text" class="form-control form-control-sm input-blue input-text-blue"
+                placeholder="Tel. Number" value="07123456789" readonly>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-4 d-flex flex-column justify-content-between">
+            <div class="field-row">
+              <label for="companyName" class="form-label">Company Name <span class="required-mark">*</span></label>
+              <input id="companyName" type="text" class="form-control form-control-sm input-blue input-text-blue"
+                placeholder="Company Name" value="Wheeler Dealer UK" readonly>
+              <p class="field-help mb-0 align-items-center">
+                <img src="../../assets/images/form/material-symbols.svg" alt="info icon" class="mt-0">
+                The name of the business/dealership that the accounts vehicles are being sold from
+              </p>
+            </div>
+            <div>
+              <div class="field-row">
+                <label for="userID" class="form-label">User ID #</label>
+                <p id="userID" class="prefilled-value mb-0">-</p>
+              </div>
+              <div class="field-row mb-0">
+                <label for="appDateTime" class="form-label">Application Date &amp; Time</label>
+                <p id="appDateTime" class="prefilled-value mb-0">13:56, 08/10/25</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-4">
+            <div >
+              <p class=" mb-0 text-14 text-primary fw-medium pb-10">Tell us about you and your business</p>
+              <hr>
+              <p class=" mb-0 text-14 text-blue-fade fw-normal pt-10">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua.
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                consequat. Duis aute irure dolor
+                in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                cupidatat non proident,
+                sunt in culpa qui officia deserunt mollit anim id est laborum.
+              </p>
+            </div>
+
+          </div>
+        </div>
+        </section>
+      </div>
+    </div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

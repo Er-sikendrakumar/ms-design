@@ -1,0 +1,591 @@
+/* 992 */
+@media (min-width: 992px) {
+  .navbar-search {
+    display: inline-block;
+  }
+}
+
+
+
+/* 1200 */
+@media (min-width: 1200px) {
+  .sidebar-mobile-toggle {
+    display: none;
+  }
+
+  .sidebar {
+    inset-inline-start: 0;
+  }
+
+  .sidebar-close-btn {
+    display: none;
+  }
+
+  .sidebar-toggle {
+    display: inline-block;
+  }
+
+  .dashboard-main.active {
+    margin-inline-start: 75px;
+  }
+
+  .dashboard-main {
+    margin-inline-start: 242px;
+  }
+
+  .dashboard-main-body {
+    padding: 1rem;
+  }
+
+  .stat-card {
+    padding: 24px 20px;
+  }
+
+}
+
+/* 1400 */
+@media (min-width: 1441px) {
+  .dashboard-main-body {
+    padding: 10px;
+  }
+
+  table.dataTable.custom-table td:first-child,
+  table.dataTable.custom-table th:first-child {
+    padding-left: 30px !important;
+  }
+}
+
+@media (min-width: 1641px) {
+
+  .sidebar-menu li.dropdown>a::after {
+    font-size: 1.375rem;
+  }
+
+  .sidebar-menu li a {
+    font-size: 1rem;
+  }
+
+  .sidebar-menu li a .menu-icon {
+    font-size: 1.375rem;
+    margin-inline-end: 0.75rem;
+  }
+
+  .sidebar-menu .sidebar-submenu {
+    padding-inline-start: 2.75rem;
+  }
+
+  .sidebar-menu .sidebar-menu-group-title {
+    font-size: 1rem;
+  }
+
+}
+
+@media (min-width: 1441px) and (max-width: 1640px) {
+  .sidebar {
+    width: 282px;
+  }
+
+  .dashboard-main {
+    margin-inline-start: 282px;
+  }
+
+  .dashboard-main.market-data {
+    margin-inline-start: 282px;
+  }
+
+  .dashboard-main.active {
+    margin-inline-start: 75px;
+  }
+
+  .sidebar-menu-area {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .sidebar .accordion-body {
+    padding: 10px 0 0px 15px;
+  }
+
+  .active-listing-title {
+    font-size: 26px;
+  }
+
+  .active-main-price {
+    font-size: 30px !important;
+  }
+
+  .active-section-title {
+    font-size: 18px !important;
+  }
+
+  .active-listing-card {
+    padding: 18px 20px;
+  }
+
+  .active-contact-row {
+    gap: 8px;
+    font-size: 14px;
+    margin-top: 12px;
+    min-width: 215px;
+  }
+
+  .active-seller-row h4 {
+    font-size: 18px !important;
+  }
+
+  .active-seller-row p {
+    white-space: nowrap;
+  }
+
+  .login-form-box.report-box-form {
+    height: calc(100% - 120px);
+  }
+  .login-form-box {
+    height: calc(100vh - 30px);
+  }
+
+  .vehicle-empty-state.vehicle-data-state {
+    margin-bottom: 20px !important;
+  }
+
+  .request-review-grid {
+    gap: 25px;
+  }
+
+  .save-spreadsheet-wrap {
+    bottom: 8px;
+  }
+
+  .min-w-300 {
+    min-width: 240px;
+  }
+
+  .arrow-title {
+    font-size: 12px;
+    line-height: 14.4px;
+  }
+
+  .small-flex-wrap {
+    flex-wrap: wrap;
+  }
+
+  .vehicle-empty-state {
+    margin-bottom: 20px;
+  }
+
+  .active-damage-body {
+    padding: 6px 15px;
+  }
+
+  .login-form-box.login-form {
+    height: calc(100% - 120px);
+  }
+  .active-account-report .row>*{
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+  .active-account-report .col-xl-6.col-xxl-5{
+    width: 46.666667%;
+  }
+  .active-account-report .col-xl-3.col-xxl-2{
+  width: 21.666667%;
+  }
+  .active-account-report .col-xl-6.col-xxl-7{
+    width: 53.333333%;
+  }
+  .active-account-report .col-xl-6.col-xxl-5:nth-last-of-type(1) {
+      padding-right: 10px;
+  }
+}
+
+@media (max-width: 1440px) {
+  .vehicle-draft-filter-10 {
+    grid-template-columns: repeat(8, 1fr);
+  }
+
+  table.dataTable td,
+  table.dataTable th {
+    font-size: var(--font-size-12);
+  }
+
+  .field-row {
+    grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr);
+  }
+
+  .active-listing-card {
+    padding: 10px 14px;
+  }
+
+  .request-review-grid {
+    gap: 30px;
+  }
+
+  .active-notes-box {
+    flex-wrap: wrap;
+  }
+
+  .sidebar-menu-area {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .sidebar .accordion-body {
+    padding: 10px 0 0px 10px;
+  }
+
+  .sidebar {
+    width: 242px;
+  }
+
+  .dashboard-main.market-data {
+    margin-inline-start: 242px;
+  }
+
+  .dashboard-main.market-data.active {
+    margin-inline-start: 75px;
+  }
+
+  .lead-main-wrapper {
+    width: 100%;
+    margin: auto;
+  }
+
+  .terms-card-body {
+    max-height: 55vh;
+  }
+
+  .registration-form .field-row .grid-4,
+  .grid-4 {
+    grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) minmax(110px, 1fr);
+  }
+
+  .registration-form .field-row .form-label span.text-red.float-end {
+    font-size: 10px;
+  }
+
+  .login-form textarea.input-blue {
+    min-height: 90px;
+    height: 90px !important;
+  }
+
+  .upload-thumb {
+    width: 100%;
+    height: 105px;
+  }
+
+  .gx-40 {
+    --bs-gutter-x: 20px;
+  }
+
+  .gap-60 {
+    gap: var(--space-30) !important;
+  }
+
+  .gx-100 {
+    --bs-gutter-x: 50px;
+  }
+
+  .login-form .mt-30 {
+    margin-top: 5px !important;
+  }
+
+  .login-form-box form.h-100 {
+    height: calc(100vh - 100px) !important;
+    padding-bottom: 10px;
+  }
+
+  .signup-title {
+    font-size: 32px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 3px;
+    height: 3px;
+  }
+
+  .vehicle-empty-state.vehicle-data-state {
+    height: auto;
+    overflow-y: auto;
+    padding-bottom: 20px !important;
+    scrollbar-width: thin;
+    scrollbar-color: #8A9BB5 #E4E9F2;
+  }
+
+  .vehicle-empty-state.vehicle-data-state .market-data-wrap {
+    overflow-y: initial;
+    max-height: 100%;
+  }
+
+  .vehicle-empty-state.vehicle-data-state button.vehicle-empty-action {
+    transform: translateY(0%) !important;
+    position: unset !important;
+    padding-top: 20px;
+  }
+
+  .active-for-sale {
+    min-width: 80px;
+    text-align: center;
+    padding: 3px 6px;
+  }
+
+  .active-overview-grid {
+    gap: 14px;
+  }
+
+  .active-column-divider {
+    padding-right: 14px;
+  }
+
+  .text-22 {
+    font-size: 18px !important;
+  }
+
+  .active-section-title {
+    font-size: 18px !important;
+    line-height: 26px;
+  }
+
+  .vehicle-empty-state {
+    margin-bottom: 20px;
+    min-height: 380px;
+    height: calc(100% - 40px);
+  }
+
+  .login-form-box.report-box-form {
+    height: calc(100% - 90px);
+  }
+
+  .login-form-box.report-box-form form {
+    height: calc(100% - 90px) !important;
+  }
+
+  .vehicle-empty-action {
+    font-size: 24px;
+    transform: translateY(0%);
+    position: relative;
+    top: 20%;
+  }
+
+  .min-w-150 {
+    min-width: 110px !important;
+  }
+
+  .notification-body {
+    overflow-y: auto;
+  }
+
+  .arrow-step:first-child {
+    padding-left: 15px !important;
+  }
+
+  .arrow-step {
+    font-size: 12px;
+    padding: 5px 2px 5px 24px !important;
+    gap: 5px;
+  }
+  
+
+  .arrow-title, .arrow-time {
+    font-size: 11px;
+    line-height: 13px;
+  }
+
+  section.active-listing-card.shadow-sm.border-0.vsp-card.vsp-activity-card {
+    height: 100%;
+  }
+
+  .sidebar-menu li a {
+    font-size: 14px;
+  }
+
+  .login-form-box {
+    height: calc(100vh - 90px);
+  }
+
+  .active-listing-title {
+    font-size: 24px !important;
+  }
+
+  .market-data-wrap-box .active-main-price,
+  .active-main-price {
+    font-size: 30px !important;
+  }
+
+  .market-data-price-box .active-location {
+    font-size: 12px;
+  }
+
+  .market-data-btn-box .buy-now {
+    font-size: 18px;
+  }
+
+  .market-data-btn-box {
+    max-width: 132px;
+  }
+
+  .market-data-title-box {
+    max-width: 36%;
+    padding: 15px;
+    padding-top: 15px;
+  }
+
+  .login-form form.pt-30,
+  .registration-form .pt-30 {
+    padding-top: 0px !important;
+  }
+
+  .overview-space {
+    height: 38px;
+  }
+
+  .active-column-divider .d-flex.align-items-center.justify-content-between {
+    gap: 8px;
+  }
+
+  .issue-textarea {
+    font-size: 12px;
+    line-height: 14.4px;
+    height: 60%;
+  }
+
+  .small-flex-wrap {
+    flex-wrap: wrap;
+  }
+
+  .min-w-200 {
+    min-width: 140px;
+  }
+
+  .min-w-250 {
+    min-width: 170px;
+  }
+
+  .min-w-300 {
+    min-width: 200px;
+  }
+
+  .btn,
+  .btn-shield {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .btn-lg {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .active-additional-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .active-desc-text {
+    font-size: 12px !important;
+    line-height: 14.4px;
+  }
+
+  .active-contact-row.small-contact-row {
+    font-size: 12px;
+    line-height: 14.4px;
+    gap: 6px;
+    min-width: 190px;
+  }
+
+  .active-seller-row h4 {
+    font-size: 16px !important;
+  }
+
+  .active-seller-row p {
+    font-size: 12px;
+    line-height: 14.4px;
+  }
+
+  .active-seller-row {
+    gap: 8px;
+  }
+
+  .request-tabs-wrapper .nav-tabs .nav-link {
+    min-width: 130px;
+  }
+
+  .save-spreadsheet-wrap {
+    bottom: 6px;
+  }
+
+  .team-role-breakdowns-popup {
+    padding-left: 25px !important;
+  }
+
+  .team-role-breakdowns-popup .role-card {
+    padding-left: 10px !important;
+  }
+
+  .active-listing-right.w-90 {
+    width: 100% !important;
+  }
+
+  .min-w-100 {
+    min-width: 95px;
+  }
+
+  #termsModePanels {
+    margin-top: 20px;
+  }
+
+  .login-form-box .pt-30,
+  .login-form-box.pt-30 {
+    padding-top: 0px !important;
+  }
+
+  .market-data-wrap {
+    max-height: calc(100vh - 190px);
+  }
+
+  .g-60 {
+    --bs-gutter-x: 30px;
+  }
+
+  .registered-locations-table thead th,
+  .registered-locations-table tbody td {
+    padding: 12px 8px;
+  }
+
+  table.dataTable.custom-table td:first-child,
+  table.dataTable.custom-table th:first-child {
+    padding-left: 20px !important;
+  }
+
+  .search-options {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  #cmsUserAccessTableAllInProgress th:nth-child(1),
+  #cmsUserAccessTableAllInProgress td:nth-child(1),
+  #cmsUserAccessTable th:nth-child(1),
+  #cmsUserAccessTable td:nth-child(1) {
+    width: 30px !important;
+    min-width: 30px !important;
+  }
+
+  .active-damage-body {
+    padding: 6px 15px;
+  }
+  .active-listing-box {
+    margin-left: 5px;
+}
+}
+
+@media (max-width: 991px) {
+  .admin-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-form-row label {
+    margin-bottom: 4px;
+  }
+
+  .admin-profile-body {
+    padding: 0 20px 20px;
+  }
+}

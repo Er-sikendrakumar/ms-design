@@ -1,0 +1,604 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Report Data Tables</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body">
+      <div class="container-fluid p-0">
+        <div class="d-flex align-items-center gap-10 mb-0 justify-content-between">
+          <div class="nav nav-tabs vehicle-drafts-tabs border-0 " id="vehicleDraftTabs" role="tablist">
+            <button class="nav-item nav-link active" id="my-accounts-tab" data-bs-toggle="tab"
+              data-bs-target="#my-accounts-pane" type="button" role="tab" aria-controls="my-accounts-pane"
+              aria-selected="true">My Reports</button>
+            <button class="nav-item nav-link" id="all-accounts-tab" data-bs-toggle="tab"
+              data-bs-target="#all-accounts-pane" type="button" role="tab" aria-controls="all-accounts-pane"
+              aria-selected="false">All Reports</button>
+          </div>
+          <div class="d-flex gap-10">
+            <button class="btn btn btn-white border-0 border-0 vehicle-refresh-btn">Refresh</button>
+          </div>
+        </div>
+
+        <div class="vehicle-drafts-page card card-custom pb-50 p-lg-4 ronded-top-left-0 ">
+          <!-- Main Tabs Content -->
+          <div class="tab-content" id="vehicleDraftTabContent">
+            <!-- My Accounts -->
+            <div class="tab-pane fade show active" id="my-accounts-pane" role="tabpanel"
+              aria-labelledby="my-accounts-tab">
+              <div class="d-flex align-items-center gap-10 mb-2 justify-content-between mb-10">
+                <h2 class="mb-0 vehicle-drafts-title text-nowrap">My Incoming Reports</h2>
+                <div class="d-flex align-items-center gap-10 vehicle-account-count-wrap justify-content-end">
+                  <div class="d-flex gap-10 align-items-center search-options w-100 ">
+                    <button class="btn btn-view border-0 vehicle-filter-toggle-btn">Filters</button>
+                    <div class="dropdown sort-dropdown">
+                      <button class="btn btn-white border-0 dropdown-toggle btn-view" type="button" id="cmsSortBtn"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        Sort
+                      </button>
+                      <ul class="dropdown-menu cms-sort-menu" aria-labelledby="cmsSortBtn">
+                        <li>
+                          <button
+                            class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                            type="button" data-sort="5-desc">
+                            <input class="form-check-input cms-sort-check" type="checkbox" checked tabindex="-1" />
+                            Most Recent
+                          </button>
+                        </li>
+                        <li>
+                          <button
+                            class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                            type="button" data-sort="1-asc">
+                            <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                            Alphabetical (Reported)
+                          </button>
+                        </li>
+                        <li>
+                          <button
+                            class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                            type="button" data-sort="5-asc">
+                            <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                            Alphabetical (Requested by)
+                          </button>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <small class="ms-brand-color text-primary">Showing
+                    <span class="border text-dark p-1 rounded-2 vehicle-account-count">10</span> accounts</small>
+                </div>
+              </div>
+              <div class="vehicle-filters-wrap g-2 mb-2 d-none">
+                <div class="d-flex gap-10">
+                  <div class="vehicle-draft-filter-2">
+                    <div class="col-auto">
+                      <div class="dropdown custom-filter min-w-150">
+                        <button class="btn filter-btn dropdown-toggle" data-bs-toggle="dropdown">
+                          Reported Account
+                        </button>
+                        <ul class="dropdown-menu custom-menu">
+                          <li><a class="dropdown-item selected" href="#">Reported Account</a></li>
+                          <li><a class="dropdown-item" href="#">Account 1</a></li>
+                          <li><a class="dropdown-item" href="#">Account 2</a></li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="col-auto">
+                      <div class="dropdown custom-filter min-w-150">
+                        <button class="btn filter-btn dropdown-toggle" data-bs-toggle="dropdown">
+                          Requested by
+                        </button>
+                        <ul class="dropdown-menu custom-menu">
+                          <li><a class="dropdown-item selected" href="#">Requested by</a></li>
+                          <li><a class="dropdown-item" href="#">Requested by 1</a></li>
+                          <li><a class="dropdown-item" href="#">Requested by 2</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+              <!-- Available listing -->
+              <div class="account-managers-tabs">
+                <!-- My Accounts Table Content -->
+                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                  <table id="vehicleDraftTableAll"
+                    class="table align-middle  vehicle-drafts-table-js custom-table mb-0">
+                    <thead>
+                      <tr>
+                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Reported Account</th>
+
+                        <th>Reports Details</th>
+                        <th><span class="sort-mark ">&uarr;&darr;</span> Requested By</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Report Submitted</th>
+
+                        <th></th>
+                        <th class="text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>0903</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name" style="opacity:20%; ">
+                          <span class="text-red fw-semibold ">Jim
+                            Kelleden</span></td>
+
+
+                        <td class="text-black ">Detailed description of the reason why this account has
+                          been reported</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name" style="opacity:20%;">
+                          <span class="text-black">Terry
+                            Hammond</span></td>
+                        <td>16:54 12/10/2025</td>
+
+
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                        <td class="text-center"><button class="btn text-white btn-sm bg-green">Mark as Resolved</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>0902</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span
+                            class="text-red fw-semibold ">Full Name</span>
+                        </td>
+
+                        <td class="text-black ">Detailed description of the reason why this account has
+                          been reported</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"
+                            style="width: 14px; height:14px;"> <span class="text-black">Full
+                            Name</span></td>
+                        <td>16:54 12/10/2025</td>
+
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                        <td class="text-center"><button class="btn text-white btn-sm bg-green">Mark as Resolved</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>0901</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span
+                            class="text-red fw-semibold ">Full Name</span>
+                        </td>
+
+                        <td class="text-black ">Detailed description of the reason why this account has
+                          been reported</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"
+                            style="width: 14px; height:14px;"> <span class="text-black">Full
+                            Name</span></td>
+                        <td>16:54 12/10/2025</td>
+
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                        <td class="text-center"><button class="btn text-white btn-sm bg-green">Mark as Resolved</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>0900</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span
+                            class="text-red fw-semibold ">Full Name</span>
+                        </td>
+
+                        <td class="text-black ">Detailed description of the reason why this account has
+                          been reported</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"
+                            style="width: 14px; height:14px;"> <span class="text-black">Full
+                            Name</span></td>
+                        <td>16:54 12/10/2025</td>
+
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                        <td class="text-center"><button class="btn text-white btn-sm bg-green">Mark as Resolved</button>
+                        </td>
+                      </tr>
+
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <!-- All Accounts -->
+            <div class="tab-pane fade" id="all-accounts-pane" role="tabpanel" aria-labelledby="all-accounts-tab">
+              <div class="d-flex align-items-center gap-10 mb-2 justify-content-between mb-10">
+                <h2 class="mb-0 vehicle-drafts-title text-nowrap">My Incoming Reports</h2>
+                <div class="d-flex align-items-center gap-10 vehicle-account-count-wrap justify-content-end">
+                  <div class="d-flex gap-10 align-items-center search-options w-100 ">
+                    <button class="btn btn-view border-0 vehicle-filter-toggle-btn">Filters</button>
+                    <div class="dropdown sort-dropdown">
+                      <button class="btn btn-white border-0 dropdown-toggle btn-view" type="button" id="cmsSortBtn2"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        Sort
+                      </button>
+                      <ul class="dropdown-menu cms-sort-menu" aria-labelledby="cmsSortBtn2">
+                        <li>
+                          <button
+                            class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                            type="button" data-sort="5-desc">
+                            <input class="form-check-input cms-sort-check" type="checkbox" checked tabindex="-1" />
+                            Most Recent
+                          </button>
+                        </li>
+                        <li>
+                          <button
+                            class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                            type="button" data-sort="1-asc">
+                            <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                            Alphabetical (Reported)
+                          </button>
+                        </li>
+                        <li>
+                          <button
+                            class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                            type="button" data-sort="5-asc">
+                            <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                            Alphabetical (Requested by)
+                          </button>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <small class="ms-brand-color text-primary">Showing
+                    <span class="border text-dark p-1 rounded-2 vehicle-account-count">10</span> accounts</small>
+                </div>
+              </div>
+              <div class="vehicle-filters-wrap g-2 mb-2 d-none">
+                <div class="d-flex gap-10">
+                  <div class="vehicle-draft-filter-2">
+                    <div class="col-auto">
+                      <div class="dropdown custom-filter min-w-150">
+                        <button class="btn filter-btn dropdown-toggle" data-bs-toggle="dropdown">
+                          Reported Account
+                        </button>
+                        <ul class="dropdown-menu custom-menu">
+                          <li><a class="dropdown-item selected" href="#">Reported Account</a></li>
+                          <li><a class="dropdown-item" href="#">Account 1</a></li>
+                          <li><a class="dropdown-item" href="#">Account 2</a></li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="col-auto">
+                      <div class="dropdown custom-filter min-w-150">
+                        <button class="btn filter-btn dropdown-toggle" data-bs-toggle="dropdown">
+                          Requested by
+                        </button>
+                        <ul class="dropdown-menu custom-menu">
+                          <li><a class="dropdown-item selected" href="#">Requested by</a></li>
+                          <li><a class="dropdown-item" href="#">Requested by 1</a></li>
+                          <li><a class="dropdown-item" href="#">Requested by 2</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+
+              <!-- Available listing -->
+              <div class="account-managers-tabs">
+                <!-- My Accounts Content -->
+                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                  <table id="vehicleDraftTableAll26"
+                    class="table align-middle  vehicle-drafts-table-js custom-table mb-0">
+                    <thead>
+                      <tr>
+                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Reported Account</th>
+
+                        <th>Reports Details</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Requested By</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Report Submitted</th>
+
+                        <th></th>
+                        <th class="text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>0903</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name" style="opacity:20%; ">
+                          <span class="text-red fw-semibold ">Jim
+                            Kelleden</span></td>
+
+
+                        <td class="text-black ">Detailed description of the reason why this account has
+                          been reported</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name" style="opacity:20%; ">
+                          <span class="text-black">Terry
+                            Hammond</span></td>
+                        <td>16:54 12/10/2025</td>
+
+
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                        <td class="text-center"><button class="btn text-white btn-sm bg-green">Mark as Resolved</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>0902</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span
+                            class="text-red fw-semibold ">Full Name</span>
+                        </td>
+
+                        <td class="text-black ">Detailed description of the reason why this account has
+                          been reported</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"
+                            style="width: 14px; height:14px;"> <span class="text-black">Full
+                            Name</span></td>
+                        <td>16:54 12/10/2025</td>
+
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                        <td class="text-center"><button class="btn text-white btn-sm bg-green">Mark as Resolved</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>0901</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span
+                            class="text-red fw-semibold ">Full Name</span>
+                        </td>
+
+                        <td class="text-black ">Detailed description of the reason why this account has
+                          been reported</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"
+                            style="width: 14px; height:14px;"> <span class="text-black">Full
+                            Name</span></td>
+                        <td>16:54 12/10/2025</td>
+
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                        <td class="text-center"><button class="btn text-white btn-sm bg-green">Mark as Resolved</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>0900</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span
+                            class="text-red fw-semibold ">Full Name</span>
+                        </td>
+
+                        <td class="text-black ">Detailed description of the reason why this account has
+                          been reported</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"
+                            style="width: 14px; height:14px;"> <span class="text-black">Full
+                            Name</span></td>
+                        <td>16:54 12/10/2025</td>
+
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                        <td class="text-center"><button class="btn text-white btn-sm bg-green">Mark as Resolved</button>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <td>0899</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span
+                            class="text-red fw-semibold ">Full Name</span>
+                        </td>
+
+                        <td class="text-black ">Detailed description of the reason why this account has
+                          been reported</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"
+                            style="width: 14px; height:14px;"> <span class="text-black">Full
+                            Name</span></td>
+                        <td>16:54 12/10/2025</td>
+
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                        <td class="text-center"><button class="btn text-white btn-sm bg-green">Mark as Resolved</button>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <td>0898</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span
+                            class="text-red fw-semibold ">Full Name</span>
+                        </td>
+
+                        <td class="text-black ">Detailed description of the reason why this account has
+                          been reported</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"
+                            style="width: 14px; height:14px;"> <span class="text-black">Full
+                            Name</span></td>
+                        <td>16:54 12/10/2025</td>
+
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                        <td class="text-center"><button class="btn text-white btn-sm bg-green">Mark as Resolved</button>
+                        </td>
+                      </tr>
+
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

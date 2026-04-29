@@ -1,0 +1,291 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Incoming Lead Center</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body pb-40">
+      <div class="container-fluid px-0 create-account-page pb-40">
+        <section class="account-form-card incoming-lead-wrap mb-3 bg-white">
+          <div class="account-card-header">
+            <div class="d-flex align-items-center gap-10">
+              <a href="#" class="back-link" aria-label="Go back">
+                <img src="../../assets/images/form/left-arrow.svg" alt="back arrow">
+              </a>
+              <h2 class="mb-0 account-main-title ps-1">Incoming Lead</h2>
+            </div>
+          </div>
+
+          <hr class="section-divider">
+
+          <div class="row g-60">
+            <div class="col-12">
+              <div class="incoming-lead-wraps">
+                <div class="incoming-lead-grid">
+                  <div class="incoming-lead-item">
+                    <p class="incoming-lead-label pb-2 mb-1 text-orange fw-medium text-14">
+                      <img src="../../assets/images/lead/name.png" alt="user icon" class="incoming-lead-icon" width="16" height="16">
+                      Full Name
+                    </p>
+                    <p class="incoming-lead-value mb-0 text-14 text-primary fw-semibold">Jacob Marshall</p>
+                  </div>
+
+                  <div class="incoming-lead-item">
+                    <p class="incoming-lead-label pb-2 mb-1 text-14 text-orange fw-medium">
+                      <img src="../../assets/images/lead/business.png" alt="building icon" class="incoming-lead-icon" width="16" height="16">
+                      Business Name
+                    </p>
+                    <p class="incoming-lead-value mb-0 text-14 text-primary fw-semibold">Wheeler Dealer UK</p>
+                  </div>
+
+                  <div class="incoming-lead-item">
+                    <p class="incoming-lead-label pb-2 mb-1 text-14 text-orange fw-medium">
+                      <img src="../../assets/images/lead/email.png" alt="email icon" class="incoming-lead-icon" width="16" height="16">
+                      Email Address
+                    </p>
+                    <p class="incoming-lead-value mb-0 text-14 text-primary fw-semibold">jacob@wheelerdealer.co.uk</p>
+                  </div>
+
+                  <div class="incoming-lead-item">
+                    <p class="incoming-lead-label pb-2 mb-1 text-14 text-orange fw-medium">
+                      <img src="../../assets/images/lead/hash.png" alt="user id icon" class="incoming-lead-icon bg-orange p-1 rounded-circle" width="16" height="16">
+                      User ID Number
+                    </p>
+                    <p class="incoming-lead-value mb-0 text-14 text-primary fw-semibold">2102</p>
+                  </div>
+
+                  <div class="incoming-lead-item">
+                    <p class="incoming-lead-label pb-2 mb-1 text-14 text-orange fw-medium">
+                      <img src="../../assets/images/lead/phone.png" alt="phone icon" class="incoming-lead-icon" width="16" height="16">
+                      Phone Number
+                    </p>
+                    <p class="incoming-lead-value mb-0 text-14 text-primary fw-semibold">07578996541</p>
+                  </div>
+
+                  <div class="incoming-lead-item">
+                    <p class="incoming-lead-label pb-2 mb-1 text-14 text-orange fw-medium">
+                      <img src="../../assets/images/lead/application.png" alt="calendar icon" class="incoming-lead-icon" width="16" height="16">
+                      Submitted Application
+                    </p>
+                    <p class="incoming-lead-value mb-0 text-14 text-primary fw-semibold">13:56, 8 November 2025</p>
+                  </div>
+                </div>
+
+                <div class="incoming-lead-about pt-25">
+                  <p class="incoming-lead-label pb-2 mb-2 text-14 text-orange fw-medium">
+                    <img src="../../assets/images/lead/about.png" alt="info icon" class="incoming-lead-icon-about bg-orange p-1 rounded-circle " >
+                   <span class="ps-0"> Tell us about you and your business</span>
+                  </p>
+                  <p class="incoming-lead-value mb-0 text-14 text-primary fw-normal">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                    dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                    ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+                    fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt
+                    mollit anim id est laborum.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="incoming-lead-actions justify-content-between">
+          <p class="incoming-lead-question mb-0 text-14 text-primary fw-semibold">Approve this user?</p>
+          <div class="d-flex gap-10">
+          <button type="button" class="btn create-btn btn-green text-12 min-w-150">Start Approval</button>
+          <button type="button" class="btn incoming-btn incoming-btn-deny text-12 text-white min-w-150 btn-red ">Deny User</button>
+          </div>
+        </div>
+
+       
+      </div>
+    </div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

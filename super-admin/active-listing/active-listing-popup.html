@@ -1,0 +1,1165 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Active Listing Popup</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body">
+  <div class="container">
+    <div class="row g-30 text-center">
+      <!-- popup 1 -->
+      <h2 class="pt-30">Full Vehicle Details</h2>
+      <div class="freeze-cms-popup ps-5 pe-5 " style="max-width: 100% !important">
+        <div class="details-card">
+          <!-- Header -->  
+          <div class="d-flex align-items-center justify-content-between border-0 pb-2 mb-3">
+              
+              <h4 class="fw-bold text-20 mb-0 text-nowrap d-flex align-items-center gap-2 text-primary-700">
+               <a href="#" style="margin-left: -30px; margin-right: 20px;"> <img src="../../assets/images/form/left-arrow.svg" alt=" " width="12"> </a> Full Vehicle Details
+              </h4>
+
+            </div>
+
+          <div class="row justify-content-around gx-100">
+            <!-- LEFT COLUMN -->
+            <div class="col-lg-4  mb-3">
+              <div class="table-responsive">
+                <table class="table table-sm table-vehicle-details text-14 table-borderless align-middle">
+                  <tbody>
+
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Make</th>
+                      <td class="text-500 py-2 text-end text-black ">Mercedes-Benz</td>
+                    </tr>
+
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Model</th>
+                      <td class="text-500 py-2 text-end text-black">EQA 250</td>
+                    </tr>
+
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Variant</th>
+                      <td class="text-500 py-2 text-end text-black">140kW AMG Line Premium 66.5kWh 5dr Auto</td>
+                    </tr>
+
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Vehicle Type</th>
+                      <td class="text-500 py-2 text-end text-black">Car</td>
+                    </tr>
+
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Body Type</th>
+                      <td class=" text-500 text-500 py-2 text-end text-black">SUV</td>
+                    </tr>
+
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Vehicle Status</th>
+                      <td class="text-500 py-2 text-end text-black">Dealt & Due in</td>
+                    </tr>
+
+                    <tr class="border-bottom" class="border-bottom">
+                      <th class="text-500 py-2">Timeline</th>
+                      <td class="text-500 py-2 text-end text-black">7-10 days</td>
+                    </tr>
+
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">No. of services</th>
+                      <td class="text-500 py-2 text-end text-black">2</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Date of last service</th>
+                      <td class="text-500 py-2 text-end text-black">12/05/2025</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Colour</th>
+                      <td class="text-500 py-2 text-end text-black">Black</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="fw-semibold  py-2">Mileage <img src="../../assets/images/material-symbols_info-outline-rounded.png" alt=" width="20"></th>
+                      <td class="py-2  text-end text-black fw-semibold">12,350</td>
+                    </tr>
+                    <tr class="border-bottom ">
+                      <th class="fw-semibold  text-nowrap py-2">Mileage Warranted <img src="../../assets/images/material-symbols_info-outline-rounded.png" alt=" width="20"></th>
+                      <td class="py-2  text-end text-black fw-semibold">No</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Engine size</th>
+                      <td class="text-500 py-2 text-end text-black">140kW</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="fw-semibold ">Fuel type</th>
+                      <td class="text-500 py-2 text-end text-black">Electric</td>
+                    </tr>
+                    <tr>
+                      <th class="text-500 py-2">Transmission</th>
+                      <td class="text-500 py-2 text-end text-black">Automatic</td>
+                    </tr>
+
+                  </tbody>
+                </table>
+
+              </div>
+            </div>
+
+
+            <!-- MIDDLE COLUMN -->
+            <div class="col-lg-4 mb-3">
+
+              <div class="table-responsive">
+                <table class="table table-sm table-borderless text-14 align-middle ">
+                  <tbody>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Previous Owners</th>
+                      <td class="text-500 py-2 text-end text-black">0</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Keys</th>
+                      <td class="text-500 py-2 text-end text-black">2</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">V5 Provided</th>
+                      <td class="text-500 py-2 text-end text-black">Yes</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">VAT Type</th>
+                      <td class="text-500 py-2 text-end text-black">VAT Qualifying</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Showing Finance</th>
+                      <td class="text-500 py-2 text-end text-black">No</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">HPI Cleared</th>
+                      <td class="text-500 py-2 text-end text-black">Yes</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Ex-Taxi</th>
+                      <td class="text-500 py-2 text-end text-black">No</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Import</th>
+                      <td class="text-500 py-2 text-end text-black">No</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="fw-semibold">Modified</th>
+                      <td class="text-500 py-2 text-end text-black">No</td>
+                    </tr>
+                    <tr>
+                      <th class="fw-semibold">VIN Number</th>
+                      <td class="text-black fw-semibold">12345678910246813</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Registration Section -->
+              <h4 class="fw-bold mt-4 mb-2 text-primary fs-5 text-start " style="padding-top: 35px;">Registration Plate</h4>
+
+              <div class="table-responsive">
+                <table class="table table-sm table-borderless text-14 align-middle">
+                  <tbody>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Registration Date</th>
+                      <td class="text-500 py-2 text-end text-black">yyyy</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Private Plate</th>
+                      <td class="text-500 py-2 text-end text-black">y/n</td>
+                    </tr>
+                    <tr>
+                      <th class="text-500 py-2">Is it staying on?</th>
+                      <td class="text-500 py-2 text-end text-black">y/n</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+            </div>
+
+
+            <!-- RIGHT COLUMN -->
+            <div class="col-lg-4 mb-3">
+
+              <!-- Tyre Health -->
+              <h4 class="fw-bold mt-2 mb-2 text-primary fs-5 text-start ">Tyre Health <img src="../../assets/images/active-listing/round-orange.png" alt="></h4>
+
+              <div class="table-responsive">
+                <table class="table table-sm table-borderless text-14 align-middle">
+                  <tbody>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">All tyres over 3mm?</th>
+                      <td class="text-500 py-2 text-end text-black">y/n</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Driver Front</th>
+                      <td class="text-500 py-2 text-end text-black">0.0 mm</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Passenger Front</th>
+                      <td class="text-500 py-2 text-end text-black">0.0 mm</td>
+                    </tr>
+                    <tr class="border-bottom">
+                      <th class="text-500 py-2">Driver Rear</th>
+                      <td class="text-500 py-2 text-end text-black">0.0 mm</td>
+                    </tr>
+                    <tr>
+                      <th class="text-500 py-2">Passenger Rear</th>
+                      <td class="text-500 py-2 text-end text-black">0.0 mm</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Mechanical Health -->
+              <h4 class="fw-bold mt-5 mb-2 text-primary fs-5 text-start">Mechanical Health <img src="../../assets/images/active-listing/round-orange.png" alt="></h4>
+
+
+              <div class="table-responsive">
+                <table class="table table-sm table-borderless align-middle">
+                  <tbody>
+                    <tr>
+                      <th class="text-500 py-2 text-14">Any mechanical or <br> electrical issues?</th>
+                      <td class="py-2 text-black fw-semibold">y/n</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Description -->
+              <div class="mt-4 text-start">
+                <strong>Description</strong>
+                <p class="small mb-0 py-2 text-start text-14">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                  sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+              </div>
+
+
+            </div>
+
+          </div>
+
+         
+
+        </div>
+      </div>
+    </div>
+    <div class="row g-30 text-center">
+      <div class="col-6">
+        <!-- popup 1 -->
+        <h2 class="pt-30">Buy Now ?</h2>
+        <div class="freeze-cms-popup text-center">
+          <div class="freeze-cms-cont">
+            <h2 class="text-green fst-italic text-26">Buy Now ?</h2>
+            <p class="fw-medium text-14">
+              Do you wish to purchase of the following vehicle?
+            </p>
+            <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+            <div class="bg-green-10 popup-price-badge my-2">
+              <span>Listing price:</span>
+              <span>£18,650</span>
+            </div>
+
+            <div class="text-start w-70 mx-auto ">
+              <label for="assignBuyer1" class="form-label-custom text-12">Assign Buyer*</label>
+              <select id="assignBuyer1" class="form-select text-12 text-secondary">
+                <option selected>Browse or start typing...</option>
+                <option>Buyer 1</option>
+                <option>Buyer 2</option>
+                <option>Buyer 3</option>
+              </select>
+            </div>
+
+          </div>
+          <div class="freeze-popup-actions w-100 d-flex gap-10">
+            <button type="button" class="btn freeze-cancel-btn w-50 " data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn freeze-submit-btn w-50 text-green">Send Purchase Request</button>
+          </div>
+
+        </div>
+
+        <!-- popup 2 -->
+        <h2 class="pt-30">Submit Offer?</h2>
+        <div class="freeze-cms-popup text-center">
+          <div class="freeze-cms-cont">
+            <h2>Submit Offer?</h2>
+            <p class="fw-medium text-14">
+              Submit an offer for this listed vehicle.
+            </p>
+            <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+            <div class="text-12 text-lightblue">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+
+            <div class="row g-2">
+
+              <!-- Listing Price -->
+              <div class="col-md-6 mb-4">
+                <div class="bg-lightblue popup-price-badge px-2">
+                  <span>Listing Price:</span>
+                  <span class="fw-bold fs-5 ">£18,650</span>
+                </div>
+              </div>
+
+              <!-- Your Offer -->
+              <div class="col-md-6 mb-4">
+                <div class="popup-price-badge border px-2 py-1 text-14">
+                  <label for="updatedPrice" class="mb-0 text-14 text-nowrap fw-medium">Your Offer:</label>
+                  <input id="updatedPrice" type="text" class="form-control border-0 shadow-none bg-transparent flex-grow-1">
+                </div>
+              </div>
+              <div class="text-start w-70 mx-auto ">
+                <label for="assignBuyer2" class="form-label-custom text-12">Assign Buyer*</label>
+                <select id="assignBuyer2" class="form-select text-12 text-secondary">
+                  <option selected>Browse or start typing...</option>
+                  <option>Buyer 1</option>
+                  <option>Buyer 2</option>
+                  <option>Buyer 3</option>
+                </select>
+              </div>
+
+
+            </div>
+          </div>
+          <div class="freeze-popup-actions">
+            <button type="button" class="btn freeze-cancel-btn w-50 " data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn freeze-submit-btn w-50 ">Send Offer</button>
+          </div>
+        </div>
+        <!-- popup 3 -->
+        <h2 class="pt-30">Update Listing Price</h2>
+        <div class="freeze-cms-popup text-center ">
+          <div class="freeze-cms-cont update-listing  ">
+            <h2>Update Listing Price</h2>
+            <p class="fw-medium text-14">
+              Update the price of the vehicle on behalf of it’s seller.
+            </p>
+            <h4 class="text-dark fs-5">Mercedes-Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+            <!-- Listing Price -->
+
+            <div class="bg-lightblue popup-price-badge my-2">
+              <span>Listing Price:</span>
+              <span class="fw-bold fs-5 ">£18,650</span>
+            </div>
+
+            <h5 class="text-dark fs-6 mt-3 fw-semibold ">CAP Valuation</h5 class="text-dark fs-6 mt-3 fw-semibold ">
+            <div class="cap-box w-50 m-auto">
+              <div class="w-100 p-4 cap-clean ">
+                <div class="fw-semibold">Clean</div>
+                <div class="text-12 mb-5">(01/10/2025)</div>
+                <div class="fs-5 fw-bold">£15,599</div>
+              </div>
+            </div>
+            <!-- Your Offer -->
+            <div class="popup-price-badge border my-2 py-1">
+              <label for="updatedPrice" class="mb-0 d-inline-block  fw-semibold text-nowrap">Updated Price:</label>
+
+              <input id="updatedPrice" type="text"
+                class="form-control border-0 shadow-none bg-transparent flex-grow-1">
+            </div>
+          </div>
+          <div class="freeze-popup-actions">
+            <button type="button" class="btn freeze-cancel-btn w-50 " data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn freeze-submit-btn w-50 ">Update</button>
+          </div>
+        </div>
+
+        <!-- popup 4 -->
+        <h2 class="pt-30">Submit Updated Changes?</h2>
+        <div class="freeze-cms-popup text-center">
+          <div class="freeze-cms-cont">
+            <h2 class="text-msblue">Submit Updated Changes?</h2>
+            <p class="freeze-note text-12 pt-20 text-dark w-80 mx-auto ">
+              <strong>NOTE:</strong>This action CANNOT be reversed. The seller will receive a notification to
+              approve these updates, the final call is theirs.
+            </p>
+          </div>
+          <div class="freeze-popup-actions">
+            <button type="button" class="btn freeze-cancel-btn w-50 " data-bs-dismiss="modal">Cancel</button>
+            <button type="button" class="btn freeze-submit-btn w-50 text-msblue">Submit Changesr</button>
+          </div>
+        </div>
+
+
+        <!-- popup 5 -->
+        <h2 class="pt-30">Remove Listing?</h2>
+        <div class="freeze-cms-popup text-center">
+          <div class="freeze-cms-cont">
+            <h2 class="text-orange  ">Remove Listing?</h2>
+            <p class="fw-medium text-12 w-90 mx-auto ">
+              Removing this listing will remove it from the Motorspace Marketplace indefinitely and place it into
+              the Seller’s Drafts. The vehicle can be relisted again by the Seller.
+            </p>
+            <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+
+            <p class="freeze-note text-12 pt-20 text-black ">
+              <strong>NOTE:</strong> This action CANNOT be reversed.
+            </p>
+          </div>
+
+          <div class="freeze-popup-actions d-flex gap-1 ">
+            <button type="button" class="btn freeze-cancel-btn w-50 " data-bs-dismiss="modal">Cancel</button>
+            <button type="button" class="btn freeze-submit-btn w-50 text-orange fw-semibold">Remove Listing</button>
+          </div>
+
+        </div>
+
+        <!-- popup 6 -->
+        <h2 class="pt-30">Delete Listing?</h2>
+        <div class="freeze-cms-popup text-center ">
+          <div class="freeze-cms-cont update-listing  ">
+            <h2 class=" text-red fw-bold">Delete Listing?</h2>
+            <p class="fw-medium text-12 w-100 mx-auto ">
+              Deleting this listing will remove it from the Motorspace Marketplace and delete the vehicle’s
+              information indefinitely. The Seller will be required to re-register the vehicle if they wish to list
+              it for sale.
+            </p>
+            <h4 class="text-dark fs-5">Mercedes-Benz EQA 250</h4>
+            <div class="text-12 fw-semibold text-lightblue">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+            <p class="freeze-note text-12 pt-20 text-dark ">
+              <strong>NOTE:</strong> This action CANNOT be reversed.
+            </p>
+
+          </div>
+          <div class="freeze-popup-actions">
+            <button type="button" class="btn freeze-cancel-btn w-50 " data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn freeze-submit-btn w-50 text-red ">Delete Account</button>
+          </div>
+        </div>
+
+        <!-- popup 7 -->
+        <h2 class="pt-30">Incoming Offers</h2>
+        <div class="freeze-cms-popup text-center">
+          <div class="freeze-cms-cont">
+            <h2>Incoming Offers</h2>
+            <p class="fw-medium text-14">
+              View incoming offers sent by other Motorspace Users.
+            </p>
+            <div class="text-14 pt-2 pb-2  incoming-offers" style="display: inline-flex;">
+
+              <div class="text-secondary">submitted by</div>
+
+              <div class="d-flex align-items-center gap-10">
+                <img src="../../assets/images/super-admin.png" alt="user" class="rounded-circle">
+                <span>Business Name Here</span>
+              </div>
+
+            </div>
+
+            <!-- Listing Price -->
+            <div class="bg-lightblue text-blue popup-price-badge mw-100 my-2">
+              <span >Incoming Offer:</span>
+              <span>£15,150</span>
+            </div>
+            <div class="freeze-popup-actions mt-2 d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50 text-red "
+                data-bs-dismiss="modal ">Decline</button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-blue ">Counter</button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-green ">Accept Offer</button>
+            </div>
+            <p class="fw-medium text-secondary m-2">1h 12m remaining</p>
+            <div class="text-14 pt-2 pb-2 incoming-offers" style="display: inline-flex;">
+
+              <div class="text-secondary">submitted by</div>
+
+              <div class="d-flex align-items-center gap-10">
+                <img src="../../assets/images/super-admin.png" alt="user" class="rounded-circle">
+                <span>Business Name Here</span>
+              </div>
+
+            </div>
+            <!-- Listing Price -->
+            <div class="bg-lightblue text-blue popup-price-badge mw-100 my-2">
+              <span >Incoming Offer:</span>
+              <span>£15,150</span>
+            </div>
+            <div class="freeze-popup-actions mt-2 d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50 text-red "
+                data-bs-dismiss="modal">Decline</button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-blue ">Counter</button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-green ">Accept Offer</button>
+            </div>
+            <p class="fw-medium text-secondary m-2">2h 48m remaining</p>
+            <div class="text-14 pt-2 pb-2  incoming-offers" style="display: inline-flex;">
+
+              <div class="text-secondary">submitted by</div>
+
+              <div class="d-flex align-items-center gap-10">
+                <img src="../../assets/images/super-admin.png" alt="user" class="rounded-circle">
+                <span>Business Name Here</span>
+              </div>
+
+            </div>
+            <!-- Listing Price -->
+            <div class="bg-lightblue text-blue popup-price-badge mw-100 my-2">
+              <span >Incoming Offer:</span>
+              <span>£15,000</span>
+            </div>
+            <div class="freeze-popup-actions mt-2 d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50 text-red "
+                data-bs-dismiss="modal">Decline</button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-blue ">Counter</button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-green ">Accept Offer</button>
+            </div>
+            <p class="fw-medium text-secondary m-2">3h 36m remaining</p>
+
+
+
+          </div>
+          <div class="freeze-popup-actions">
+            <button type="button" class="btn freeze-cancel-btn w-50 " data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn freeze-submit-btn w-50 text-red">Decline All Offers</button>
+          </div>
+        </div>
+
+        <!-- popup 8 -->
+        <h2 class="pt-30">Accept Offer?</h2>
+        <div class="freeze-cms-popup text-center">
+          <div class="freeze-cms-cont">
+            <h2 class="text-green ">Accept Offer?</h2>
+            <p class="fw-medium text-12">
+              Do you wish to accept the following offer?</p>
+            <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+            <div class="bg-lightblue popup-price-badge my-2">
+              <span>Listing Price:</span>
+              <span class="fw-bold fs-5 ">£15,550</span>
+            </div>
+            <div class="text-blue popup-price-badge my-2">
+              <span>Incoming Offer:</span>
+              <span class="fw-bold fs-5 text-blue ">£15,350</span>
+            </div>
+            <p class="freeze-note text-12 pt-20 text-dark ">
+              <strong>NOTE:</strong> This action CANNOT be reversed.
+            </p>
+
+          </div>
+          <div class="freeze-popup-actions d-flex gap-1 ">
+            <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">Go
+              Back</button>
+            <button type="button" class="btn freeze-submit-btn w-50 text-green ">Accept Offer</button>
+          </div>
+
+        </div>
+        <!-- popup 9 -->
+        <h2 class="pt-30">Offer Accepted!</h2>
+        <div class="freeze-cms-popup text-center">
+          <div class="freeze-cms-cont">
+            <h2 class="text-green  ">Offer Accepted!</h2>
+            <p class="fw-medium text-12">
+              You successfully accepted the offer!</p>
+            <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+
+            <div class="bg-lightblue popup-price-badge my-2">
+              <span>Accepted Offer:</span>
+              <span>£15,350</span>
+            </div>
+            <p class="freeze-note text-12 pt-20 text-dark ">
+              <strong>NOTE:</strong> This action CANNOT be reversed.
+            </p>
+
+          </div>
+          <div class="offer-accept">
+            <div class="freeze-popup-actions ">
+              <button type="button" class="btn freeze-cancel-btn w-100 text-secondary "
+                data-bs-dismiss="modal">Okay</button>
+            </div>
+          </div>
+
+
+        </div>
+
+        <!-- popup 10 -->
+        <h2 class="pt-30">Submit Counteroffer?</h2>
+        <div class="freeze-cms-popup text-center">
+          <div class="freeze-cms-cont">
+            <h2 class="text-blue ">Submit Counteroffer?</h2>
+            <p class="fw-medium text-12">
+              Submit a counteroffer more within your price range</p>
+            <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+
+            <div class="bg-lightblue popup-price-badge my-2">
+              <span>Incoming Offer:</span>
+              <span class="fw-bold fs-5 ">£15,350</span>
+            </div>
+
+            <div class="popup-price-badge border my-2 py-1 ">
+              <label for="counterofferPrice" class="mb-0 fw-bold">Counteroffer:</label>
+
+              <input id="counterofferPrice" type="text"
+                class="form-control border-0 shadow-none bg-transparent flex-grow-1">
+            </div>
+
+            <p class="freeze-note text-12 pt-20 text-dark">
+              <strong>NOTE:</strong> This action CANNOT be reversed.
+            </p>
+
+          </div>
+          <div class="freeze-popup-actions d-flex gap-1 ">
+            <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">Go
+              Back</button>
+            <button type="button" class="btn freeze-submit-btn w-50 text-blue">Send Counteroffer</button>
+          </div>
+
+        </div>
+      </div>
+      <div class="col-6">
+        <!-- popup 11 -->
+        <h2 class="pt-30">Counteroffer Sent</h2>
+        <div class="freeze-cms-popup text-center">
+          <div class="freeze-cms-cont">
+            <h2 class="text-blue  ">Counteroffer Sent</h2>
+            <p class="fw-medium text-12">
+              The counteroffer has been successfully submitted</p>
+            <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+
+            <div class="bg-lightblue popup-price-badge my-2">
+              <span class="text-blue">Counteroffer:</span>
+              <span class="fw-bold fs-5 text-blue ">£15,450</span>
+            </div>
+            <p class="freeze-note text-12 pt-20 text-dark  mx-auto ">
+              <strong>NOTE:</strong> The vehicles seller will be notified about the submitted counteroffer.
+            </p>
+
+          </div>
+          <div class="offer-accept">
+            <div class="freeze-popup-actions ">
+              <button type="button" class="btn freeze-cancel-btn w-100 text-blue "
+                data-bs-dismiss="modal">Okay</button>
+            </div>
+          </div>
+
+
+
+
+        </div>
+        <h2 class="pt-30">Decline Offer?</h2>
+        <div class="freeze-cms-popup text-center">
+          <div class="freeze-cms-cont">
+            <h2 class="text-red ">Decline Offer?</h2>
+            <p class="fw-medium text-12">
+              Do you wish to decline the following offer?</p>
+            <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+
+            <div class="active-plate-badge text-16 fw-bold rounded m-2"> AB12 CDE</div>
+            <div class=" w-70 mx-auto p-2 mt-2 mb-2 rounded">
+              <span>Listing Price:</span>
+              <span class="fw-bold fs-5 ">£15,550</span>
+            </div>
+            <div class="bg-lightblue popup-price-badge my-2 text-16">
+              <span class="text-blue">Incoming Offer:</span>
+              <span class="fw-bold fs-5 text-blue">£15,350</span>
+            </div>
+            <p class="freeze-note text-12 pt-20 text-dark ">
+              <strong>NOTE:</strong> This action CANNOT be reversed.
+            </p>
+          </div>
+
+          <div class="freeze-popup-actions d-flex gap-1 ">
+            <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">Go
+              Back</button>
+            <button type="button" class="btn freeze-submit-btn w-50 text-red">Decline Offer</button>
+          </div>
+
+        </div>
+
+
+        <!-- popup 13 -->
+        <h2 class="pt-30">Offer Declined</h2>
+        <div class="freeze-cms-popup text-center">
+          <div class="freeze-cms-cont">
+            <h2 class="text-red ">Offer Declined</h2>
+            <p class="fw-medium text-12">
+              The offer has been successfully declined.</p>
+            <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+            <div class="red-badge popup-price-badge my-2">
+                  <span>Declined Offer:</span>
+                  <span>£15,350</span>
+            </div>
+            <p class="freeze-note text-12 pt-20 text-dark ">
+              <strong>NOTE:</strong>The vehicles seller will be notified about the declined offer.
+            </p>
+
+          </div>
+          <div class="freeze-popup-actions d-flex gap-1 ">
+            <button type="button" class="btn freeze-submit-btn w-100 text-blue">Okay</button>
+          </div>
+
+        </div>
+
+        <!-- popup 14 -->
+        <h2 class="pt-30">Decline All Offers?</h2>
+        <div class="freeze-cms-popup text-center ">
+          <div class="freeze-cms-cont">
+            <h2 class="text-red ">Decline All Offers?</h2>
+            <div class="w-50 mx-auto">
+              <p class="fw-medium text-14">
+                Do you wish to decline all offers received for this listing?</p>
+            </div>
+            <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+
+
+
+            <p class="freeze-note text-12 pt-20 text-dark ">
+              <strong>NOTE:</strong> This action CANNOT be reversed.
+            </p>
+
+          </div>
+          <div class="freeze-popup-actions d-flex gap-1 ">
+            <button type="button" class="btn freeze-submit-btn w-50 text-blue bg-primary-50">Go Back</button>
+            <button type="button" class="btn freeze-submit-btn w-50 text-red  bg-primary-50">Decline All</button>
+          </div>
+
+
+        </div>
+
+        <!-- popup 15 -->
+        <h2 class="pt-30">All Offers Declined</h2>
+        <div class="freeze-cms-popup text-center ">
+          <div class="freeze-cms-cont">
+            <h2 class="text-red ">Decline All Offers?</h2>
+            <div class="w-70 mx-auto">
+              <p class="fw-medium text-14">
+                You have successfully declined allincoming offers for this listing</p>
+            </div>
+            <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+          </div>
+          <div class="freeze-popup-actions d-flex gap-1 ">
+            <button type="button" class="btn freeze-submit-btn w-100 text-blue">Okay</button>
+          </div>
+
+        </div>
+
+        <!-- popup 16 -->
+        <h2 class="pt-30">Purchase Request</h2>
+        <div class="freeze-cms-popup text-center">
+          <div class="freeze-cms-cont">
+            <h2 class="  text-green">Purchase Request</h2>
+            <p class="fw-medium text-14">
+              Do you wish to approve the request to purchase this vehicle?
+            </p>
+            <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+            <div class="text-14 pt-2 pb-2  incoming-offers " style="display: inline-flex; ">
+              <div class="text-secondary">submitted by </div>
+              <div class="d-flex align-items-center gap-10">
+                <img src="../../assets/images/super-admin.png" alt="user" class="rounded-circle">
+                <p><span>Business Name Here</span></p>
+              </div>
+              <p><span>Business Name Here</span></p>
+            </div>
+            <!-- Listing Price -->
+            <div class="bg-lightblue popup-price-badge my-2">
+              <span>Purchase Request:</span>
+              <span>£15,550</span>
+            </div>
+          </div>
+          <div class="freeze-popup-actions mt-2 d-flex gap-1 ">
+            <button type="button" class="btn freeze-cancel-btn w-50 "
+              data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn freeze-submit-btn w-50 text-red">Decline</button>
+            <button type="button"
+              class="btn freeze-submit-btn w-50 text-green text-nowrap">Approve
+              Purchase</button>
+          </div>
+
+        </div>
+
+        <!-- popup 17 -->
+        <h2 class="pt-30">Purchase Approved!</h2>
+        <div class="freeze-cms-popup text-center">
+          <div class="freeze-cms-cont">
+            <h2 class="text-green  ">Purchase Approved!</h2>
+            <p class="fw-medium text-12 mx-auto w-70">
+              You successfully approved this purchase request!</p>
+            <h4 class="text-dark fs-5">Mercedes–Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+            <!-- bg-color issue -->
+            <div
+              class="green-badge popup-price-badge my-2">
+              <span>Purchase Request:</span>
+              <span>£15,550</span>
+            </div>
+            <p class="freeze-note text-12 pt-20 text-dark ">
+              <strong>NOTE:</strong> The vehicles seller will be notified about the sale
+            </p>
+          </div>
+          <div class="offer-accept">
+            <div class="freeze-popup-actions ">
+              <button type="button" class="btn freeze-cancel-btn w-100 text-blue "
+                data-bs-dismiss="modal">Okay</button>
+            </div>
+          </div>
+
+        </div>
+        <!-- popup 18 -->
+        <h2 class="pt-30">Update Listing Price</h2>
+        <div class="freeze-cms-popup text-center ">
+          <div class="freeze-cms-cont update-listing  ">
+            <h2>Update Listing Price</h2>
+            <p class="fw-medium text-14">
+              Update the price of the vehicle on behalf of it’s seller.
+            </p>
+            <h4 class="text-dark fs-5 fw-bold">Mercedes-Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+            <!-- Listing Price -->
+
+            <div class="bg-lightblue popup-price-badge my-2">
+              <span class="fw-bold">Listing Price:</span>
+              <span class="fw-bold fs-5 ">£15,550</span>
+            </div>
+
+            <h5 class="text-dark fs-6 mt-3 fw-semibold fw-bold ">CAP Valuation</h5 class="text-dark fs-6 mt-3 fw-semibold ">
+            <div class="cap-box w-50 m-auto">
+              <div class="w-100 p-4 cap-clean ">
+                <div class="fw-semibold">Clean</div>
+                <div class="text-12 mb-5">(01/10/2025)</div>
+                <div class="fs-5 fw-bold">£15,599</div>
+              </div>
+            </div>
+            <!-- Your Offer -->
+            <div class="popup-price-badge border my-2 py-1">
+              <label for="updatedPrice18" class="mb-0 d-inline-block  fw-semibold">Updated Price:</label>
+             
+              <strong>£15,600</strong>
+            </div>
+          </div>
+          <div class="freeze-popup-actions">
+            <button type="button" class="btn freeze-cancel-btn w-50 " data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn freeze-submit-btn w-50 fw-semibold">Update</button>
+          </div>
+        </div>
+        <!-- popup 19 -->
+        <h2 class="pt-30">List Vehicle for Sale</h2>
+        <div class="freeze-cms-popup text-center ">
+          <div class="freeze-cms-cont update-listing  ">
+            <h2 class="  text-green">List Vehicle for Sale</h2>
+            <p class="fw-medium text-14">
+              Before submitting, set a reasonable listing price for this vehicle.
+            </p>
+            <h4 class="text-black fs-5 fw-bold">Mercedes-Benz EQA 250</h4>
+            <div class="text-12 text-lightblue fw-semibold ">
+              140kW AMG Line Premium 66.5kWh 5dr Auto
+            </div>
+            <div class="active-plate-badge m-2"> AB12 CDE</div>
+            <!-- Listing Price -->
+            <h5 class="text-dark fs-6 mt-3 fw-bold ">CAP Valuation</h5 class="text-dark fs-6 mt-3 fw-semibold ">
+            <div class="cap-box w-50 m-auto">
+              <div class="w-100 p-4 cap-clean ">
+                <div class="fw-semibold">Clean</div>
+                <div class="text-12 mb-5">(01/10/2025)</div>
+                <div class="fs-5 fw-bold">£15,599</div>
+              </div>
+            </div>
+            <!-- Your Offer -->
+            <div class="popup-price-badge border my-2 py-1">
+              <label for="listingPrice19" class="mb-0 d-inline fw-semibold text-nowrap ">Listing Price:</label>
+
+              <input id="listingPrice19" type="text"
+                class="form-control border-0 shadow-none bg-transparent flex-grow-1">
+            </div>
+          </div>
+          <div class="freeze-popup-actions mt-2 d-flex gap-1 ">
+            <button type="button" class="btn freeze-cancel-btn w-50 "
+              data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn freeze-submit-btn w-50 text-blue ">Save as
+              Draft</button>
+            <button type="button" class="btn freeze-submit-btn w-50 text-green">List
+              Vehicle</button>
+          </div>
+
+        </div>
+        <!-- popup 20 -->
+        <h2 class="pt-30">Vehicle Listed</h2>
+        <div class="freeze-cms-popup text-center ">
+          <div class="freeze-cms-cont">
+            <h2 class="text-green ">Vehicle Listed</h2>
+            <div class="w-70 mx-auto">
+              <p class="fw-medium text-14">
+                Vehicle successfully listed for sale!
+                The vehicles Seller has been alerted.</p>
+            </div>
+          </div>
+          <div class="freeze-popup-actions d-flex gap-1 ">
+            <button type="button" class="btn freeze-submit-btn w-100 text-blue">Okay</button>
+          </div>
+
+        </div>
+        <!-- popup 21 -->
+        <h2 class="pt-30">Saved as Draft</h2>
+        <div class="freeze-cms-popup text-center ">
+          <div class="freeze-cms-cont">
+            <h2 class="text-primary-700 ">Saved as Draft</h2>
+            <div class="w-90 mx-auto">
+              <p class="fw-medium text-14">
+                The vehicle has been successfully stored in the Trader’s Drafts.
+                You can list this vehicle for sale at any time in ‘Drafts’.</p>
+            </div>
+          </div>
+          <div class="freeze-popup-actions d-flex gap-1 ">
+            <button type="button" class="btn freeze-submit-btn w-100 text-primary-700">Okay</button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

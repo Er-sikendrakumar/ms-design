@@ -1,0 +1,675 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Active Listing Register Vehicle</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body pb-40">
+      <div class="container-fluid px-0 create-account-page pb-40">
+        <section class="account-form-card mb-3 bg-white">
+          <div class="account-card-header">
+            <div class="d-flex align-items-center gap-10">
+              <h2 class="mb-0 account-main-title ps-1">Vehicle Details</h2>
+            </div>
+            <div class="d-flex align-item-center gap-10">
+              <button type="button"
+                class="btn incoming-btn incoming-btn-deny text-12 text-white min-w-150 btn-red ">Delete Vehicle</button>
+              <button type="button" class="btn btn-view">Save Exit</button>
+              <button type="button" class="btn btn-green">Submit & Continue</button>
+            </div>
+          </div>
+
+          <hr class="section-divider">
+
+          <div class="d-flex justify-content-between align-items-center flex-wrap gap-10 mb-3">
+            <h3 class="title-18 mb-0">Nominate Trader</h3>
+          </div>
+
+          <div class="row g-60">
+            <div class="col-12 col-lg-4">
+              <div class="field-row">
+                <label for=" class="form-label">Business Name <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected=">Start Typing.....</option>
+                </select>
+                <p class="field-help mb-0">
+                  <img src="../../assets/images/form/material-symbols.svg" alt="info icon">
+                  Specify the Business this vehicle will be registered under.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+              <div class="field-row">
+                <label for=" class="form-label">Trader Full Name <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected=">Start Typing.....</option>
+                </select>
+                <p class="field-help mb-0">
+                  <img src="../../assets/images/form/material-symbols.svg" alt="info icon">
+                  Specify the trader that will sell this vehicle directly.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="account-form-card bg-white">
+          <h3 class="title-18 mb-4">Vehicle Overview</h3>
+
+          <div class="row g-60">
+
+            <!-- LEFT COLUMN -->
+            <div class="col-12 col-xl-4">
+
+              <div class="field-row">
+                <label for=" class="form-label">Registration Plate <span class="required-mark">*</span></label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="Input Text">
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Make <span class="required-mark">*</span></label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="Autofill">
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Model <span class="required-mark">*</span></label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="Autofill">
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Variant <span class="required-mark">*</span></label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="Autofill">
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Vehicle Type <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected>Autofill</option>
+                </select>
+              </div>
+
+              <div class="field-row mt-20">
+                <label for=" class="form-label">Mileage <span class="required-mark">*</span></label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="Input Text">
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Mileage Warranted? <span class="required-mark">*</span></label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="Input Text">
+              </div>
+
+              <div class="field-row mt-20">
+                <label for=" class="form-label">Services <span class="required-mark">*</span></label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="Input Text">
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Last Service <span class="required-mark">*</span></label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="dd/mm/yyyy">
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Keys <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected>1/2/3/4</option>
+                </select>
+              </div>
+              <div class="field-row mt-20">
+                <label for=" class="form-label">Vehicle Status <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected=">Select Option</option>
+                </select>
+              </div>
+              <div class="field-row">
+                <label for=" class="form-label">Timescale <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected=">Select Option</option>
+                </select>
+              </div>
+              <div class="field-row mt-20">
+                <label for=" class="form-label">Vehicle Colour <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected=">Autofill</option>
+                </select>
+              </div>
+              <div class="field-row">
+                <label for=" class="form-label">Transmission <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected=">Autofill</option>
+                </select>
+              </div>
+
+            </div>
+
+            <!-- MIDDLE COLUMN -->
+            <div class="col-12 col-xl-4">
+
+              <div class="field-row">
+                <label for=" class="form-label">Fuel Type <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected>Autofill</option>
+                </select>
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Body Type <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected>Autofill</option>
+                </select>
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Engine Size <span class="required-mark">*</span></label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="Autofill">
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Previous Owners <span class="required-mark">*</span></label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="Autofill">
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Last Registration Date</label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="Autofill">
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Reg. Plate Number <span class="required-mark">*</span></label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="Autofill">
+              </div>
+
+              <div class="field-row mt-25">
+                <label for=" class="form-label">Private Plate <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected>Select Option</option>
+                </select>
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Is it staying on the vehicle? <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected>Select Option</option>
+                </select>
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Original Reg. Plate</label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="Input">
+              </div>
+
+              <div class="field-row mt-25">
+                <label for=" class="form-label">V5 Available? <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected>Select Option</option>
+                </select>
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">How many V5 Pages? <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected>Select Option</option>
+                </select>
+              </div>
+              <div class="field-row mt-25">
+                <label for=" class="form-label">Showing Finance? <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected=">Select Option</option>
+                </select>
+              </div>
+              <div class="field-row">
+                <label for=" class="form-label">HPI Clear? <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected=">Select Option</option>
+                </select>
+              </div>
+              <div class="field-row">
+                <label for=" class="form-label">Ex-Taxi? <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected=">Autofill</option>
+                </select>
+              </div>
+
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="col-12 col-xl-4">
+
+              <div class="field-row">
+                <label for=" class="form-label">Import? <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected>Select Option</option>
+                </select>
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">Modified? <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected>Select Option</option>
+                </select>
+              </div>
+              <div class="field-row d-flex flex-column align-items-start notes-field border-0">
+                <label for=" class="form-label">Describe Modifications</label>
+                <textarea class="form-control input-blue notes-input" rows="5" cols="50"
+                  style="height: 50px !important; min-height: 50px;"></textarea>
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label">VAT Type <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected>Select Option</option>
+                </select>
+              </div>
+
+              <div class="field-row">
+                <label for=" class="form-label" for="vehicleLocation">Vehicle Location <span class="required-mark">*</span></label>
+                <select id="vehicleLocation" class="form-select form-select-sm input-blue">
+                  <option selected>Select Option</option>
+                </select>
+              </div>
+
+              <div class="field-row compact-field notes-field d-flex flex-column border-0">
+                <label for=" for=" class="form-label">Additional Vehicle Information</label>
+                <textarea class="form-control input-blue notes-input" rows="5"
+                  style="height: 100px !important; min-height: 100px;"></textarea>
+              </div>
+
+              <div class="pt-30"></div>
+
+              <div class="field-row d-flex flex-column align-items-start gap-10 border-0">
+                <label class="form-label">Additional Photos</label>
+
+                <div class="d-flex flex-wrap gap-10 mt-2 w-100" id="photoContainer">
+                  <div class="upload-thumb upload-slot" data-index="0"></div>
+                  <div class="upload-thumb upload-slot" data-index="1"></div>
+                  <div class="upload-thumb upload-slot" data-index="2"></div>
+                  <div class="upload-thumb upload-slot" data-index="3"></div>
+                </div>
+                <input type="file" id="additionalPhotos" class="d-none" accept="image/*">
+              </div>
+
+            </div>
+
+          </div>
+        </section>
+
+        <section class="account-form-card mt-3 bg-white">
+          <h3 class="title-18 mb-4">Exterior Damages</h3>
+          <!-- Top Checkbox -->
+          <div class="form-check d-flex align-items-center gap-10 mb-4 additional-check pt-20">
+            <input class="form-check-input m-0" type="checkbox" id="noAdditionalLocation">
+            <label for=" class="form-check-label text-14" for="noAdditionalLocation">
+              This vehicle has no exterior / bodywork damages worth noting
+              <span class="check-note text-danger">(If selected, hide the rest of this section)</span>
+            </label>
+          </div>
+          <div class="row g-60 align-items-end mb-4">
+
+            <!-- LEFT COLUMN -->
+            <div class="col-12 col-xl-5">
+              <h3 class="title-18 mb-3 mt-20">Exterior Damages</h3>
+              <div class="field-row">
+                <label for=" class="form-label">Damage Locator <span class="required-mark">*</span></label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="Location Name">
+              </div>
+
+              <div class="field-row d-flex flex-column align-items-start notes-field border-0 mt-20">
+                <img src="../../assets/images/exterior-damage-car.png" alt=">
+              </div>
+            </div>
+            <!-- RIGHT COLUMN -->
+            <div class="col-12 col-xl-4">
+              <div class="field-row compact-field notes-field d-flex flex-column border-0">
+                <label for=" class="form-label">Additional Vehicle Information</label>
+                <textarea class="form-control input-blue notes-input" rows="5"></textarea>
+              </div>
+
+              <div class="field-row d-flex flex-column align-items-start gap-10 border-0">
+                <label class="form-label">Additional Photos</label>
+
+                <div class="d-flex flex-wrap gap-10 mt-2 w-100" id="photoContainer">
+                  <div class="upload-thumb upload-slot" data-index="0"></div>
+                  <div class="upload-thumb upload-slot" data-index="1"></div>
+                  <div class="upload-thumb upload-slot" data-index="2"></div>
+                  <div class="upload-thumb upload-slot" data-index="3"></div>
+                </div>
+                <input type="file" id="additionalPhotos" class="d-none" accept="image/*">
+              </div>
+
+            </div>
+            <div class="col-12 col-xl-3 ">
+              <!-- Buttons -->
+              <div class="d-flex justify-content-end gap-10 mt-4">
+                <button type="button" class="btn btn-view">Reset Fields</button>
+                <button type="button" class="btn btn-green">Report Damage </button>
+              </div>
+            </div>
+          </div>
+          <!-- Exterior Damage Repor -->
+          <div class="row pt-40 mt-10">
+            <div class="col-lg-3">
+              <div class=" d-flex flex-column align-items-start ">
+                <h3 class="active-section-title mb-3">Exterior Damage Report</h3>
+                <div class="active-damage-item w-100 ">
+                  <div class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png"
+                      alt="Damage icon"> O/S Front Doorhandle</div><img
+                    src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon">
+                </div>
+                <div class="active-damage-item w-100">
+                  <div class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png"
+                      alt="Damage icon"> N/S Rear Wheel Arch</div><img
+                    src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon">
+                </div>
+                
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Interior Damages -->
+        <section class="account-form-card mt-3 bg-white">
+          <h3 class="title-18 mb-4">Interior Damages</h3>
+          <!-- Top Checkbox -->
+          <div class="form-check d-flex align-items-center gap-10 mb-4 additional-check pt-20">
+            <input class="form-check-input m-0" type="checkbox" id="noAdditionalLocation3">
+            <label for="noAdditionalLocation3" class="form-check-label text-14">
+              This vehicle has no interior damages worth noting
+              <span class="check-note text-danger">(If selected, hide the rest of this section)</span>
+            </label>
+          </div>
+          <h3 class="title-18 mb-4 mt-30">Report Damage</h3>
+          <div class="row g-60 mt-10 mb-4">
+
+            <!-- LEFT COLUMN -->
+            <div class="col-12 col-xl-5">
+              
+              <div class="field-row">
+                <label for=" class="form-label">Location Damage <span class="required-mark">*</span></label>
+                <input type="text" class="form-control form-control-sm input-blue" placeholder="Location Name">
+              </div>
+              <div class="field-row compact-field notes-field d-flex flex-column border-0">
+                <label for=" class="form-label">Description of Damage <span class="required-mark">*</span></label>
+                <textarea class="form-control input-blue notes-input" rows="5"></textarea>
+              </div>
+            </div>
+            <!-- RIGHT COLUMN -->
+            <div class="col-12 col-xl-4">
+              <div class="field-row d-flex flex-column align-items-start gap-10 border-0">
+                <label class="form-label">Additional Photos</label>
+
+                <div class="d-flex flex-wrap gap-10 mt-2 w-100" id="photoContainer">
+                  <div class="upload-thumb upload-slot" data-index="0"></div>
+                  <div class="upload-thumb upload-slot" data-index="1"></div>
+                  <div class="upload-thumb upload-slot" data-index="2"></div>
+                  <div class="upload-thumb upload-slot" data-index="3"></div>
+                </div>
+                <input type="file" id="additionalPhotos" class="d-none" accept="image/*">
+              </div>
+              <div class="d-flex justify-content-end gap-10 mt-4">
+                <button type="button" class="btn btn-view">Reset Fields</button>
+                <button type="button" class="btn btn-green">Report Damage</button>
+              </div>
+            </div>
+          </div>
+          <!-- Exterior Damage Repor -->
+          <div class="row pt-40 mt-10">
+            <div class="col-lg-3">
+              <div class=" d-flex flex-column align-items-start ">
+                <h3 class="active-section-title mb-3">Interior Damages Reported</h3>
+                <div class="active-damage-item w-100 ">
+                  <div class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png"
+                      alt="Damage icon"> Drivers Seatbelt</div><img
+                    src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon">
+                </div>
+                <div class="active-damage-item w-100">
+                  <div class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png"
+                      alt="Damage icon"> Steering Wheel Leather Tears</div><img
+                    src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon">
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tyre health Report -->
+        <section class="account-form-card mt-3 bg-white">
+          <div class="row g-60 align-items-start mb-4">
+            <!-- LEFT COLUMN -->
+            <div class="col-12 col-xl-3">
+              <h3 class="title-18 mb-4">Tyre Health Report</h3>
+              <!-- Top Checkbox -->
+              <div class="form-check d-flex align-items-center gap-10 mb-4 additional-check pt-20">
+                <input class="form-check-input m-0" type="checkbox" id="noAdditionalLocation2">
+                <label for="noAdditionalLocation2" class="form-check-label text-14">
+                  All treads are over 3mm in depth
+                </label>
+              </div>
+              <h3 class="title-18 mb-4 mt-30">Manual Input</h3>
+
+              <div class="field-row d-flex flex-column align-items-start notes-field border-0 mt-20">
+                <img src="../../assets/images/manual-input.png" alt=">
+              </div>
+            </div>
+            <!-- RIGHT COLUMN -->
+            <div class="col-12 col-xl-3">
+              <h3 class="title-18 mb-4">Mechanical Health Report</h3>
+              <!-- Top Checkbox -->
+              <div class="form-check d-flex  gap-10 mb-4 additional-check pt-20">
+                <input class="form-check-input m-0" type="checkbox" id="noAdditionalLocation1">
+                <label class="form-check-label text-14" for="noAdditionalLocation">
+                  There are no electrical or mechanical issues with this vehicle worth noting.
+                </label>
+              </div>
+              <div class="field-row compact-field notes-field d-flex flex-column mt-30 border-0">
+                <label for=" class="form-label">Provide a Description of the Issues *</label>
+                <textarea class="form-control input-blue notes-input" rows="5"></textarea>
+              </div>
+
+            </div>
+          </div>
+
+        </section>
+
+        <div class="form-actions-bottom">
+          <div></div>
+          <a href="#" class="btn btn-back-top">Back to top</a>
+          <div class="d-flex align-item-center gap-10">
+            <button type="button"
+              class="btn incoming-btn incoming-btn-deny text-12 text-white min-w-150 btn-red ">Delete Vehicle</button>
+            <button type="button" class="btn btn-white border-0">Save as Draft</button>
+            <button type="button" class="btn btn-green">Submit & Continue</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

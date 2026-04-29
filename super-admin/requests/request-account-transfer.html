@@ -1,0 +1,286 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Request Account Transfer</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body">
+      <div class="container-fluid p-0">
+        <div class="row">
+          <div class="col-xl-12 col-xxl-8">
+            <div class="d-flex gap-10 text-14" >
+              <div class="active-listing-left w-100">
+                <section class="active-listing-card shadow-sm border-0 px-20 me-3">
+                  <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center gap-10">
+                      <h2 class="mb-0 d-flex align-items-center gap-10">
+                        <img src="../../assets/images/form/left-arrow.svg" alt="Arrow Icon" class="activity-log-close-trigger">Account Transfer
+                      </h2>
+                      <p class="mb-0 text-14 text-gray">Requested 17h ago</p>
+                    </div>
+                    <div class="d-flex gap-10">
+                      <button class="btn  btn-red text-12 btn-sm">Decline</button>
+                      <button class="btn  btn-green px-20 py-1 text-12">Approve</button>
+                    </div>
+                  </div>
+                </section>
+                <div class="report-wrapper d-flex gap-20 position-relative">
+                  <section class="active-listing-card shadow-sm border-0 px-30">
+                    <div class="d-flex align-items-center gap-10 justify-content-between mb-16">
+                      <h3 class="active-section-title text-primary-700  mb-0 text-22">Requested by</h3>
+                        <button class="btn btn-view fw-semibold activity-log-btn text-12 btn-sm px-10" data-activity-target="#reportActivityLogsSidebar">View Profile</button>
+                    </div>
+                    <div class="active-seller-card border-0 pt-0">
+                      <div >
+                        <div class="d-flex flex-column align-items-center justify-content-center text-center">
+                          <img src="../../assets/images/super-admin.png" alt="Seller profile" class=" style="width: 70px;">
+                          <h3 class="mt-20 mb-10">Carlos Juanipo</h3>
+                          <div class="orange-badge"><span class="orange-badge-icon">A</span>Account Manager</div>
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+                  <section class="active-listing-card shadow-sm border-0 px-30 position-relative">
+                    <img src="../../assets/images/green-arrow-left.png" class="img-fluid green-arrow" alt="arrow">
+                    <div class="d-flex align-items-center gap-10 justify-content-between mb-16">
+                      <h3 class="active-section-title text-primary-700 mb-0">Account for Transfer</h3>
+                        <button class="btn btn-view fw-semibold activity-log-btn" data-activity-target="#reportActivityLogsSidebar">View Profile</button>
+                    </div>
+                    <div class="active-seller-card border-0 pt-0">
+                      <div class="active-seller-row">
+                        <div class="w-50 text-center">
+                          <img src="../../assets/images/profile-leader.png" alt="Seller profile" class=" style="width: 70px;">
+                          <h3 class="mt-20 mb-10">Paul Tomlinson</h3>
+                          <div class="leader-badge">Lead Trader</div>
+                        </div>
+                        <div class="w-50">
+                          <div> 
+                            <div class="active-contact-row gap-10 mb-5 mt-10"><img src="../../assets/images/lead/business-name.svg" alt="Envelope icon"> Business Name</div>
+                            <p class="text-orange text-400" >Stratford Motors & Vans</p>
+                          </div>
+                          <div> 
+                            <div class="active-contact-row gap-10 mb-5 mt-10"><img src="../../assets/images/lead/email.svg" alt="Envelope icon"> Email</div>
+                            <a href="mailto:jim@stratfordmandv.co.uk" class="text-orange text-400" >jim@stratfordmandv.co.uk</a>
+                          </div>
+                          <div> 
+                            <div class="active-contact-row gap-10 mb-5 mt-10"><img src="../../assets/images/lead/phone.svg" alt="Envelope icon"> Phone</div>
+                            <p class="text-orange text-400" >07356678012</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                     <img src="../../assets/images/light-arrow-left.png" class="img-fluid light-arrow" alt="arrow">
+                  </section>
+                   <section class="active-listing-card shadow-sm border-0 px-30">
+                    <div class="d-flex align-items-center gap-10 justify-content-between mb-16">
+                      <h3 class="active-section-title text-primary-700  mb-0 text-22">Current Manager</h3>
+                        <button class="btn btn-view fw-semibold activity-log-btn text-12 btn-sm px-10" data-activity-target="#reportActivityLogsSidebar">View Profile</button>
+                    </div>
+                    <div class="active-seller-card border-0 pt-0">
+                      <div >
+                        <div class="d-flex flex-column align-items-center justify-content-center text-center">
+                          <img src="../../assets/images/super-admin.png" alt="Seller profile" class=" style="width: 70px;">
+                          <h3 class="mt-20 mb-10">Carlos Juanipo</h3>
+                          <div class="orange-badge"><span class="orange-badge-icon">A</span>Account Manager</div>
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+                </div>
+            
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

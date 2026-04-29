@@ -1,0 +1,1468 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Account Managers Office Profile Copy</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body">
+      <div class="container-fluid p-0 ">
+        <div class="row g-2">
+          <div class="col-xl-3">
+            <div class="admin-card admin-profile pt-10"> 
+              <section class="active-listing-card border-0">
+                <div class="active-listing-title text-dark mb-1 d-flex align-items-center gap-10">
+                    <img src="../../assets/images/form/left-arrow.svg" alt="Arrow Icon">
+                  </div>
+                <div class="text-center">
+                <div class="admin-profile-avatar">
+                  <img src="../../assets/images/business-icon.jpg" alt="User">
+                </div>
+                <h2 class="admin-profile-name">Sam Anderson</h2>
+                <span class="violet-badge"><span class="violet-badge-icon">O</span>Office Manager</span>
+                 <div class="admin-divider"></div>
+                </div>
+                <h4>Contact Details</h4>
+                <div class="active-seller-card">
+                  <div class="active-contact-row mb-15 text-primary-700"><img src="../../assets/images/lead/email.png" alt="Envelope icon"> gmannion@pelicancars.com</div>
+                  <div class="active-contact-row mb-20 text-primary-700"><img src="../../assets/images/lead/phone.png" alt="Phone icon"> 07356678012</div>
+                </div>
+                <div class="admin-details-header justify-content-center mt-10">
+                    <button class="btn admin-btn-light w-100">User Option</button>
+                    <button class="btn admin-btn-light w-100">Edit Profile</button>
+                  </div>
+              </section>
+            </div>
+          </div>
+          <!-- Right side col-8 -->
+          <div class="col-xl-9">
+            <div class="container-fluid">
+                <div class="d-flex align-items-center gap-10 mb-0 justify-content-between">
+                <div class="account-manager-tabs nav nav-tabs vehicle-drafts-tabs border-0 " id="vehicleDraftTabs" role="tablist">
+                    <button class="nav-item nav-link active" id="my-accounts-tab" data-bs-toggle="tab"
+                    data-bs-target="#my-accounts-pane" type="button" role="tab" aria-controls="my-accounts-pane"
+                    aria-selected="true">Managed Accounts</button>
+                    <button class="nav-item nav-link" id="account-assistance-tab" data-bs-toggle="tab"
+                    data-bs-target="#account-assistance-pane" type="button" role="tab" aria-controls="account-assistance-pane"
+                    aria-selected="false">Account Assistance</button>
+                    <button class="nav-item nav-link" id="trade-activity-tab" data-bs-toggle="tab"
+                    data-bs-target="#trade-activity-pane" type="button" role="tab" aria-controls="trade-activity-pane"
+                    aria-selected="false">Trade Activity</button>
+                    <button class="nav-item nav-link" id="finances-tab" data-bs-toggle="tab"
+                    data-bs-target="#finances-pane" type="button" role="tab" aria-controls="finances-pane"
+                    aria-selected="false">Finances</button>
+                    <button class="nav-item nav-link" id="analytics-tab" data-bs-toggle="tab"
+                    data-bs-target="#analytics-pane" type="button" role="tab" aria-controls="analytics-pane"
+                    aria-selected="false">Analytics</button>
+                </div>
+                <div class="d-flex gap-10">
+                    <button class="btn btn btn-white border-0 border-0 vehicle-refresh-btn">Activity Log</button>
+                    <button class="btn btn btn-white border-0 border-0 vehicle-refresh-btn">Refresh</button>
+                </div>
+                </div>
+                <div class="vehicle-drafts-page card card-custom p-3 p-lg-4 ronded-top-left-0 ">
+
+                <div class="tab-content" id="vehicleDraftTabContent">
+                    <!-- Account Manager -->
+                    <div class="tab-pane fade show active" id="my-accounts-pane" role="tabpanel"
+                        aria-labelledby="my-accounts-tab">
+                        <div class="d-flex align-items-center gap-10 mb-2 justify-content-between mb-20">
+                            <h2 class="mb-0 vehicle-drafts-title text-nowrap">Managed Accounts</h2>
+                            <div class="d-flex align-items-center gap-10 vehicle-account-count-wrap">
+                            <span class="violet-badge"><span class="violet-badge-icon">O</span>Office Manager</span>
+                            </div>
+                        </div>
+                        <div class="blue-line"></div>
+                        <div class="row">
+                            <div class="col-lg-9">
+                                <div class="d-flex align-items-center gap-5 mb-2 justify-content-start">
+                                <div class="active-detail-row text-14 w-100"><span class="text-primary-700">Current Accounts Managed</span><span>28</span></div>
+                                <div class="active-detail-row text-14 w-100"><span class="text-primary-700">Active Account</span><span>145</span></div>
+                                </div>
+                                <div class="d-flex align-items-center gap-5 mb-2 justify-content-start ">
+                                <div class="active-detail-row text-14  w-100"><span class="text-primary-700">All-Time Total Accounts Managed</span><span>145</span></div>
+                                <div class="active-detail-row text-14 w-100"><span class="text-primary-700">Inactive Account</span><span>12</span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Managed Accounts -->
+                        <div class="account-managers-tabs">
+                            <div class="d-flex align-items-center gap-10 mt-3 justify-content-between mb-0">
+                                <div class="nav nav-tabs vehicle-drafts-tabs border-0" id="accountsTabs" role="tablist">
+                                    <button class="nav-link active" id="accounts-my-tab" data-bs-toggle="tab" data-bs-target="#accounts-my-pane" type="button" role="tab" aria-controls="accounts-my-pane" aria-selected="false" tabindex="-1">
+                                    Active Accounts
+                                    </button>
+                                    <button class="nav-link " id="accounts-all-tab" data-bs-toggle="tab" data-bs-target="#inactive-accounts" type="button" role="tab" aria-controls="accounts-all-pane" aria-selected="true">
+                                    Inactive Accounts
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Managed Accounts Active Inactive -->
+                            <div class="tab-content" id="accountsTabsContent">
+                                <!-- Managed Accounts Active -->
+                            <div class="tab-pane fade show active" id="accounts-my-pane" role="tabpanel"
+                                aria-labelledby="accounts-my-tab">
+                                <!-- Account Manager Content -->
+                                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                                <table id="vehicleDraftTableAll23"
+                                    class="table align-middle active-listing-table vehicle-drafts-table-js custom-table mb-0">
+                                    <thead>
+                                    <tr>
+                                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                                        <th><span class="sort-mark">&uarr;&darr;</span> Account</th>
+                                        <th><span class="sort-mark">&uarr;&darr;</span> Business Name</th>
+                                        <th class="text-center">Status</th>
+                                        <th> Location</th>
+                                        <th> Team</th>
+                                        <th class=" text-center"><span class="sort-mark text-center">&uarr;&darr;</span>Transactions</th>
+                                        <th class="text-center">Actions</th>
+                                    </tr>
+                                    </thead>
+                                    <tbody>
+                                <tr>
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                              
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        
+                                        <td>0105</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">123</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center"> 
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                         
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                  
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td class=" text-center">0</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">    
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                          
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                            
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                           
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                         
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                            
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                         
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                           
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                  
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                           
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                    
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                          
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                  
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                          
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                 
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    
+
+                                    </tbody>
+                                </table>
+                                </div>
+                                <div class="save-spreadsheet-wrap">
+                                <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                                </button>
+                                </div>
+                            </div>
+
+                            <!-- Managed Accounts Inactive -->
+                            <div class="tab-pane fade show " id="inactive-accounts" role="tabpanel"
+                                aria-labelledby="accounts-my-tab">
+                                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                                <table id="vehicleDraftTableAll23"
+                                    class="table align-middle active-listing-table vehicle-drafts-table-js custom-table mb-0">
+                                    <thead>
+                                    <tr class="active-listing-selected odd even">
+                                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                                        <th><span class="sort-mark">&uarr;&darr;</span> Account</th>
+                                        <th><span class="sort-mark">&uarr;&darr;</span> Business Name</th>
+                                        <th class="text-center">Status</th>
+                                        <th> Location</th>
+                                        <th> Team</th>
+                                        <th class=" text-center"><span class="sort-mark text-center">&uarr;&darr;</span>Transactions</th>
+                                        <th class="text-center">Actions</th>
+                                    </tr>
+                                    </thead>
+                                    <tbody>
+                                <tr class="active-listing-selected odd even">
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                              
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">
+                                        
+                                        <td>0105</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">123</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even" >
+                                        
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center"> 
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                         
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                  
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td class=" text-center">0</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">    
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                          
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">
+                                        
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                            
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                           
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                         
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                            
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                         
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                           
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                  
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">
+                                        
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                           
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                    
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                          
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                  
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                          
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                 
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    
+
+                                    </tbody>
+                                </table>
+                                </div>
+                                <div class="save-spreadsheet-wrap">
+                                <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                                </button>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Archived -->
+                    <div class="tab-pane fade" id="account-assistance-pane" role="tabpanel" aria-labelledby="account-assistance-tab">
+                    <div class="d-flex align-items-center gap-10 mb-2 justify-content-between mb-20">
+                        <h2 class="mb-0 vehicle-drafts-title text-nowrap">Managed Accounts</h2>
+                        <small class="ms-brand-color text-primary">Showing
+                        <span class="border text-dark p-1 rounded-2 vehicle-account-count">10</span>
+                        accounts
+                        </small>
+                    </div>
+                    <!-- Archived-->
+                    <div class="account-managers-tabs">
+                    
+                        <div class="tab-content mt-30" id="listingTabsContent">
+
+                        <div class="tab-pane fade show active" id="listing-available-pane" role="tabpanel"
+                            aria-labelledby="listing-available-tab">
+                            <!-- My Accounts Content -->
+                            <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                            <table id="vehicleDraftTableAll4"
+                                class="table align-middle active-listing-table vehicle-drafts-table-js custom-table mb-0">
+                                <thead>
+                                <tr>
+                                    <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                                    <th><span class="sort-mark">&uarr;&darr;</span> Account</th>
+                                    <th><span class="sort-mark">&uarr;&darr;</span> Business</th>
+                                    <th> Status</th>
+                                    <th> Location</th>
+                                    <th> Team</th>
+                                    <th><span class="sort-mark text-center">&uarr;&darr;</span> Transactions</th>
+                                    <th class="text-center">Actions</th>
+                                </tr>
+                                </thead>
+                                <tbody>
+                            <tr>
+                                    <td>0106</td>
+                                    <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                    <td>Company Name </td>
+                                    <td class="text-center"><span class="green-badge">Active</span></td>
+                                    <td class="text-center">231</td>
+                                    <td class="text-center">0</td>
+                                    <td class="text-center">0</td>
+                                    <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                            <button class="btn btn-view btn-sm">View Profile</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    
+                                    <td>0105</td>
+                                    <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                    <td>Company Name </td>
+                                    <td class="text-center"><span class="green-badge">Active</span></td>
+                                    <td class="text-center">123</td>
+                                    <td class="text-center">21</td>
+                                    <td class="text-center">0</td>
+                                    <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                            
+                                            <button class="btn btn-view btn-sm">View Profile</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    
+                                    <td>0106</td>
+                                    <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                    <td>Company Name </td>
+                                    <td class="text-center"><span class="green-badge">Active</span></td>
+                                    <td class="text-center">231</td>
+                                    <td class="text-center">0</td>
+                                    <td class="text-center">0</td>
+                                    <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                            
+                                            <button class="btn btn-view btn-sm">View Profile</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    
+                                    <td>0106</td>
+                                    <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                    <td>Company Name </td>
+                                    <td class="text-center"><span class="green-badge">Active</span></td>
+                                    <td class="text-center">231</td>
+                                    <td class="text-center">0</td>
+                                    <td class="text-center">0</td>
+                                    <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                            
+                                            <button class="btn btn-view btn-sm">View Profile</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    
+                                    <td>0106</td>
+                                    <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                    <td>Company Name </td>
+                                    <td class="text-center"><span class="green-badge">Active</span></td>
+                                    <td class="text-center">231</td>
+                                    <td class="text-center">0</td>
+                                    <td class="text-center">0</td>
+                                    <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                            
+                                            <button class="btn btn-view btn-sm">View Profile</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    
+                                    <td>0106</td>
+                                    <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                    <td>Company Name </td>
+                                    <td class="text-center"><span class="green-badge">Active</span></td>
+                                    <td class="text-center">231</td>
+                                    <td class="text-center">0</td>
+                                    <td class="text-center">0</td>
+                                    <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                            
+                                            <button class="btn btn-view btn-sm">View Profile</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    
+                                    <td>0106</td>
+                                    <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                    <td>Company Name </td>
+                                    <td class="text-center"><span class="green-badge">Active</span></td>
+                                    <td class="text-center">231</td>
+                                    <td class="text-center">0</td>
+                                    <td class="text-center">0</td>
+                                    <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                            
+                                            <button class="btn btn-view btn-sm">View Profile</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <t>
+                                    
+                                    <td>0106</td>
+                                    <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                    <td>Company Name </td>
+                                    <td class="text-center"><span class="green-badge">Active</span></td>
+                                    <td class="text-center">231</td>
+                                    <td class="text-center">0</td>
+                                    <td class="text-center">0</td>
+                                    <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                            
+                                            <button class="btn btn-view btn-sm">View Profile</button>
+                                        </div>
+                                    </td>
+                                </t>
+                                <tr>
+                                    
+                                    <td>0106</td>
+                                    <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                    <td>Company Name </td>
+                                    <td class="text-center"><span class="green-badge">Active</span></td>
+                                    <td class="text-center">231</td>
+                                    <td class="text-center">0</td>
+                                    <td class="text-center">0</td>
+                                    <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                            
+                                            <button class="btn btn-view btn-sm">View Profile</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    
+                                    <td>0106</td>
+                                    <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                    <td>Company Name </td>
+                                    <td class="text-center"><span class="green-badge">Active</span></td>
+                                    <td class="text-center">231</td>
+                                    <td class="text-center">0</td>
+                                    <td class="text-center">0</td>
+                                    <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                            
+                                            <button class="btn btn-view btn-sm">View Profile</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    
+                                    <td>0106</td>
+                                    <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                    <td>Company Name </td>
+                                    <td class="text-center"><span class="green-badge">Active</span></td>
+                                    <td class="text-center">231</td>
+                                    <td class="text-center">0</td>
+                                    <td class="text-center">0</td>
+                                    <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                            
+                                            <button class="btn btn-view btn-sm">View Profile</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    
+                                    <td>0106</td>
+                                    <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                    <td>Company Name </td>
+                                    <td class="text-center"><span class="green-badge">Active</span></td>
+                                    <td class="text-center">231</td>
+                                    <td class="text-center">0</td>
+                                    <td class="text-center">0</td>
+                                    <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                            
+                                            <button class="btn btn-view btn-sm">View Profile</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    
+                                    <td>0106</td>
+                                    <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                    <td>Company Name </td>
+                                    <td class="text-center"><span class="green-badge">Active</span></td>
+                                    <td class="text-center">231</td>
+                                    <td class="text-center">0</td>
+                                    <td class="text-center">0</td>
+                                    <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                            
+                                            <button class="btn btn-view btn-sm">View Profile</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    
+                                    <td>0106</td>
+                                    <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                    <td>Company Name </td>
+                                    <td class="text-center"><span class="green-badge">Active</span></td>
+                                    <td class="text-center">231</td>
+                                    <td class="text-center">0</td>
+                                    <td class="text-center">0</td>
+                                    <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                            
+                                            <button class="btn btn-view btn-sm">View Profile</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                
+                                </tbody>
+                            </table>
+                            </div>
+                            <div class="save-spreadsheet-wrap">
+                            <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                                <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                            </button>
+                            </div>
+                        </div>
+
+                        </div>
+                    </div>
+
+                    </div>
+
+                     <!-- Trade Activity -->
+                    <div class="tab-pane fade" id="trade-activity-pane"  role="tabpanel" aria-labelledby="trade-activity-tab">
+                        <div class="d-flex align-items-center gap-10 mb-2 justify-content-between mb-20">
+                            <h2 class="mb-0 vehicle-drafts-title text-nowrap">Managed Accounts</h2>
+                            <div class="d-flex align-items-center gap-10 vehicle-account-count-wrap">
+                            <span class="violet-badge"><span class="violet-badge-icon">O</span>Office Manager</span>
+                            </div>
+                        </div>
+                        <div class="blue-line"></div>
+                        <div class="row">
+                            <div class="col-lg-9">
+                                <div class="d-flex align-items-center gap-5 mb-2 justify-content-start">
+                                <div class="active-detail-row text-14 w-100"><span class="text-primary-700">Current Accounts Managed</span><span>28</span></div>
+                                <div class="active-detail-row text-14 w-100"><span class="text-primary-700">Active Account</span><span>145</span></div>
+                                </div>
+                                <div class="d-flex align-items-center gap-5 mb-2 justify-content-start ">
+                                <div class="active-detail-row text-14  w-100"><span class="text-primary-700">All-Time Total Accounts Managed</span><span>145</span></div>
+                                <div class="active-detail-row text-14 w-100"><span class="text-primary-700">Inactive Account</span><span>12</span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Managed Accounts -->
+                        <div class="account-managers-tabs">
+                            <div class="d-flex align-items-center gap-10 mt-3 justify-content-between mb-0">
+                                <div class="nav nav-tabs vehicle-drafts-tabs border-0" id="accountsTabs" role="tablist">
+                                    <button class="nav-link active" id="trade-activity-tab" data-bs-toggle="tab" data-bs-target="#trade-activity-pane" type="button" role="tab" aria-controls="trade-activity-pane" aria-selected="false" tabindex="-1">
+                                    Active Accounts
+                                    </button>
+                                    <button class="nav-link " id="trade-inactive-accounts-tab" data-bs-toggle="tab" data-bs-target="#trade-inactive-accounts" type="button" role="tab" aria-controls="trade-inactive-accounts" aria-selected="true">
+                                    Inactive Accounts
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Managed Accounts Active Inactive -->
+                            <div class="tab-content" id="accountsTabsContent">
+                                <!-- Managed Accounts Active -->
+                            <div class="tab-pane fade show active" id="trade-activity-pane" role="tabpanel"
+                                aria-labelledby="trade-activity-tab">
+                                <!-- Account Manager Content -->
+                                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                                <table id="vehicleDraftTableAll234"
+                                    class="table align-middle active-listing-table vehicle-drafts-table-js custom-table mb-0">
+                                    <thead>
+                                    <tr>
+                                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                                        <th><span class="sort-mark">&uarr;&darr;</span> Account</th>
+                                        <th><span class="sort-mark">&uarr;&darr;</span> Business Name</th>
+                                        <th class="text-center">Status</th>
+                                        <th> Location</th>
+                                        <th> Team</th>
+                                        <th class=" text-center"><span class="sort-mark text-center">&uarr;&darr;</span>Transactions</th>
+                                        <th class="text-center">Actions</th>
+                                    </tr>
+                                    </thead>
+                                    <tbody>
+                                <tr>
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                              
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        
+                                        <td>0105</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">123</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center"> 
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                         
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                  
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td class=" text-center">0</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">    
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                          
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                            
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                           
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                         
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                            
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                         
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                           
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                  
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                           
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                    
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                          
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                  
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="green-badge">Active</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                          
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                 
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    
+
+                                    </tbody>
+                                </table>
+                                </div>
+                                <div class="save-spreadsheet-wrap">
+                                <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                                </button>
+                                </div>
+                            </div>
+
+                            <!-- Managed Accounts Inactive -->
+                            <div class="tab-pane fade show " id="trade-inactive-accounts" role="tabpanel"
+                                aria-labelledby="inactive-accounts-tab">
+                                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                                <table id="vehicleDraftTableAll2355 "
+                                    class="table align-middle active-listing-table vehicle-drafts-table-js custom-table mb-0">
+                                    <thead>
+                                    <tr class="active-listing-selected odd even">
+                                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                                        <th><span class="sort-mark">&uarr;&darr;</span> Account</th>
+                                        <th><span class="sort-mark">&uarr;&darr;</span> Business Name</th>
+                                        <th class="text-center">Status</th>
+                                        <th> Location</th>
+                                        <th> Team</th>
+                                        <th class=" text-center"><span class="sort-mark text-center">&uarr;&darr;</span>Transactions</th>
+                                        <th class="text-center">Actions</th>
+                                    </tr>
+                                    </thead>
+                                    <tbody>
+                                <tr class="active-listing-selected odd even">
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                              
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">
+                                        
+                                        <td>0105</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">123</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even" >
+                                        
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center"> 
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                         
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                  
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td class=" text-center">0</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">    
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                          
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">
+                                        
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                            
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                           
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                         
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                            
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                         
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                   
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                           
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                  
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">
+                                        
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                           
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                    
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                          
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                  
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="active-listing-selected odd even">                           
+                                        <td>0106</td>
+                                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> First Name Last Name</td>
+                                        <td>Company Name </td>
+                                        <td class="text-center"><span class="red-badge">Inactive</span></td>
+                                        <td class="text-center">231</td>
+                                        <td class="text-center">21</td>
+                                        <td class="cap-mint text-center">19</td>                          
+                                        <td><div class="d-flex gap-10 align-items-center justify-content-center">                                 
+                                                <button class="btn btn-view btn-sm">View Profile</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    
+
+                                    </tbody>
+                                </table>
+                                </div>
+                                <div class="save-spreadsheet-wrap">
+                                <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                                </button>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1142 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Finance Motorspace Account</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body">
+            <div class="container-fluid p-0 ">
+                <div class="row g-2">
+                    <!-- Right side col-12 -->
+                    <div class="col-xl-12">
+                        <div class="container-fluid">
+                            <div
+                                class="d-flex align-items-center gap-10 mb-20 justify-content-between position-relative">
+                                <div class="dropdown results-dropdown">
+                                    <span class="fw-semibold text-primary-600">Results from:</span>
+                                    <div class="position-relative">
+                                        <button class="btn btn-white dropdown-toggle d-flex align-items-center gap-10"
+                                            type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            <span class="text-muted">Select option</span>
+                                        </button>
+
+                                        <ul class="dropdown-menu shadow-sm" style=">
+                                            <li class="form-check">
+                                                <input class="form-check-input" type="checkbox" checked=" id="d7">
+                                                <label class="form-check-label" for="d7">Last 7 Days</label>
+                                            </li>
+
+                                            <li class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="d30">
+                                                <label class="form-check-label" for="d30">Last 30 Days</label>
+                                            </li>
+
+                                            <li class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="d90">
+                                                <label class="form-check-label" for="d90">Last 90 Days</label>
+                                            </li>
+
+                                            <li class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="d6m">
+                                                <label class="form-check-label" for="d6m">Last 6 Months</label>
+                                            </li>
+
+                                            <li class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="d12m">
+                                                <label class="form-check-label" for="d12m">Last 12 Months</label>
+                                            </li>
+
+                                            <li class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="custom">
+                                                <label class="form-check-label" for="custom">Set Custom</label>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="d-flex gap-10 ">
+                                    <!-- Buttons -->
+                                    <button class="btn btn-white border-0 vehicle-refresh-btn"> Refresh </button>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <!-- Card 1 -->
+                                <div class="col-md-3">
+                                    <div class="stat-card d-flex align-items-center justify-content-between">
+                                        <div class="stat-icon">
+                                            <img src="../../assets/images/vehicle-sales2.png" alt="Vehicle Sales">
+                                        </div>
+                                        <div class="stat-content">
+                                            <p>Incoming Revenue</p>
+                                            <h4 class="text-success">
+                                                <i class="fas fa-caret-up"></i> £125,550
+                                            </h4>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 2 -->
+                                <div class="col-md-3">
+                                    <div class="stat-card d-flex align-items-center justify-content-between">
+                                        <div class="stat-icon">
+                                            <img src="../../assets/images/total-motospace-acc.png"
+                                                alt="Total Motorspace Accounts">
+                                        </div>
+                                        <div class="stat-content">
+                                            <p>£125,550</p>
+                                            <h4 class="text-success">
+                                                <i class="fas fa-caret-up"></i> 183
+                                            </h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Card 3 -->
+                                <div class="col-md-3">
+                                    <div class="stat-card d-flex align-items-center justify-content-between">
+                                        <div class="stat-icon">
+                                            <img src="../../assets/images/active-vehicles-listing.png"
+                                                alt="Active Vehicle Listings">
+                                        </div>
+                                        <div class="stat-content">
+                                            <p>Motorspace Fees Outstanding</p>
+                                            <h4 class="text-success">
+                                                <i class="fas fa-caret-up"></i> 102
+                                            </h4>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 4 -->
+                                <div class="col-md-3">
+                                    <div class="stat-card d-flex align-items-center justify-content-between">
+                                        <div class="stat-icon">
+                                            <img src="../../assets/images/active-motospace-acc.png"
+                                                alt="Active Motorspace Accounts">
+                                        </div>
+                                        <div class="stat-content">
+                                            <p>Motorspace Fees Overdue</p>
+                                            <h4 class="text-danger">
+                                                <i class="fas fa-caret-down"></i> 18
+                                            </h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav nav-tabs vehicle-drafts-tabs border-0 mt-20 px-10 "
+                                    id="vehicleDraftTabs" role="tablist">
+                                    <button class="nav-item nav-link active" id="my-accounts-tab" data-bs-toggle="tab"
+                                        data-bs-target="#my-accounts-pane" type="button" role="tab"
+                                        aria-controls="my-accounts-pane" aria-selected="true">Motorspace
+                                        Accounts</button>
+                                    <button class="nav-item nav-link" id="all-accounts-tab" data-bs-toggle="tab"
+                                        data-bs-target="#all-accounts-pane" type="button" role="tab"
+                                        aria-controls="all-accounts-pane" aria-selected="false">Account
+                                        Managers</button>
+                                </div>
+
+                            </div>
+
+                            <div class="vehicle-drafts-page card card-custom p-3  p-lg-4 ronded-top-left-0 ">
+                                <div class="tab-content">
+                                    <!-- Finance -->
+                                    <div class="tab-pane fade show active" id="my-accounts-pane" role="tabpanel"
+                                        aria-labelledby="my-accounts-tab">
+                                        <div class="d-flex align-items-center gap-10 mb-2 justify-content-between mb-0">
+                                            <h2 class="mb-0 vehicle-drafts-title text-nowrap">Motorspace Accounts -
+                                                Financial Statistics </h2>
+                                        </div>
+
+                                        <!-- Motorspace Accounts  -->
+                                        <div class="account-managers-tabs">
+                                            <div class="tab-content" id="accountsTabsContentMotorspace">
+                                                <!-- Finance  Active -->
+                                                <div class="tab-pane fade show active mt-30 "
+                                                    id="trade-active-listing-pane-motorspace" role="tabpanel"
+                                                    aria-labelledby="trade-activity-tab">
+
+                                                    <div class="row mt-30 g-60">
+                                                        <div class="col-6">
+                                                            <img src="../../assets/images/graph-account.png"
+                                                                class="img-fluid " alt="graph">
+                                                        </div>
+                                                        <div class="col-6">
+                                                            <img src="../../assets/images/graph-account.png"
+                                                                class="img-fluid" alt="graph">
+                                                        </div>
+                                                        <div class="col-6">
+                                                            <img src="../../assets/images/graph-account.png"
+                                                                class="img-fluid mt-20" alt="graph">
+                                                        </div>
+                                                        <div class="col-6">
+                                                            <img src="../../assets/images/graph-account.png"
+                                                                class="img-fluid mt-20" alt="graph">
+                                                        </div>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-lg-8">
+                                                            <div
+                                                                class="d-flex align-items-center gap-10 mb-2 justify-content-between mt-30 mb-20">
+                                                                <h2
+                                                                    class="mb-0 vehicle-drafts-title text-nowrap d-flex align-items-center gap-10 ">
+                                                                    Motorspace Fee Invoices
+                                                                </h2>
+                                                                <div
+                                                                    class="d-flex align-items-center gap-10 vehicle-account-count-wrap">
+                                                                    <select
+                                                                        class="form-select form-select-sm input-blue">
+                                                                        <option selected=">Last 12 months</option>
+                                                                        <option>Last 6 months</option>
+                                                                        <option>Last 3 months</option>
+                                                                    </select>
+                                                                </div>
+                                                            </div>
+                                                            <div class="blue-line"></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row gap-10 ">
+                                                        <div class="col-lg-4 col-12 ">
+                                                            <div class="active-detail-row text-14 w-100"><span
+                                                                    class="text-primary-700">Fees
+                                                                    Generated:</span><span>£1,234,567</span></div>
+                                                            <div class="active-detail-row text-14 w-100"><span
+                                                                    class="text-primary-700">Fees
+                                                                    Paid:</span><span>£1,000,000</span></div>
+                                                            <div class="active-detail-row text-14 w-100"><span
+                                                                    class="text-primary-700">Fees
+                                                                    Due:</span><span>£234,567</span></div>
+                                                            <div class="active-detail-row text-14 w-100"><span
+                                                                    class="text-primary-700">Fees Due
+                                                                    (Current):</span><span>£1234</span></div>
+                                                        </div>
+                                                        <div class="col-lg-4 col-12 px-20">
+                                                            <div class="active-detail-row text-14 w-100"><span
+                                                                    class="text-primary-700">VAT
+                                                                    Generated:</span><span>£345,678</span></div>
+                                                            <div class="active-detail-row text-14 w-100"><span
+                                                                    class="text-primary-700">VAT
+                                                                    Paid:</span><span>£345,678</span></div>
+                                                            <div class="active-detail-row text-14 w-100"><span
+                                                                    class="text-primary-700">VAT
+                                                                    Due</span><span>£150.00</span></div>
+                                                            <div class="active-detail-row text-14 w-100"><span
+                                                                    class="text-primary-700">VAT Due
+                                                                    (Current):</span><span>£123</span></div>
+                                                        </div>
+
+                                                    </div>
+                                                    <hr class="blue-line mt-30">
+                                                    <div>
+                                                        <div
+                                                            class="d-flex align-items-center gap-10 mb-2 justify-content-between mb-20">
+                                                            <h2 class="mb-0 vehicle-drafts-title text-nowrap">Motorspace
+                                                                Accounts - Financial Breakdown</h2>
+                                                            <div class="top-controls mb-0 d-flex flex-wrap align-items-center justify-content-between gap-10  w-100"
+                                                                style="max-width: 800px;">
+                                                                <div
+                                                                    class="d-flex gap-10 align-items-center justify-content-end search-options w-100 ">
+                                                                    <div class="show-hide-box dropdown">
+                                                                        <button
+                                                                            class="btn btn-view border-0 vehicle-filter-toggle-btn"
+                                                                            id="showHideColumnsBtn" type="button"
+                                                                            data-bs-toggle="dropdown"
+                                                                            data-bs-auto-close="outside"
+                                                                            aria-expanded="false">
+                                                                            Show/Hide Columns
+                                                                        </button>
+                                                                        <div id="showHideColumnsMenu"
+                                                                            class="dropdown-menu p-0 shadow border-0 rounded-3 mt-2"
+                                                                            aria-labelledby="showHideColumnsBtn"
+                                                                            style="min-width: 420px; max-width: 460px;">
+                                                                            <div
+                                                                                class="d-flex justify-content-between align-items-center px-3 py-3 border-bottom border-primary-subtle">
+                                                                                <h6
+                                                                                    class="mb-0 text-primary fw-semibold">
+                                                                                    Show/Hide Columns</h6>
+                                                                                <button type="button"
+                                                                                    id="closeShowHideColumnsMenu"
+                                                                                    class="btn btn-link p-0 text-primary text-decoration-none">Close</button>
+                                                                            </div>
+                                                                            <div class="px-3 py-2"
+                                                                                style="max-height: 420px; overflow-y: auto;">
+                                                                                <div
+                                                                                    class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                    <input class="form-check-input"
+                                                                                        type="checkbox" id="col-id"
+                                                                                        data-col-index="0" checked>
+                                                                                    <label class="form-check-label"
+                                                                                        for="col-id">Account ID
+                                                                                        (#)</label>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                    <input class="form-check-input"
+                                                                                        type="checkbox" id="col-account"
+                                                                                        data-col-index="1" checked>
+                                                                                    <label class="form-check-label"
+                                                                                        for="col-account">Account /
+                                                                                        Company</label>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                    <input class="form-check-input"
+                                                                                        type="checkbox"
+                                                                                        id="col-fees-last30"
+                                                                                        data-col-index="2" checked>
+                                                                                    <label class="form-check-label"
+                                                                                        for="col-fees-last30">Expected
+                                                                                        Revenue Generated</label>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                    <input class="form-check-input"
+                                                                                        type="checkbox"
+                                                                                        id="col-fees-prev30"
+                                                                                        data-col-index="3" checked>
+                                                                                    <label class="form-check-label"
+                                                                                        for="col-fees-prev30">Amount of
+                                                                                        revenue generated in fees within
+                                                                                        the last 30 days</label>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                    <input class="form-check-input"
+                                                                                        type="checkbox"
+                                                                                        id="col-sales-last30"
+                                                                                        data-col-index="4">
+                                                                                    <label class="form-check-label"
+                                                                                        for="col-sales-last30">Amount of
+                                                                                        revenue generated in fees within
+                                                                                        the previous 30 days</label>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                    <input class="form-check-input"
+                                                                                        type="checkbox"
+                                                                                        id="col-purch-last30"
+                                                                                        data-col-index="5">
+                                                                                    <label class="form-check-label"
+                                                                                        for="col-purch-last30">Total
+                                                                                        sales value of vehicles sold
+                                                                                        within the last 30 days</label>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                    <input class="form-check-input"
+                                                                                        type="checkbox"
+                                                                                        id="col-exp-revenue"
+                                                                                        data-col-index="6">
+                                                                                    <label class="form-check-label"
+                                                                                        for="col-exp-revenue">Total
+                                                                                        sales value of vehicles
+                                                                                        purchased within the last 30
+                                                                                        days</label>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                    <input class="form-check-input"
+                                                                                        type="checkbox"
+                                                                                        id="col-fees-last12"
+                                                                                        data-col-index="7">
+                                                                                    <label class="form-check-label"
+                                                                                        for="col-fees-last12">Amount of
+                                                                                        money generated in fees within
+                                                                                        the last 12 months</label>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                    <input class="form-check-input"
+                                                                                        type="checkbox"
+                                                                                        id="col-fees-prev12"
+                                                                                        data-col-index="8">
+                                                                                    <label class="form-check-label"
+                                                                                        for="col-fees-prev12">Amount of
+                                                                                        money generated in fees within
+                                                                                        the previous 12 months</label>
+                                                                                </div>
+                                                                                <div
+                                                                                    class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                    <input class="form-check-input"
+                                                                                        type="checkbox"
+                                                                                        id="col-fees-current-q"
+                                                                                        data-col-index="9">
+                                                                                    <label class="form-check-label"
+                                                                                        for="col-fees-current-q">(Current
+                                                                                        Quarter) Revenue generated in
+                                                                                        fees</label>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <div class="dropdown sort-dropdown">
+                                                                        <button
+                                                                            class="btn btn-white border-0 dropdown-toggle btn-view"
+                                                                            type="button" id="cmsSortBtn"
+                                                                            data-bs-toggle="dropdown"
+                                                                            aria-expanded="false">
+                                                                            Sort
+                                                                        </button>
+                                                                        <ul class="dropdown-menu cms-sort-menu"
+                                                                            aria-labelledby="cmsSortBtn">
+                                                                            <li>
+                                                                                <button
+                                                                                    class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                                                                                    type="button" data-sort="5-desc">
+                                                                                    <input
+                                                                                        class="form-check-input cms-sort-check"
+                                                                                        type="checkbox" checked
+                                                                                        tabindex="-1" />
+                                                                                    Alphabetical (A-Z)
+                                                                                </button>
+                                                                            </li>
+                                                                            <li>
+                                                                                <button
+                                                                                    class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                                                                                    type="button" data-sort="1-asc">
+                                                                                    <input
+                                                                                        class="form-check-input cms-sort-check"
+                                                                                        type="checkbox" tabindex="-1" />
+                                                                                    Deals Completed
+                                                                                </button>
+                                                                            </li>
+                                                                            <li>
+                                                                                <button
+                                                                                    class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                                                                                    type="button" data-sort="5-asc">
+                                                                                    <input
+                                                                                        class="form-check-input cms-sort-check"
+                                                                                        type="checkbox" tabindex="-1" />
+                                                                                    Managed Accounts
+                                                                                </button>
+                                                                            </li>
+
+                                                                            <li>
+                                                                                <button
+                                                                                    class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                                                                                    type="button" data-sort="1-desc">
+                                                                                    <input
+                                                                                        class="form-check-input cms-sort-check"
+                                                                                        type="checkbox" tabindex="-1" />
+                                                                                    Active Accounts
+                                                                                </button>
+                                                                            </li>
+                                                                            <li>
+                                                                                <button
+                                                                                    class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                                                                                    type="button" data-sort="1-desc">
+                                                                                    <input
+                                                                                        class="form-check-input cms-sort-check"
+                                                                                        type="checkbox" tabindex="-1" />
+                                                                                    Inactive Accounts
+                                                                                </button>
+                                                                            </li>
+                                                                        </ul>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+
+                                                    </div>
+                                                    <!-- Motorspace Accounts Content -->
+                                                    <div
+                                                        class="table-responsive rounded vehicle-drafts-table-wrap mt-30 mb-10 ">
+                                                        <table id="vehicleDraftTabletradeactivefinancesMotorspace"
+                                                            class="table align-middle  text-center active-listing-table  vehicle-drafts-table-js custom-table table-text-11 mb-0">
+                                                            <thead>
+                                                                <tr>
+                                                                    <th><span class="sort-mark">&uarr;&darr;</span>#
+                                                                    </th>
+                                                                    <th class="text-start"><span
+                                                                            class="sort-mark">&uarr;&darr;</span>Account
+                                                                        / Company</th>
+                                                                    <th>Fees (Last 30d)</th>
+                                                                    <th>Fees (Prev. 30d)</th>
+                                                                    <th>Sales (Last 30d)</th>
+                                                                    <th>
+                                                                        <span data-bs-toggle="tooltip"
+                                                                            data-bs-placement="top"
+                                                                            title="Total sales value of vehicles purchased within the last 30 days"
+                                                                            style="cursor:pointer; font-weight:600;">
+                                                                            Purch. (Last 30d)
+                                                                        </span>
+                                                                    </th>
+                                                                    <th>Exp. Revenue</th>
+                                                                    <th>Fees (Last 12m)</th>
+                                                                    <th>Fees (Prev. 12m)</th>
+                                                                    <th>Fees (Current Q.)</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody>
+                                                                <tr class="odd">
+                                                                    <td>2102</td>
+                                                                    <td class="text-start"><img
+                                                                            src="../../assets/images/business-icon.jpg"
+                                                                            alt="business Name" class="me-1"> Account
+                                                                        Name</td>
+                                                                    <td>&pound;6,850</td>
+                                                                    <td>&pound;5,150</td>
+                                                                    <td>&pound;412,085</td>
+                                                                    <td>&pound;365,780</td>
+                                                                    <td>&pound;9,350</td>
+                                                                    <td>&pound;54,600</td>
+                                                                    <td>&pound;31,900</td>
+                                                                    <td>&pound;16,400</td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td>2102</td>
+                                                                    <td class="text-start"><img
+                                                                            src="../../assets/images/business-icon.jpg"
+                                                                            alt="business Name" class="me-1"> Account
+                                                                        Name</td>
+                                                                    <td>&pound;1,234</td>
+                                                                    <td>&pound;1,234</td>
+                                                                    <td>&pound;123,456</td>
+                                                                    <td>&pound;123,456</td>
+                                                                    <td>&pound;1,234</td>
+                                                                    <td class="text-center">&pound;12,345</td>
+                                                                    <td class="text-center">&pound;12,345</td>
+                                                                    <td class="text-center">&pound;12,345</td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td>2102</td>
+                                                                    <td class="text-start"><img
+                                                                            src="../../assets/images/business-icon.jpg"
+                                                                            alt="business Name" class="me-1"> Account
+                                                                        Name</td>
+                                                                    <td>&pound;1,234</td>
+                                                                    <td>&pound;1,234</td>
+                                                                    <td>&pound;123,456</td>
+                                                                    <td>&pound;123,456</td>
+                                                                    <td>&pound;1,234</td>
+                                                                    <td class="text-center">&pound;12,345</td>
+                                                                    <td class="text-center">&pound;12,345</td>
+                                                                    <td class="text-center">&pound;12,345</td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td>2102</td>
+                                                                    <td class="text-start"><img
+                                                                            src="../../assets/images/business-icon.jpg"
+                                                                            alt="business Name" class="me-1"> Account
+                                                                        Name</td>
+                                                                    <td>&pound;1,234</td>
+                                                                    <td>&pound;1,234</td>
+                                                                    <td>&pound;123,456</td>
+                                                                    <td>&pound;123,456</td>
+                                                                    <td>&pound;1,234</td>
+                                                                    <td class="text-center">&pound;12,345</td>
+                                                                    <td class="text-center">&pound;12,345</td>
+                                                                    <td class="text-center">&pound;12,345</td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                    </div>
+                                                    <div class="save-spreadsheet-wrap">
+                                                        <button
+                                                            class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                                                            <img src="../../assets/images/user/download-icon.svg"
+                                                                alt="download icon"> Save Spreadsheet
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Account Managers -->
+                                    <div class="tab-pane fade" id="all-accounts-pane" role="tabpanel"
+                                        aria-labelledby="all-accounts-tab">
+                                        <div class="account-managers-tabs">
+                                            <div
+                                                class="d-flex align-items-center gap-10 mb-2 justify-content-between mb-0">
+                                                <h2 class="mb-0 vehicle-drafts-title text-nowrap">Motorspace Accounts -
+                                                    Financial Statistics </h2>
+                                            </div>
+
+                                            <!-- Finance  -->
+                                            <div class="account-managers-tabs">
+                                                <div class="tab-content" id="accountsTabsContentManagers">
+                                                    <!-- Finance  Active -->
+                                                    <div class="tab-pane fade show active mt-30 "
+                                                        id="trade-active-listing-pane-managers" role="tabpanel"
+                                                        aria-labelledby="trade-activity-tab">
+
+                                                        <div class="row mt-30 g-60">
+                                                            <div class="col-12">
+                                                                <img src="../../assets/images/graph-single-full.png"
+                                                                    class="img-fluid " alt="graph">
+                                                            </div>
+
+                                                            <div class="col-6">
+                                                                <img src="../../assets/images/graph-account.png"
+                                                                    class="img-fluid mt-20" alt="graph">
+                                                            </div>
+                                                            <div class="col-6">
+                                                                <img src="../../assets/images/graph-account.png"
+                                                                    class="img-fluid mt-20" alt="graph">
+                                                            </div>
+                                                        </div>
+                                                        <div class="row">
+                                                            <div class="col-lg-8">
+                                                                <div
+                                                                    class="d-flex align-items-center gap-10 mb-2 justify-content-between mt-30 mb-20">
+                                                                    <h2
+                                                                        class="mb-0 vehicle-drafts-title text-nowrap d-flex align-items-center gap-10 ">
+                                                                        Motorspace Fee Invoices
+                                                                    </h2>
+                                                                    <div
+                                                                        class="d-flex align-items-center gap-10 vehicle-account-count-wrap">
+                                                                        <select
+                                                                            class="form-select form-select-sm input-blue">
+                                                                            <option selected=">Last 12 months</option>
+                                                                            <option>Last 6 months</option>
+                                                                            <option>Last 3 months</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="blue-line"></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="row gap-10 ">
+                                                            <div class="col-lg-4 col-12 ">
+                                                                <div class="active-detail-row text-14 w-100"><span
+                                                                        class="text-primary-700">Fees
+                                                                        Generated:</span><span>£1,234,567</span></div>
+                                                                <div class="active-detail-row text-14 w-100"><span
+                                                                        class="text-primary-700">Fees
+                                                                        Paid:</span><span>£1,000,000</span></div>
+                                                                <div class="active-detail-row text-14 w-100"><span
+                                                                        class="text-primary-700">Fees
+                                                                        Due:</span><span>£234,567</span></div>
+                                                                <div class="active-detail-row text-14 w-100"><span
+                                                                        class="text-primary-700">Fees Due
+                                                                        (Current):</span><span>£1234</span></div>
+                                                            </div>
+                                                            <div class="col-lg-4 col-12 px-20">
+                                                                <div class="active-detail-row text-14 w-100"><span
+                                                                        class="text-primary-700">VAT
+                                                                        Generated:</span><span>£345,678</span></div>
+                                                                <div class="active-detail-row text-14 w-100"><span
+                                                                        class="text-primary-700">VAT
+                                                                        Paid:</span><span>£345,678</span></div>
+                                                                <div class="active-detail-row text-14 w-100"><span
+                                                                        class="text-primary-700">VAT
+                                                                        Due</span><span>£150.00</span></div>
+                                                                <div class="active-detail-row text-14 w-100"><span
+                                                                        class="text-primary-700">VAT Due
+                                                                        (Current):</span><span>£123</span></div>
+                                                            </div>
+
+                                                        </div>
+                                                        <hr class="blue-line mt-30">
+                                                        <div>
+                                                            <div
+                                                                class="d-flex align-items-center gap-10 mb-2 justify-content-between mb-20">
+                                                                <h2 class="mb-0 vehicle-drafts-title text-nowrap">
+                                                                    Motorspace Accounts - Financial Breakdown</h2>
+                                                                <div class="top-controls mb-0 d-flex flex-wrap align-items-center justify-content-between gap-10  w-100"
+                                                                    style="max-width: 800px;">
+                                                                    <div
+                                                                        class="d-flex gap-10 align-items-center justify-content-end search-options w-100 ">
+
+                                                                        <div class="show-hide-box dropdown">
+                                                                            <button
+                                                                                class="btn btn-view border-0 vehicle-filter-toggle-btn showHideColumnsBtn"
+                                                                                type="button" data-bs-toggle="dropdown"
+                                                                                data-bs-auto-close="outside"
+                                                                                aria-expanded="false">
+                                                                                Show/Hide Columns
+                                                                            </button>
+
+                                                                            <div class="dropdown-menu showHideColumnsMenu p-0 shadow border-0 rounded-3 mt-2"
+                                                                                style="min-width: 420px; max-width: 460px;">
+
+                                                                                <div
+                                                                                    class="d-flex justify-content-between align-items-center px-3 py-3 border-bottom border-primary-subtle">
+                                                                                    <h6
+                                                                                        class="mb-0 text-primary fw-semibold">
+                                                                                        Show/Hide Columns</h6>
+
+                                                                                    <button type="button"
+                                                                                        id="closeShowHideColumnsMenuSecond"
+                                                                                        class="btn btn-link p-0 text-primary text-decoration-none">
+                                                                                        Close
+                                                                                    </button>
+                                                                                </div>
+                                                                                <div class="px-3 py-2"
+                                                                                    style="max-height: 420px; overflow-y: auto;">
+                                                                                    <div
+                                                                                        class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                        <input class="form-check-input"
+                                                                                            type="checkbox" id="col-id"
+                                                                                            data-col-index="0" checked>
+                                                                                        <label class="form-check-label"
+                                                                                            for="col-id">Expected
+                                                                                            Revenue Generated </label>
+                                                                                    </div>
+
+                                                                                    <div
+                                                                                        class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                        <input class="form-check-input"
+                                                                                            type="checkbox"
+                                                                                            id="col-fees-prev30"
+                                                                                            data-col-index="3" checked>
+                                                                                        <label class="form-check-label"
+                                                                                            for="col-fees-prev30">Amount
+                                                                                            of revenue generated in fees
+                                                                                            within the last 30
+                                                                                            days</label>
+                                                                                    </div>
+                                                                                    <div
+                                                                                        class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                        <input class="form-check-input"
+                                                                                            type="checkbox"
+                                                                                            id="col-sales-last30"
+                                                                                            data-col-index="4">
+                                                                                        <label class="form-check-label"
+                                                                                            for="col-sales-last30">Amount
+                                                                                            of revenue generated in fees
+                                                                                            within the previous 30
+                                                                                            days</label>
+                                                                                    </div>
+                                                                                    <div
+                                                                                        class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                        <input class="form-check-input"
+                                                                                            type="checkbox"
+                                                                                            id="col-purch-last30"
+                                                                                            data-col-index="5">
+                                                                                        <label class="form-check-label"
+                                                                                            for="col-purch-last30">Total
+                                                                                            sales value of vehicles sold
+                                                                                            within the last 30
+                                                                                            days</label>
+                                                                                    </div>
+                                                                                    <div
+                                                                                        class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                        <input class="form-check-input"
+                                                                                            type="checkbox"
+                                                                                            id="col-exp-revenue"
+                                                                                            data-col-index="6">
+                                                                                        <label class="form-check-label"
+                                                                                            for="col-exp-revenue">Total
+                                                                                            sales value of vehicles
+                                                                                            purchased within the last 30
+                                                                                            days</label>
+                                                                                    </div>
+                                                                                    <div
+                                                                                        class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                        <input class="form-check-input"
+                                                                                            type="checkbox"
+                                                                                            id="col-fees-last12"
+                                                                                            data-col-index="7">
+                                                                                        <label class="form-check-label"
+                                                                                            for="col-fees-last12">Amount
+                                                                                            of money generated in fees
+                                                                                            within the last 12
+                                                                                            months</label>
+                                                                                    </div>
+                                                                                    <div
+                                                                                        class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                        <input class="form-check-input"
+                                                                                            type="checkbox"
+                                                                                            id="col-fees-prev12"
+                                                                                            data-col-index="8">
+                                                                                        <label class="form-check-label"
+                                                                                            for="col-fees-prev12">Amount
+                                                                                            of money generated in fees
+                                                                                            within the previous 12
+                                                                                            months</label>
+                                                                                    </div>
+                                                                                    <div
+                                                                                        class="form-check py-1 d-flex gap-10 align-items-center text-11">
+                                                                                        <input class="form-check-input"
+                                                                                            type="checkbox"
+                                                                                            id="col-fees-current-q"
+                                                                                            data-col-index="9">
+                                                                                        <label class="form-check-label"
+                                                                                            for="col-fees-current-q">(Current
+                                                                                            Quarter) Revenue generated
+                                                                                            in fees</label>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div class="dropdown sort-dropdown">
+                                                                            <button
+                                                                                class="btn btn-white border-0 dropdown-toggle btn-view"
+                                                                                type="button" id="cmsSortBtn"
+                                                                                data-bs-toggle="dropdown"
+                                                                                aria-expanded="false">
+                                                                                Sort
+                                                                            </button>
+                                                                            <ul class="dropdown-menu cms-sort-menu"
+                                                                                aria-labelledby="cmsSortBtn">
+                                                                                <li>
+                                                                                    <button
+                                                                                        class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                                                                                        type="button"
+                                                                                        data-sort="5-desc">
+                                                                                        <input
+                                                                                            class="form-check-input cms-sort-check"
+                                                                                            type="checkbox" checked
+                                                                                            tabindex="-1" />
+                                                                                        Alphabetical (A-Z)
+                                                                                    </button>
+                                                                                </li>
+                                                                                <li>
+                                                                                    <button
+                                                                                        class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                                                                                        type="button" data-sort="1-asc">
+                                                                                        <input
+                                                                                            class="form-check-input cms-sort-check"
+                                                                                            type="checkbox"
+                                                                                            tabindex="-1" />
+                                                                                        Deals Completed
+                                                                                    </button>
+                                                                                </li>
+                                                                                <li>
+                                                                                    <button
+                                                                                        class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                                                                                        type="button" data-sort="5-asc">
+                                                                                        <input
+                                                                                            class="form-check-input cms-sort-check"
+                                                                                            type="checkbox"
+                                                                                            tabindex="-1" />
+                                                                                        Managed Accounts
+                                                                                    </button>
+                                                                                </li>
+
+                                                                                <li>
+                                                                                    <button
+                                                                                        class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                                                                                        type="button"
+                                                                                        data-sort="1-desc">
+                                                                                        <input
+                                                                                            class="form-check-input cms-sort-check"
+                                                                                            type="checkbox"
+                                                                                            tabindex="-1" />
+                                                                                        Active Accounts
+                                                                                    </button>
+                                                                                </li>
+                                                                                <li>
+                                                                                    <button
+                                                                                        class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                                                                                        type="button"
+                                                                                        data-sort="1-desc">
+                                                                                        <input
+                                                                                            class="form-check-input cms-sort-check"
+                                                                                            type="checkbox"
+                                                                                            tabindex="-1" />
+                                                                                        Inactive Accounts
+                                                                                    </button>
+                                                                                </li>
+                                                                            </ul>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+
+                                                        </div>
+                                                        <!-- Account Manger Content -->
+                                                         <div
+                                                        class="table-responsive rounded vehicle-drafts-table-wrap mt-30 mb-10 ">
+                                                        <table id="vehicleDraftTabletradeactivefinances "
+                                                            class="table align-middle  text-center active-listing-table  vehicle-drafts-table-js custom-table table-text-11 mb-0">
+                                                            <thead>
+                                                                    <tr>
+                                                                        <th><span class="sort-mark">&uarr;&darr;</span>#
+                                                                        </th>
+                                                                        <th class="text-start"><span
+                                                                                class="sort-mark">&uarr;&darr;</span>Account
+                                                                            / Company</th>
+                                                                        <th>Fees (Last 30d)</th>
+                                                                        <th>Fees (Prev. 30d)</th>
+                                                                        <th>Sales (Last 30d)</th>
+                                                                        <th>
+                                                                            <span data-bs-toggle="tooltip"
+                                                                                data-bs-placement="top"
+                                                                                title="Total sales value of vehicles purchased within the last 30 days"
+                                                                                style="cursor:pointer; font-weight:600;">
+                                                                                Purch. (Last 30d)
+                                                                            </span>
+                                                                        </th>
+                                                                        <th>Exp. Revenue</th>
+                                                                        <th>Fees (Last 12m)</th>
+                                                                        <th>Fees (Prev. 12m)</th>
+                                                                        <th>Fees (Current Q.)</th>
+                                                                    </tr>
+                                                                </thead>
+                                                                <tbody>
+                                                                    <tr class="odd">
+                                                                        <td>2102</td>
+                                                                        <td class="text-start"><img
+                                                                                src="../../assets/images/business-icon.jpg"
+                                                                                alt="business Name" class="me-1">
+                                                                            Account Name</td>
+                                                                        <td>&pound;6,850</td>
+                                                                        <td>&pound;5,150</td>
+                                                                        <td>&pound;412,085</td>
+                                                                        <td>&pound;365,780</td>
+                                                                        <td>&pound;9,350</td>
+                                                                        <td>&pound;54,600</td>
+                                                                        <td>&pound;31,900</td>
+                                                                        <td>&pound;16,400</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td>2102</td>
+                                                                        <td class="text-start"><img
+                                                                                src="../../assets/images/business-icon.jpg"
+                                                                                alt="business Name" class="me-1">
+                                                                            Account Name</td>
+                                                                        <td>&pound;1,234</td>
+                                                                        <td>&pound;1,234</td>
+                                                                        <td>&pound;123,456</td>
+                                                                        <td>&pound;123,456</td>
+                                                                        <td>&pound;1,234</td>
+                                                                        <td class="text-center">&pound;12,345</td>
+                                                                        <td class="text-center">&pound;12,345</td>
+                                                                        <td class="text-center">&pound;12,345</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td>2102</td>
+                                                                        <td class="text-start"><img
+                                                                                src="../../assets/images/business-icon.jpg"
+                                                                                alt="business Name" class="me-1">
+                                                                            Account Name</td>
+                                                                        <td>&pound;1,234</td>
+                                                                        <td>&pound;1,234</td>
+                                                                        <td>&pound;123,456</td>
+                                                                        <td>&pound;123,456</td>
+                                                                        <td>&pound;1,234</td>
+                                                                        <td class="text-center">&pound;12,345</td>
+                                                                        <td class="text-center">&pound;12,345</td>
+                                                                        <td class="text-center">&pound;12,345</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td>2102</td>
+                                                                        <td class="text-start"><img
+                                                                                src="../../assets/images/business-icon.jpg"
+                                                                                alt="business Name" class="me-1">
+                                                                            Account Name</td>
+                                                                        <td>&pound;1,234</td>
+                                                                        <td>&pound;1,234</td>
+                                                                        <td>&pound;123,456</td>
+                                                                        <td>&pound;123,456</td>
+                                                                        <td>&pound;1,234</td>
+                                                                        <td class="text-center">&pound;12,345</td>
+                                                                        <td class="text-center">&pound;12,345</td>
+                                                                        <td class="text-center">&pound;12,345</td>
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </div>
+                                                        <div class="save-spreadsheet-wrap">
+                                                            <button
+                                                                class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                                                                <img src="../../assets/images/user/download-icon.svg"
+                                                                    alt="download icon"> Save Spreadsheet
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

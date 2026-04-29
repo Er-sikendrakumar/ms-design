@@ -1,0 +1,1684 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Request Data Tables</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body">
+  <div class="container-fluid p-0">
+    <div class="d-flex align-items-center gap-10 mb-0 justify-content-between">
+      <div class="nav nav-tabs vehicle-drafts-tabs border-0 " id="vehicleDraftTabs" role="tablist">
+        <button class="nav-item nav-link active" id="my-actions-tab" data-bs-toggle="tab"
+          data-bs-target="#my-actions-pane" type="button" role="tab" aria-controls="my-actions-pane"
+          aria-selected="true">My Actions</button>
+        <button class="nav-item nav-link" id="office-manager-actions-tab" data-bs-toggle="tab"
+          data-bs-target="#office-manager-actions-pane" type="button" role="tab"
+          aria-controls="office-manager-actions-pane" aria-selected="false">Office Manager Actions</button>
+        <button class="nav-item nav-link" id="account-manager-actions-tab" data-bs-toggle="tab"
+          data-bs-target="#account-manager-actions-pane" type="button" role="tab"
+          aria-controls="account-manager-actions-pane" aria-selected="false">Account Manager Actions</button>
+      </div>
+      <div class="d-flex gap-10">
+        <button class="btn btn btn-white border-0 border-0 vehicle-refresh-btn">Refresh</button>
+      </div>
+    </div>
+
+    <div class="vehicle-drafts-page request-page card card-custom pt-lg-3 p-lg-4  ronded-top-left-0 ">
+      <!-- Main Tabs Content -->
+      <div class="tab-content" id="vehicleDraftTabContent">
+        <!-- My Accounts -->
+        <div class="tab-pane fade show active" id="my-actions-pane" role="tabpanel"
+          aria-labelledby="my-actions-tab">
+
+
+          <!-- Available listing -->
+          <div class="account-managers-tabs">
+            <div class="d-flex align-items-center gap-10 mt-3 justify-content-between mb-0">
+              <div class="d-flex align-items-center gap-5 justify-content-between request-tabs-wrapper">
+                <div class="text-center request-tab-group" data-request-group="primary">
+                  <h2 class="mb-0 vehicle-drafts-title text-nowrap text-20 mb-10 request-group-title is-active" tabindex="0">Received Request</h2>
+                  <div class="nav nav-tabs vehicle-drafts-tabs border-0 request-group-tabs flex-nowrap" id="my-actions-pending-complete-tabs-primary"
+                    role="tablist">
+                    <button class="nav-link active" id="my-actions-pending-tab" data-bs-toggle="tab"
+                      data-bs-target="#my-actions-pending-pane" type="button" role="tab" aria-controls="my-actions-pending-pane"
+                      aria-selected="true">
+                      Pending
+                    </button>
+
+                    <button class="nav-link" id="my-actions-complete-tab" data-bs-toggle="tab" data-bs-target="#my-actions-complete-pane"
+                      type="button" role="tab" aria-controls="my-actions-complete-pane" aria-selected="false">
+                      Complete
+                    </button>
+                  </div>
+                </div>
+                <div class="text-center request-tab-group" data-request-group="secondary">
+                  <h2 class="mb-0 vehicle-drafts-title text-nowrap text-orange text-20 mb-10 request-group-title" tabindex="0">Sent Requests</h2>
+                  <div class="nav nav-tabs vehicle-drafts-tabs border-0 request-group-tabs flex-nowrap" id="my-actions-pending-complete-tabs-secondary"
+                    role="tablist">
+                    <button class="nav-link active btn-orange" id="my-actions-pending-tab-secondary" data-bs-toggle="tab"
+                      data-bs-target="#my-actions-pending-pane-secondary" type="button" role="tab" aria-controls="my-actions-pending-pane-secondary"
+                      aria-selected="true">
+                      Pending
+                    </button>
+
+                    <button class="nav-link  btn-orange" id="my-actions-complete-tab-secondary" data-bs-toggle="tab"
+                      data-bs-target="#my-actions-complete-pane-secondary" type="button" role="tab" aria-controls="my-actions-complete-pane-secondary"
+                      aria-selected="false">
+                      Complete
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="w-40" style="height: 72px;">
+                <div class="d-flex align-items-center gap-5 justify-content-between mb-10">
+                  <div class="top-controls mb-0 d-flex flex-wrap align-items-center justify-content-between gap-10  w-100"
+                    style="max-width: 800px;">
+                    <div class="d-flex gap-10 align-items-center search-options w-100 justify-content-end">
+                      <button class="btn btn-view border-0 vehicle-filter-toggle-btn">Filters</button>
+                      <div class="dropdown sort-dropdown">
+                        <button class="btn btn-white border-0 dropdown-toggle btn-view" type="button"
+                          id="cmsSortBtn2" data-bs-toggle="dropdown" aria-expanded="false">
+                          Sort
+                        </button>
+                        <ul class="dropdown-menu cms-sort-menu" aria-labelledby="cmsSortBtn2">
+                          <li>
+                            <button
+                              class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                              type="button" data-sort="5-desc">
+                              <input class="form-check-input cms-sort-check" type="checkbox" checked
+                                tabindex="-1" />
+                              Most Recent
+                            </button>
+                          </li>
+                          <li>
+                            <button
+                              class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                              type="button" data-sort="1-asc">
+                              <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                              Alphabetical (Vehicle Listing Name)
+                            </button>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex align-items-center gap-10 vehicle-account-count-wrap justify-content-end">
+                    <small class="ms-brand-color text-primary">Showing
+                      <span class="border text-dark p-1 rounded-2 vehicle-account-count">10</span>
+                      accounts</small>
+                  </div>
+                </div>
+
+                <div class="vehicle-filters-wrap g-2 mb-2 d-none">
+                  <div class="d-flex gap-10">
+                    <div class="col-auto">
+                      <div class="dropdown custom-filter">
+                        <button class="btn filter-btn dropdown-toggle min-w-110" data-bs-toggle="dropdown">
+                          Request Type
+                        </button>
+                        <ul class="dropdown-menu custom-menu">
+                          <li><a class="dropdown-item selected" href="#">Request Type</a></li>
+                          <li><a class="dropdown-item" href="#">Type 1</a></li>
+                          <li><a class="dropdown-item" href="#">Type 2</a></li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="col-auto">
+                      <div class="dropdown custom-filter">
+                        <button class="btn filter-btn dropdown-toggle min-w-110" data-bs-toggle="dropdown">
+                          Request By
+                        </button>
+                        <ul class="dropdown-menu custom-menu ">
+                          <li><a class="dropdown-item selected" href="#">Request By</a></li>
+                          <li><a class="dropdown-item" href="#">Request 1</a></li>
+                          <li><a class="dropdown-item" href="#">Request 2</a></li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="col-auto">
+                      <div class="dropdown custom-filter">
+                        <button class="btn filter-btn dropdown-toggle min-w-110" data-bs-toggle="dropdown">
+                          Status
+                        </button>
+                        <ul class="dropdown-menu custom-menu">
+                          <li><a class="dropdown-item selected" href="#">Status</a></li>
+                          <li><a class="dropdown-item" href="#">Pending</a></li>
+                          <li><a class="dropdown-item" href="#">Completed</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- My Accounts: Selling/Purchasing Content -->
+            <div class="tab-content request-group-content" id="my-actions-accountsTabsContent">
+              <!-- My Accounts - Selling -->
+              <div class="tab-pane fade show active" id="my-actions-pending-pane" role="tabpanel"
+                aria-labelledby="my-actions-pending-tab">
+                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                  <table id="sellingMyAccTable"
+                    class="table align-middle request-table vehicle-drafts-table-js custom-table mb-0 ">
+                    <thead>
+                      <tr>
+                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> User</th>
+                        <th>Request Received</th>
+                        <th>Request Details</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Requested By</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Time & Date</th>
+                        <th class="text-center">Status</th>
+                        <th class="text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>6149</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Transfer of the account <strong>Paul Tomlinson Ryan Draper ? <span class="text-orange">Carlos Juanipo</span></strong></td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="save-spreadsheet-wrap">
+                  <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                  </button>
+                </div>
+              </div>
+
+              <!-- My Accounts - Purchasing -->
+              <div class="tab-pane fade" id="my-actions-complete-pane" role="tabpanel" aria-labelledby="my-actions-complete-tab">
+                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                  <table id="purchasingMyAccTable"
+                    class="table align-middle active-listing-table request-table vehicle-drafts-table-js custom-table mb-0">
+                    <thead>
+                      <tr>
+                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> User</th>
+                        <th>Request Received</th>
+                        <th>Request Details</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Requested By</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Time & Date</th>
+                        <th class="text-center">Status</th>
+                        <th class="text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>6149</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Transfer of the account <strong>Paul Tomlinson Ryan Draper ? <span class="text-orange">Carlos Juanipo</span></strong></td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr class="red-row-selected">
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="red-badge">Denied</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr class="red-row-selected">
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="red-badge">Denied</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="save-spreadsheet-wrap">
+                  <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- My Accounts - Selling -->
+            <div class="tab-content request-group-content is-hidden" id="my-actions-accountsTabsContentSecondary">
+              <div class="tab-pane fade show active" id="my-actions-pending-pane-secondary" role="tabpanel"
+                aria-labelledby="my-actions-pending-tab-secondary">
+                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                  <table id="sellingMyAccTable2"
+                    class="table align-middle request-table vehicle-drafts-table-js custom-table orange-header mb-0 ">
+                    <thead>
+                      <tr>
+                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> User</th>
+                        <th> Request Received</th>
+                        <th> Request Details</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Requested By</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Time & Date</th>
+                        <th class="text-center">Status</th>
+                        <th class="text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>6150</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Transfer of the account <strong>Paul Tomlinson Ryan Draper ? <span class="text-orange">Carlos Juanipo</span></strong></td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="save-spreadsheet-wrap">
+                  <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                  </button>
+                </div>
+              </div>
+
+              <!-- My Accounts - Purchasing -->
+              <div class="tab-pane fade" id="my-actions-complete-pane-secondary" role="tabpanel" aria-labelledby="my-actions-complete-tab-secondary">
+                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                  <table id="purchasingMyAccTable2"
+                    class="table align-middle active-listing-table request-table vehicle-drafts-table-js custom-table orange-header mb-0">
+                    <thead>
+                      <tr>
+                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> User</th>
+                        <th> Request Received</th>
+                        <th> Request Details</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Requested By</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Time & Date</th>
+                        <th class="text-center">Status</th>
+                        <th class="text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>6150</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Transfer of the account <strong>Paul Tomlinson Ryan Draper ? <span class="text-orange">Carlos Juanipo</span></strong></td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr class="red-row-selected">
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="red-badge">Denied</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr class="red-row-selected">
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="red-badge">Denied</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="save-spreadsheet-wrap">
+                  <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- All Accounts -->
+        <div class="tab-pane fade" id="office-manager-actions-pane" role="tabpanel"
+          aria-labelledby="office-manager-actions-tab">
+          <!-- Available listing -->
+          <div class="account-managers-tabs">
+            <div class="d-flex align-items-center gap-10 mt-3 justify-content-between mb-0">
+              <div class="d-flex align-items-center gap-5 justify-content-between request-tabs-wrapper">
+                <div class="text-center request-tab-group" data-request-group="primary">
+                  <h2 class="mb-0 vehicle-drafts-title text-nowrap text-20 mb-10 request-group-title is-active" tabindex="0">Received Request</h2>
+                  <div class="nav nav-tabs vehicle-drafts-tabs border-0 request-group-tabs flex-nowrap" id="office-manager-actions-pending-complete-tabs-primary"
+                    role="tablist">
+                    <button class="nav-link active" id="office-manager-actions-pending-tab" data-bs-toggle="tab"
+                      data-bs-target="#office-manager-actions-pending-pane" type="button" role="tab" aria-controls="office-manager-actions-pending-pane"
+                      aria-selected="true">
+                      Pending
+                    </button>
+
+                    <button class="nav-link" id="office-manager-actions-complete-tab" data-bs-toggle="tab" data-bs-target="#office-manager-actions-complete-pane"
+                      type="button" role="tab" aria-controls="office-manager-actions-complete-pane" aria-selected="false">
+                      Complete
+                    </button>
+                  </div>
+                </div>
+                <div class="text-center request-tab-group" data-request-group="secondary">
+                  <h2 class="mb-0 vehicle-drafts-title text-nowrap text-orange text-20 mb-10 request-group-title" tabindex="0">Sent Requests</h2>
+                  <div class="nav nav-tabs vehicle-drafts-tabs border-0 request-group-tabs flex-nowrap" id="office-manager-actions-pending-complete-tabs-secondary"
+                    role="tablist">
+                    <button class="nav-link active btn-orange" id="office-manager-actions-pending-tab-secondary" data-bs-toggle="tab"
+                      data-bs-target="#office-manager-actions-pending-pane-secondary" type="button" role="tab" aria-controls="office-manager-actions-pending-pane-secondary"
+                      aria-selected="true">
+                      Pending
+                    </button>
+
+                    <button class="nav-link  btn-orange" id="office-manager-actions-complete-tab-secondary" data-bs-toggle="tab"
+                      data-bs-target="#office-manager-actions-complete-pane-secondary" type="button" role="tab" aria-controls="office-manager-actions-complete-pane-secondary"
+                      aria-selected="false">
+                      Complete
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="w-40" style="height: 72px; margin-top: -20px;">
+                <div class="d-flex align-items-center gap-5 justify-content-between mb-10">
+                  <div class="top-controls mb-0 d-flex flex-wrap align-items-center justify-content-between gap-10  w-100"
+                    style="max-width: 800px;">
+                    <div class="d-flex gap-10 align-items-center search-options w-100 justify-content-end">
+                      <button class="btn btn-view border-0 vehicle-filter-toggle-btn">Filters</button>
+                      <div class="dropdown sort-dropdown">
+                        <button class="btn btn-white border-0 dropdown-toggle btn-view" type="button"
+                          id="cmsSortBtn4" data-bs-toggle="dropdown" aria-expanded="false">
+                          Sort
+                        </button>
+                        <ul class="dropdown-menu cms-sort-menu" aria-labelledby="cmsSortBtn4">
+                          <li>
+                            <button
+                              class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                              type="button" data-sort="5-desc">
+                              <input class="form-check-input cms-sort-check" type="checkbox" checked
+                                tabindex="-1" />
+                              Most Recent
+                            </button>
+                          </li>
+                          <li>
+                            <button
+                              class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                              type="button" data-sort="1-asc">
+                              <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                              Alphabetical (Vehicle Listing Name)
+                            </button>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex align-items-center gap-10 vehicle-account-count-wrap justify-content-end">
+                    <small class="ms-brand-color text-primary">Showing
+                      <span class="border text-dark p-1 rounded-2 vehicle-account-count">10</span>
+                      accounts</small>
+                  </div>
+                </div>
+
+                <div class="vehicle-filters-wrap g-2 mb-2 d-none">
+                  <div class="d-flex gap-10">
+                    <div class="col-auto">
+                      <div class="dropdown custom-filter">
+                        <button class="btn filter-btn dropdown-toggle min-w-110" data-bs-toggle="dropdown">
+                          Request Type
+                        </button>
+                        <ul class="dropdown-menu custom-menu">
+                          <li><a class="dropdown-item selected" href="#">Request Type</a></li>
+                          <li><a class="dropdown-item" href="#">Type 1</a></li>
+                          <li><a class="dropdown-item" href="#">Type 2</a></li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="col-auto">
+                      <div class="dropdown custom-filter">
+                        <button class="btn filter-btn dropdown-toggle min-w-110" data-bs-toggle="dropdown">
+                          Request By
+                        </button>
+                        <ul class="dropdown-menu custom-menu ">
+                          <li><a class="dropdown-item selected" href="#">Request By</a></li>
+                          <li><a class="dropdown-item" href="#">Request 1</a></li>
+                          <li><a class="dropdown-item" href="#">Request 2</a></li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="col-auto">
+                      <div class="dropdown custom-filter">
+                        <button class="btn filter-btn dropdown-toggle min-w-110" data-bs-toggle="dropdown">
+                          Status
+                        </button>
+                        <ul class="dropdown-menu custom-menu">
+                          <li><a class="dropdown-item selected" href="#">Status</a></li>
+                          <li><a class="dropdown-item" href="#">Pending</a></li>
+                          <li><a class="dropdown-item" href="#">Completed</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- My Accounts: Selling/Purchasing Content -->
+            <div class="tab-content request-group-content" id="office-manager-actions-accountsTabsContent">
+              <!-- My Accounts - Selling -->
+              <div class="tab-pane fade show active" id="office-manager-actions-pending-pane" role="tabpanel"
+                aria-labelledby="office-manager-actions-pending-tab">
+                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                  <table id="sellingMyAccTable4"
+                    class="table align-middle request-table vehicle-drafts-table-js custom-table mb-0 ">
+                    <thead>
+                      <tr>
+                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> User</th>
+                        <th>Request Received</th>
+                        <th>Request Details</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Requested By</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Time & Date</th>
+                        <th class="text-center">Status</th>
+                        <th class="text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>6149</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Transfer of the account <strong>Paul Tomlinson Ryan Draper ? <span class="text-orange">Carlos Juanipo</span></strong></td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="save-spreadsheet-wrap">
+                  <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                  </button>
+                </div>
+              </div>
+
+              <!-- My Accounts - Purchasing -->
+              <div class="tab-pane fade" id="office-manager-actions-complete-pane" role="tabpanel" aria-labelledby="office-manager-actions-complete-tab">
+                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                  <table id="purchasingMyAccTable4"
+                    class="table align-middle active-listing-table request-table vehicle-drafts-table-js custom-table mb-0">
+                    <thead>
+                      <tr>
+                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> User</th>
+                        <th>Request Received</th>
+                        <th>Request Details</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Requested By</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Time & Date</th>
+                        <th class="text-center">Status</th>
+                        <th class="text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>6149</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Transfer of the account <strong>Paul Tomlinson Ryan Draper ? <span class="text-orange">Carlos Juanipo</span></strong></td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr class="red-row-selected">
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="red-badge">Denied</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr class="red-row-selected">
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="red-badge">Denied</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="save-spreadsheet-wrap">
+                  <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- My Accounts - Selling -->
+            <div class="tab-content request-group-content is-hidden" id="office-manager-actions-accountsTabsContentSecondary">
+              <div class="tab-pane fade show active" id="office-manager-actions-pending-pane-secondary" role="tabpanel"
+                aria-labelledby="office-manager-actions-pending-tab-secondary">
+                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                  <table id="sellingMyAccTable5"
+                    class="table align-middle request-table vehicle-drafts-table-js custom-table orange-header mb-0 ">
+                    <thead>
+                      <tr>
+                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> User</th>
+                        <th> Request Received</th>
+                        <th> Request Details</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Requested By</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Time & Date</th>
+                        <th class="text-center">Status</th>
+                        <th class="text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>6150</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Transfer of the account <strong>Paul Tomlinson Ryan Draper ? <span class="text-orange">Carlos Juanipo</span></strong></td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="save-spreadsheet-wrap">
+                  <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                  </button>
+                </div>
+              </div>
+
+              <!-- My Accounts - Purchasing -->
+              <div class="tab-pane fade" id="office-manager-actions-complete-pane-secondary" role="tabpanel" aria-labelledby="office-manager-actions-complete-tab-secondary">
+                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                  <table id="purchasingMyAccTable5"
+                    class="table align-middle active-listing-table request-table vehicle-drafts-table-js custom-table orange-header mb-0">
+                    <thead>
+                      <tr>
+                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> User</th>
+                        <th> Request Received</th>
+                        <th> Request Details</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Requested By</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Time & Date</th>
+                        <th class="text-center">Status</th>
+                        <th class="text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>6150</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Transfer of the account <strong>Paul Tomlinson Ryan Draper ? <span class="text-orange">Carlos Juanipo</span></strong></td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr class="red-row-selected">
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="red-badge">Denied</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr class="red-row-selected">
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="red-badge">Denied</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="save-spreadsheet-wrap">
+                  <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- All Accounts -->
+        <div class="tab-pane fade" id="account-manager-actions-pane" role="tabpanel"
+          aria-labelledby="account-manager-actions-tab">
+          <!-- Available listing -->
+          <div class="account-managers-tabs">
+            <div class="d-flex align-items-center gap-10 mt-3 justify-content-between mb-0">
+              <div class="d-flex align-items-center gap-5 justify-content-between request-tabs-wrapper">
+                <div class="text-center request-tab-group" data-request-group="primary">
+                  <h2 class="mb-0 vehicle-drafts-title text-nowrap text-20 mb-10 request-group-title is-active" tabindex="0">Received Request</h2>
+                  <div class="nav nav-tabs vehicle-drafts-tabs border-0 request-group-tabs flex-nowrap" id="account-manager-actions-pending-complete-tabs-primary"
+                    role="tablist">
+                    <button class="nav-link active" id="account-manager-actions-pending-tab" data-bs-toggle="tab"
+                      data-bs-target="#account-manager-actions-pending-pane" type="button" role="tab" aria-controls="account-manager-actions-pending-pane"
+                      aria-selected="true">
+                      Pending
+                    </button>
+
+                    <button class="nav-link" id="account-manager-actions-complete-tab" data-bs-toggle="tab" data-bs-target="#account-manager-actions-complete-pane"
+                      type="button" role="tab" aria-controls="account-manager-actions-complete-pane" aria-selected="false">
+                      Complete
+                    </button>
+                  </div>
+                </div>
+                <div class="text-center request-tab-group" data-request-group="secondary">
+                  <h2 class="mb-0 vehicle-drafts-title text-nowrap text-orange text-20 mb-10 request-group-title" tabindex="0">Sent Requests</h2>
+                  <div class="nav nav-tabs vehicle-drafts-tabs border-0 request-group-tabs flex-nowrap" id="account-manager-actions-pending-complete-tabs-secondary"
+                    role="tablist">
+                    <button class="nav-link active btn-orange" id="account-manager-actions-pending-tab-secondary" data-bs-toggle="tab"
+                      data-bs-target="#account-manager-actions-pending-pane-secondary" type="button" role="tab" aria-controls="account-manager-actions-pending-pane-secondary"
+                      aria-selected="true">
+                      Pending
+                    </button>
+
+                    <button class="nav-link  btn-orange" id="account-manager-actions-complete-tab-secondary" data-bs-toggle="tab"
+                      data-bs-target="#account-manager-actions-complete-pane-secondary" type="button" role="tab" aria-controls="account-manager-actions-complete-pane-secondary"
+                      aria-selected="false">
+                      Complete
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="w-40" style="height: 72px;">
+                <div class="d-flex align-items-center gap-5 justify-content-between mb-10">
+                  <div class="top-controls mb-0 d-flex flex-wrap align-items-center justify-content-between gap-10  w-100"
+                    style="max-width: 800px;">
+                    <div class="d-flex gap-10 align-items-center search-options w-100 justify-content-end">
+                      <button class="btn btn-view border-0 vehicle-filter-toggle-btn">Filters</button>
+                      <div class="dropdown sort-dropdown">
+                        <button class="btn btn-white border-0 dropdown-toggle btn-view" type="button"
+                          id="cmsSortBtn3" data-bs-toggle="dropdown" aria-expanded="false">
+                          Sort
+                        </button>
+                        <ul class="dropdown-menu cms-sort-menu" aria-labelledby="cmsSortBtn3">
+                          <li>
+                            <button
+                              class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                              type="button" data-sort="5-desc">
+                              <input class="form-check-input cms-sort-check" type="checkbox" checked
+                                tabindex="-1" />
+                              Most Recent
+                            </button>
+                          </li>
+                          <li>
+                            <button
+                              class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                              type="button" data-sort="1-asc">
+                              <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                              Alphabetical (Vehicle Listing Name)
+                            </button>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex align-items-center gap-10 vehicle-account-count-wrap justify-content-end">
+                    <small class="ms-brand-color text-primary">Showing
+                      <span class="border text-dark p-1 rounded-2 vehicle-account-count">10</span>
+                      accounts</small>
+                  </div>
+                </div>
+
+                <div class="vehicle-filters-wrap g-2 mb-2 d-none">
+                  <div class="d-flex gap-10">
+                    <div class="col-auto">
+                      <div class="dropdown custom-filter">
+                        <button class="btn filter-btn dropdown-toggle min-w-110" data-bs-toggle="dropdown">
+                          Request Type
+                        </button>
+                        <ul class="dropdown-menu custom-menu">
+                          <li><a class="dropdown-item selected" href="#">Request Type</a></li>
+                          <li><a class="dropdown-item" href="#">Type 1</a></li>
+                          <li><a class="dropdown-item" href="#">Type 2</a></li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="col-auto">
+                      <div class="dropdown custom-filter">
+                        <button class="btn filter-btn dropdown-toggle min-w-110" data-bs-toggle="dropdown">
+                          Request By
+                        </button>
+                        <ul class="dropdown-menu custom-menu ">
+                          <li><a class="dropdown-item selected" href="#">Request By</a></li>
+                          <li><a class="dropdown-item" href="#">Request 1</a></li>
+                          <li><a class="dropdown-item" href="#">Request 2</a></li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="col-auto">
+                      <div class="dropdown custom-filter">
+                        <button class="btn filter-btn dropdown-toggle min-w-110" data-bs-toggle="dropdown">
+                          Status
+                        </button>
+                        <ul class="dropdown-menu custom-menu">
+                          <li><a class="dropdown-item selected" href="#">Status</a></li>
+                          <li><a class="dropdown-item" href="#">Pending</a></li>
+                          <li><a class="dropdown-item" href="#">Completed</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- My Accounts: Selling/Purchasing Content -->
+            <div class="tab-content request-group-content" id="account-manager-actions-accountsTabsContent">
+              <!-- My Accounts - Selling -->
+              <div class="tab-pane fade show active" id="account-manager-actions-pending-pane" role="tabpanel"
+                aria-labelledby="account-manager-actions-pending-tab">
+                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                  <table id="sellingMyAccTable6"
+                    class="table align-middle request-table vehicle-drafts-table-js custom-table mb-0 ">
+                    <thead>
+                      <tr>
+                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> User</th>
+                        <th>Request Received</th>
+                        <th>Request Details</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Requested By</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Time & Date</th>
+                        <th class="text-center">Status</th>
+                        <th class="text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>6149</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Price update for <strong>Vauxhall Corsa GS £12,450 → <span class="text-blue">£12,650 </span></strong></td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="save-spreadsheet-wrap">
+                  <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                  </button>
+                </div>
+              </div>
+
+              <!-- My Accounts - Purchasing -->
+              <div class="tab-pane fade" id="account-manager-actions-complete-pane" role="tabpanel" aria-labelledby="account-manager-actions-complete-tab">
+                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                  <table id="purchasingMyAccTable21"
+                    class="table align-middle active-listing-table request-table vehicle-drafts-table-js custom-table mb-0">
+                    <thead>
+                      <tr>
+                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> User</th>
+                        <th>Request Received</th>
+                        <th>Request Details</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Requested By</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Time & Date</th>
+                        <th class="text-center">Status</th>
+                        <th class="text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>6149</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Price update for <strong>Vauxhall Corsa GS £12,450 → <span class="text-blue">£12,650 </span></strong></td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr class="red-row-selected">
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Full Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="red-badge">Denied</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr class="red-row-selected">
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="red-badge">Denied</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="save-spreadsheet-wrap">
+                  <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- My Accounts - Selling -->
+            <div class="tab-content request-group-content is-hidden" id="account-manager-actions-accountsTabsContentSecondary">
+              <div class="tab-pane fade show active" id="account-manager-actions-pending-pane-secondary" role="tabpanel"
+                aria-labelledby="account-manager-actions-pending-tab-secondary">
+                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                  <table id="sellingMyAccTable21"
+                    class="table align-middle request-table vehicle-drafts-table-js custom-table orange-header mb-0 ">
+                    <thead>
+                      <tr>
+                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> User</th>
+                        <th> Request Received</th>
+                        <th> Request Details</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Requested By</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Time & Date</th>
+                        <th class="text-center">Status</th>
+                        <th class="text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>6150</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Price update for <strong>Vauxhall Corsa GS £12,450 → <span class="text-blue">£12,650 </span></strong></td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td><strong>Range Rover Evoque - £22,690</strong> Purchase Request pending</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td><strong>Tesla Model Y - £18,725</strong> Send Offer - £18,100</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="yellow-badge">Pending</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="save-spreadsheet-wrap">
+                  <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                  </button>
+                </div>
+              </div>
+
+              <!-- My Accounts - Purchasing -->
+              <div class="tab-pane fade" id="account-manager-actions-complete-pane-secondary" role="tabpanel" aria-labelledby="account-manager-actions-complete-tab-secondary">
+                <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                  <table id="purchasingMyAccTable23"
+                    class="table align-middle active-listing-table request-table vehicle-drafts-table-js custom-table orange-header mb-0">
+                    <thead>
+                      <tr>
+                        <th><span class="sort-mark">&uarr;&darr;</span> #</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> User</th>
+                        <th> Request Received</th>
+                        <th> Request Details</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Requested By</th>
+                        <th><span class="sort-mark">&uarr;&darr;</span> Time & Date</th>
+                        <th class="text-center">Status</th>
+                        <th class="text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr class="red-row-selected">
+                        <td>6150</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Price update for <strong>Vauxhall Corsa GS £12,450 → <span class="text-blue">£12,650 </span></strong></td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="red-badge">Denied</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td><strong>Range Rover Evoque - £22,690</strong> Purchase Request pending</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Business Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td><strong>Tesla Model Y - £18,725</strong> Send Offer - £18,100</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Business Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr class="red-row-selected">
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> <span class="text-orange">Business Name</span></td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="red-badge">Denied</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr>
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="green-badge">Approved</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                      <tr class="red-row-selected">
+                        <td>6148</td>
+                        <td>Sam Anderson (Me)</td>
+                        <td>Account Transfer</td>
+                        <td>Description and details of the request</td>
+                        <td><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name</td>
+                        <td>12:34, 01/10/2025</td>
+                        <td><span class="red-badge">Denied</span></td>
+                        <td class="text-center"><button class="btn btn-view btn-sm">View</button></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="save-spreadsheet-wrap">
+                  <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                    <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

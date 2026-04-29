@@ -1,0 +1,582 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Motorspace Fees View Invoice</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body">
+      <div class="container-fluid p-0 ">
+        <div class="row g-2">
+          <div class="col-xl-3 col-xxl-3">
+            <div class="admin-card admin-profile pt-10"> 
+              <section class="active-listing-card mb-0 pt-10 pb-0 border-0">
+                    <div class="active-listing-title text-dark mb-1 d-flex align-items-center gap-10">
+                      <img src="../../assets/images/form/left-arrow.svg" alt="Arrow Icon">
+                      <h6 class="mb-0">Back to Invoices</h6>
+                  </div>
+                    <div class="text-center">
+                    <div >
+                    <img src="../../assets/images/profile-leader.png" alt="User" class="img-fluid">
+                    </div>
+                    <h2 class="admin-profile-name text-22 pt-1">Jacob Marshall</h2>
+                    <span class="blue-badge mb-10">Lead Trader</span>
+                    <hr class="blue-line">
+                    </div>
+                    <h4>Contact Details</h4>
+                    <div class="active-seller-card border-0 pt-0">
+                        <div class="active-contact-row small-contact-row"><img src="../../assets/images/lead/business.png" alt="Envelope icon"> Wheeler Dealer Coventry</div>
+                    <div class="active-contact-row small-contact-row"><img src="../../assets/images/lead/email.png" alt="Envelope icon"> gmannion@pelicancars.com</div>
+                    <div class="active-contact-row mb-20 text-primary-700"><img src="../../assets/images/lead/phone.png" alt="Phone icon"> 07356678012</div>
+                    </div>
+                    <div class="admin-details-header justify-content-center mt-10">
+                        <button class="btn btn-view w-100 px-10">View Profile</button>
+                        <button class="btn btn-freeze-blue w-100">Freeze Account</button>
+                    </div>
+              </section>
+            </div>
+            <section class="active-listing-card mt-20 shadow-sm border-0 h-auto">
+                <div class="mb-0">
+                  <div class="d-flex align-items-center gap-10 mb-2">
+                    <h4 class="mb-0 text-blue">Georgia Clarke</h4>
+                    <span class="active-admin-chip btn-faint">Account Admin</span>
+                  </div>
+                  <div class="active-contact-row small-contact-row"><img src="../../assets/images/lead/email.png" alt="Envelope icon"> accounts@pelicancars.com</div>
+                  <div class="active-contact-row small-contact-row"><img src="../../assets/images/lead/phone.png" alt="Phone icon"> 01213550099</div>
+                <div class="admin-details-header justify-content-start mt-20">
+                        <button class="btn btn-view w-50 px-10">View Profiles</button>
+                    </div>
+                </div>
+              </section>
+              <section class="active-listing-card mt-20 shadow-sm border-0 h-auto">
+                <div >
+                    <h3 class="active-section-title text-18 mb-0">Account Manager</h3>
+                  <div class="active-seller-row gap-10 mt-15">
+                    <img src="../../assets/images/business-icon-light.jpg" alt="Seller profile" class="active-seller-img rounded-1">
+                    <div>
+                      <h4 class="mb-0 text-20 fw-semibold " style="font-size: 16px !important;">George Mannion</h4>
+                      <span class="orange-badge"><span class="orange-badge-icon">A</span>Account Manager</span>
+                    </div>
+                  </div>
+                </div> 
+                <div class="admin-details-header justify-content-center mt-20">
+                  <button class="btn admin-btn-light w-100">View Profile</button>
+                    <button class="btn btn-orange w-100">Email Dominic</button>
+                  </div>
+              </section>
+          </div>
+          <!-- Right side col-8 -->
+          <div class="col-xl-9 col-xxl-6">
+            <div class="container-fluid">
+              <div class="active-listing-card shadow-sm border-0">
+                <div class="d-flex align-items-center gap-10 mb-0 justify-content-between">
+                  <div class="d-flex align-items-center gap-10 mb-2">
+                    <h4 class="mb-0 text-primary-700 text-20">“Invoice Reference”</h4>
+                    <span class="text-blue-hover text-12">Last updated: dd/mm/yyyy</span>
+                  </div>
+                  <div class=" mb-2">
+                    <h4 class="mb-0 text-primary d-flex align-items-center gap-10 text-14">Date Paid: <span class="red-badge">Overdue</span></h4>
+                  </div>
+                 </div>
+              </div>
+
+              <!-- invoice -->
+                <div class="active-listing-card shadow-sm border-0 mt-20">
+                    <div class="d-flex w-100 gap-10">
+                        <div class="invoice-content-box border border-primary-subtle rounded-2 p-3 p-md-4 bg-white w-100">
+                            <div class="d-flex justify-content-between align-items-start flex-wrap gap-10 pb-3 border-bottom border-primary-subtle">
+                            <img src="../../assets/images/motor-space-blue-logo.png" alt="Motor Space" style="max-height: 40px;">
+                            <h3 class="mb-0 text-uppercase fw-bold text-primary-700 text-18">Invoice</h3>
+                            </div>
+
+                            <div class="row g-3 pt-3 pb-3 border-bottom border-primary-subtle">
+                            <div class="col-md-8">
+                                <p class="mb-0 fw-medium text-11 text-primary-700 ">Unit 3, Studio 1</p>
+                                <p class="mb-0 fw-medium text-11 text-primary-700">Waterside Court</p>
+                                <p class="mb-0 fw-medium text-11 text-primary-700">Centrum 100</p>
+                                <p class="mb-0 fw-medium text-11 text-primary-700">Burton on Trent, Staffordshire</p>
+                                <p class="mb-0 fw-medium text-11 text-primary-700">DE14 2WQ</p>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="d-flex justify-content-between py-1 border-bottom border-primary-subtle">
+                                <span class="fw-medium text-11 text-primary">Invoice No:</span>
+                                <span class="fw-bold text-11 text-primary">12345</span>
+                                </div>
+                                <div class="d-flex justify-content-between py-1">
+                                <span class="fw-medium text-11 text-primary">Date:</span>
+                                <span class="fw-bold text-primary text-11">15/09/2025</span>
+                                </div>
+                            </div>
+                            </div>
+
+                            <div class="pt-3 pb-3 border-bottom border-primary-subtle">
+                            <p class="mb-1 fw-medium text-11 text-primary">Contact: <strong>07123456789</strong> | Email: <strong>email@motor-space.co.uk</strong></p>
+                            <p class="mb-0 fw-medium text-11 text-primary">VAT No: <strong>123456</strong> | Company No: <strong>12345678</strong> </p>
+                            </div>
+
+                            <div class="pt-3 pb-3 border-bottom border-primary-subtle">
+                            <h5 class="mb-2 text-uppercase text-11 fw-bold text-primary">Bill To:</h5>
+                            <p class="mb-0 fw-medium text-11 text-primary">Business Name</p>
+                            <p class="mb-0 fw-medium text-11 text-primary">Address Line 1</p>
+                            <p class="mb-0 fw-medium text-11 text-primary">Address Line 2</p>
+                            <p class="mb-0 fw-medium text-11 text-primary">City / Town</p>
+                            <p class="mb-0 fw-medium text-11 text-primary">Postcode</p>
+                            </div>
+
+                            <div class="table-responsive pt-2">
+                            <table class="table align-middle mb-2">
+                                <thead>
+                                <tr class="text-uppercase">
+                                    <th class="border-bottom border-primary-subtle text-primary fw-bold  text-10">Description</th>
+                                    <th class="border-bottom border-primary-subtle text-primary fw-bold text-10">Reg.</th>
+                                    <th class="border-bottom border-primary-subtle text-primary fw-bold text-10">Make &amp; Model</th>
+                                    <th class="border-bottom border-primary-subtle text-primary fw-bold text-10 text-center">Qty</th>
+                                    <th class="border-bottom border-primary-subtle text-primary fw-bold  text-10 text-end">Unit Price</th>
+                                    <th class="border-bottom border-primary-subtle text-primary fw-bold text-10 text-end">Total</th>
+                                </tr>
+                                </thead>
+                                <tbody>
+                                <tr>
+                                    <td class="mb-0 fw-medium text-10 text-primary">Purchasing Fee</td>
+                                    <td class="mb-0 fw-medium text-10 text-primary">AB12 CDE</td>
+                                    <td class="mb-0 fw-medium text-10 text-primary">Mercedes-Benz EQA 250</td>
+                                    <td class="mb-0 fw-medium text-10 text-primary text-center">1</td>
+                                    <td class="mb-0 fw-medium text-10 text-primary text-end">&pound;150.00</td>
+                                    <td class="fw-bold text-primary text-10 text-end">&pound;150.00</td>
+                                </tr>
+                                </tbody>
+                            </table>
+                            </div>
+
+                            <div class="row g-3 pb-3 border-bottom border-primary-subtle">
+                            <div class="col-md-8">
+                                <h5 class="mb-2 text-uppercase fw-bold text-primary text-10 mt-30 pt-30">Bank Details</h5>
+                                <p class="mb-0 fw-medium text-11 text-primary">Account Name: Motorspace Ltd</p>
+                                <p class="mb-0 fw-medium text-11 text-primary">Sort Code: 12-34-56</p>
+                                <p class="mb-0 fw-medium text-11 text-primary">Account No: 12345678</p>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="d-flex justify-content-between py-1 border-bottom border-primary-subtle">
+                                <span class="fw-medium text-10 text-primary">Subtotal</span>
+                                <span class="fw-bold text-primary text-11">&pound;150.00</span>
+                                </div>
+                                <div class="d-flex justify-content-between py-1 border-bottom border-primary-subtle">
+                                <span class="fw-medium text-primary text-10">VAT (20%)</span>
+                                <span class="fw-bold text-primary text-11">&pound;30.00</span>
+                                </div>
+                                <div class="d-flex justify-content-between   mt-1 ">
+                                <span class="fw-bold  text-primary text-10 text-uppercase">Total Due</span>
+                                <button class="btn btn-primary text-10">£180.00</button>
+                                </div>
+                            </div>
+                            </div>
+
+                            <div class="pt-2 d-flex flex-column gap-1 ">
+                            <p class="mb-0 fw-medium text-primary text-10"><strong class="min-w-80 d-inline-block">Payment Terms:</strong> Payment due within 7 days of invoice date.</p>
+                            <p class="mb-0 fw-medium text-primary text-10"><strong class="min-w-80 d-inline-block">Notes:</strong> Thank you for using Motorspace. If you have any questions, use the details above.</p>
+                            </div>
+                        </div>
+                        <div class="invoice-box-action d-flex justify-content-between flex-column ">
+                            <div class="d-flex align-items-center gap-10 flex-column ">
+                                <p class="text-14 fw-semibold text-primary-700 mb-0">Actions</p>
+                                <button class="btn btn-primary text-12 btn-w-100 px-2">Resend</button>
+                                <button class="btn btn-view text-12 btn-w-100 px-2">Edit Details</button>
+                                <hr class="blue-line w-100 my-0">
+                                <button class="btn btn-orange text-12 btn-w-100 px-2">Mark as PAID</button>
+                            </div>
+                            <button class="btn btn-view text-10  px-1">Download as PDF</button>
+                        </div>
+                  </div>
+                </div>
+
+            </div>
+
+            <div class="container-fluid">
+              <div class="full-statement-box mt-3">
+                <div class="active-listing-card shadow-sm border-0 p-3 p-md-4">
+                  <div class=" rounded-3 px-10 py-10 bg-white">
+                    <div
+                      class="d-flex justify-content-between align-items-center flex-wrap gap-10 pb-2 mb-2 border-bottom border-primary-subtle pb-10"
+                    >
+                      <img
+                        src="../../assets/images/motor-space-blue-logo.png"
+                        alt="Motor Space"
+                        style="max-height: 34px"
+                      />
+                      <h3 class="mb-0 text-primary fw-bold text-uppercase text-18">
+                        Statement
+                      </h3>
+                    </div>
+
+                    <div class="row g-4 pb-3 mb-2 border-bottom border-primary-subtle text-primary pt-15">
+                      <div class="col-md-7">
+                        <h6 class="fw-bold text-uppercase text-14 mb-2">Bill To:</h6>
+                        <div class="text-12 fw-semibold mb-1">Business Name</div>
+                        <div class="text-12 mb-1">Address Line 1</div>
+                        <div class="text-12 mb-1">Address Line 2</div>
+                        <div class="text-12 mb-1">City / Town</div>
+                        <div class="text-12 mb-0">Postcode</div>
+                      </div>
+
+                      <div class="col-md-5">
+                        <div class="d-flex justify-content-between text-12 mb-2 border-bottom border-primary-subtle pb-1 mb-1">
+                          <span class="fw-semibold">Date:</span>
+                          <span class="fw-bold">23/06/2025</span>
+                        </div>
+                        <div class="d-flex justify-content-between text-12 mb-2 border-bottom border-primary-subtle pb-1 mb-1">
+                          <span class="fw-semibold">Statement No:</span>
+                          <span class="fw-bold">12345</span>
+                        </div>
+                        <div class="d-flex justify-content-between text-12">
+                          <span class="fw-semibold">Account ID:</span>
+                          <span class="fw-bold">0158</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-10 mb-2 text-primary pt-10">
+                      <h6 class="mb-0 fw-bold text-uppercase text-14">Invoices</h6>
+                      <div class="fw-semibold text-12">08/06/2025 - 22/06/2025</div>
+                    </div>
+
+                    <div class="table-responsive mb-2">
+                      <table class="table table-sm align-middle mb-0 text-primary custom-table table-text-blue">
+                        <thead class="table-light">
+                          <tr class="text-10">
+                            <th class="fw-bold">DATE</th>
+                            <th class="fw-bold">INVOICE</th>
+                            <th class="fw-bold">DESCRIPTION</th>
+                            <th class="fw-bold">PAID</th>
+                            <th class="fw-bold text-end">FEE</th>
+                            <th class="fw-bold text-end">VAT</th>
+                            <th class="fw-bold text-end">TOTAL</th>
+                          </tr>
+                        </thead>
+                        <tbody class="text-10">
+                          <tr>
+                            <td>08/06/2025</td>
+                            <td>MS-1234</td>
+                            <td>Make &amp; Model (AB12 DEF)</td>
+                            <td>PAID</td>
+                            <td class="text-end">£150.00</td>
+                            <td class="text-end">£30.00</td>
+                            <td class="text-end fw-bold">£180.00</td>
+                          </tr>
+                          <tr>
+                            <td>12/06/2025</td>
+                            <td>MS-1234</td>
+                            <td>Make &amp; Model (AB12 DEF)</td>
+                            <td>UNPAID</td>
+                            <td class="text-end">£150.00</td>
+                            <td class="text-end">£30.00</td>
+                            <td class="text-end fw-bold">£180.00</td>
+                          </tr>
+                          <tr>
+                            <td>14/06/2025</td>
+                            <td>MS-1234</td>
+                            <td>Make &amp; Model (AB12 DEF)</td>
+                            <td>PAID</td>
+                            <td class="text-end">£150.00</td>
+                            <td class="text-end">£30.00</td>
+                            <td class="text-end fw-bold">£180.00</td>
+                          </tr>
+                          <tr>
+                            <td>16/06/2025</td>
+                            <td>MS-1234</td>
+                            <td>Make &amp; Model (AB12 DEF)</td>
+                            <td>PAID</td>
+                            <td class="text-end">£150.00</td>
+                            <td class="text-end">£30.00</td>
+                            <td class="text-end fw-bold">£180.00</td>
+                          </tr>
+                          <tr>
+                            <td>17/06/2025</td>
+                            <td>MS-1234</td>
+                            <td>Make &amp; Model (AB12 DEF)</td>
+                            <td>PAID</td>
+                            <td class="text-end">£150.00</td>
+                            <td class="text-end">£30.00</td>
+                            <td class="text-end fw-bold">£180.00</td>
+                          </tr>
+                          <tr>
+                            <td>18/06/2025</td>
+                            <td>MS-1234</td>
+                            <td>Make &amp; Model (AB12 DEF)</td>
+                            <td>PAID</td>
+                            <td class="text-end">£150.00</td>
+                            <td class="text-end">£30.00</td>
+                            <td class="text-end fw-bold">£180.00</td>
+                          </tr>
+                          <tr>
+                            <td>18/06/2025</td>
+                            <td>MS-1234</td>
+                            <td>Make &amp; Model (AB12 DEF)</td>
+                            <td>PAID</td>
+                            <td class="text-end">£150.00</td>
+                            <td class="text-end">£30.00</td>
+                            <td class="text-end fw-bold">£180.00</td>
+                          </tr>
+                          <tr>
+                            <td>20/06/2025</td>
+                            <td>MS-1234</td>
+                            <td>Make &amp; Model (AB12 DEF)</td>
+                            <td>PAID</td>
+                            <td class="text-end">£150.00</td>
+                            <td class="text-end">£30.00</td>
+                            <td class="text-end fw-bold">£180.00</td>
+                          </tr>
+                          <tr class="table-light opacity-10">
+                            <td>20/06/2025</td>
+                            <td>MS-1234</td>
+                            <td>Make &amp; Model (AB12 DEF)</td>
+                            <td>UNPAID</td>
+                            <td class="text-end">£150.00</td>
+                            <td class="text-end">£30.00</td>
+                            <td class="text-end fw-bold">£180.00</td>
+                          </tr>
+                          <tr class="table-light opacity-10">
+                            <td>22/06/2025</td>
+                            <td>MS-1234</td>
+                            <td>Make &amp; Model (AB12 DEF)</td>
+                            <td>UNPAID</td>
+                            <td class="text-end">£150.00</td>
+                            <td class="text-end">£30.00</td>
+                            <td class="text-end fw-bold">£180.00</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+
+                    <div class="row justify-content-end mb-3 ">
+                      <div class="col-md-5 col-lg-5 ">
+                        <div class="d-flex justify-content-between text-danger text-10 fw-bold mb-1">
+                          <span>UNPAID FEE TOTAL</span>
+                          <span>£450.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between text-danger text-10 fw-bold pb-2 mb-2 border-bottom border-primary-subtle">
+                          <span>UNPAID VAT</span>
+                          <span>£90.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center text-primary fw-bold text-10">
+                          <span>OUTSTANDING BALANCE OWED</span>
+                          <span class="btn btn-primary text-10">£540.00</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="pt-4 mt-4">
+                      <h6 class="fw-bold text-primary text-uppercase text-12 mb-2">
+                        Bank Details
+                      </h6>
+                      <div class="text-primary text-10 fw-semibold mb-1">
+                        Account Name: Motorspace Ltd
+                      </div>
+                      <div class="text-primary text-10 fw-semibold mb-1">
+                        Sort Code: 12-34-56
+                      </div>
+                      <div class="text-primary text-10 fw-semibold mb-3">
+                        Account No: 12345678
+                      </div>
+                      <div class="border-top border-primary-subtle pt-2 text-primary text-10 fst-italic">
+                        For all enquiries please contact: <span class="fw-bold">07123456789</span>
+                        or alternatively email:
+                        <span class="fw-bold">accounts@motor-space.co.uk</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

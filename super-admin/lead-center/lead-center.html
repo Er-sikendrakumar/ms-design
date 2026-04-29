@@ -1,0 +1,922 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Lead Center</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body">
+      <div class="container-fluid p-0">
+          <!-- Top Controls -->
+          <div class="top-controls d-flex flex-wrap align-items-center justify-content-between gap-10">
+            <div class="lead-center-tab-box">
+              <ul class="nav nav-tabs lead-center-tabs border-0">
+                <li class="nav-item">
+                  <button class="nav-link active " id="all-leads-tab" data-bs-toggle="tab" data-bs-target="#allLeadsCard" type="button" role="tab" aria-controls="allLeadsCard" aria-selected="true">All Leads</button>
+                </li>
+                <li class="nav-item">
+                  <button class="nav-link " id="my-leads-tab" data-bs-toggle="tab" data-bs-target="#myLeadsInProgress" type="button" role="tab" aria-controls="myLeadsInProgress" aria-selected="false">My Leads in Progress</button>
+                </li>
+                <li class="nav-item">
+                  <button class="nav-link " id="all-in-progress-tab" data-bs-toggle="tab" data-bs-target="#allLeadsInProgress" type="button" role="tab" aria-controls="allLeadsInProgress" aria-selected="false">All Leads In Progress</button>
+                </li>
+                <li class="nav-item">
+                  <button class="nav-link" id="completed-leads-tab" data-bs-toggle="tab" data-bs-target="#completedLeads" type="button" role="tab" aria-controls="completedLeads" aria-selected="false">Completed Leads</button>
+                </li>
+              </ul>
+            </div>
+
+            <button id="cmsRefreshBtn" class="btn btn-white border-0">Refresh</button>
+          </div>
+          <div class="card card-custom custom-table-card p-3 p-lg-4 ronded-top-left-0">
+        <div class="tab-content" id="leadCenterTabContent">
+          <div class="tab-pane fade show active" id="allLeadsCard" role="tabpanel" aria-labelledby="all-leads-tab">
+            <!-- Title Section -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h2 class="mb-0 account-main-title ps-1">All Leads</h2>
+                          <div class="d-flex gap-10 align-items-center search-options w-50">
+                <div class="input-group input-group-sm d-none">
+                  <span class="input-group-text bg-white border-end-0 search-by">
+                    Search by:
+                  </span>
+
+                  <select id="cmsSearchBy" class="form-select border-start-0">
+                    <option value="2" selected>Name</option>
+                    <option value="4">Email</option>
+                    <option value="3">Role</option>
+                    <option value="1">ID</option>
+                    <option value="all">All</option>
+                  </select>
+                </div>
+
+                <input id="cmsSearchInput" type="text" class="form-control form-control-sm search-box" placeholder="Search here..." style="max-width: 520px;"/>
+
+                <div class="dropdown sort-dropdown">
+                  <button class="btn btn-white border-0 dropdown-toggle btn-view" type="button" id="cmsSortBtn" data-bs-toggle="dropdown" aria-expanded="false">
+                    Sort
+                  </button>
+                  <ul class="dropdown-menu cms-sort-menu" aria-labelledby="cmsSortBtn">
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="5-desc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" checked tabindex="-1" />
+                        Most Recent
+                      </button>
+                    </li>
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="5-asc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                        Least Recent
+                      </button>
+                    </li>
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="1-asc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                        Alphabetical (A-Z)
+                      </button>
+                    </li>
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="1-desc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                        Reverse Alphabetical (Z-A)
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="d-flex gap-10 align-items-center">
+                <small class="ms-brand-color text-primary d-flex gap-1 align-items-center fw-500 text-14">Showing
+                  <span id="cmsAccountCount" class="border text-dark p-1 rounded-2">10</span>
+                  accounts
+                </small>
+              </div>
+            </div>
+
+            <!-- Table -->
+            <div class="table-responsive rounded">
+              <table id="cmsUserAccessTable" class="table align-middle custom-table lead-center-table text-14">
+                <thead class="head-table">
+                  <tr>
+                    <th>&uarr;&darr; #</th>
+                    <th>&uarr;&darr; Name</th>
+                    <th>&uarr;&darr; Business Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>&uarr;&darr; Application Date</th>
+                    <th></th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <td>2102</td>
+                    <td>Jacob Marshall</td>
+                    <td>Wheeler Dealer UK</td>
+                    <td>jacob@wheelerdealer.co.uk</td>
+                    <td>07123456789</td>
+                    <td>13:56, 08/10/25</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+
+                  <tr>
+                    <td>2101</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td>10:23, 08/10/25</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+
+                  <tr>
+                    <td>2100</td>
+                    <td>First Name Last Name</td>
+                    <td>Company name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td>09:21, 08/10/25</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+
+                  <tr>
+                    <td>2099</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td>07:40, 08/10/25</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+
+                  <tr>
+                    <td>2098</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td>19:33, 07/10/25</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2097</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td>16:36, 07/10/25</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2096</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td>14:16, 07/10/25</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2095</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td>13:22, 07/10/25</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2094</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td>11:56, 07/10/25</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2093</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td>22:17, 06/10/25</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="d-flex justify-content-end align-items-center mt-3">
+              <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+              </button>
+            </div>
+          </div>
+
+          <!-- My Lead in Progress -->
+          <div class="tab-pane fade" id="myLeadsInProgress" role="tabpanel" aria-labelledby="my-leads-tab">
+            <!-- Title Section -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h2 class="mb-0 account-main-title ps-1">My Incomplete Leads</h2>
+                          <div class="d-flex gap-10 align-items-center search-options w-50">
+                <div class="input-group input-group-sm d-none">
+                  <span class="input-group-text bg-white border-end-0 search-by">
+                    Search by:
+                  </span>
+
+                  <select id="cmsSearchByMyLeads" class="form-select border-start-0">
+                    <option value="2" selected>Name</option>
+                    <option value="4">Email</option>
+                    <option value="3">Role</option>
+                    <option value="1">ID</option>
+                    <option value="all">All</option>
+                  </select>
+                </div>
+
+                <input id="cmsSearchInputMyLeads" type="text" class="form-control form-control-sm search-box" placeholder="Search here..." style="max-width: 520px;"/>
+
+                <div class="dropdown sort-dropdown">
+                  <button class="btn btn-white border-0 dropdown-toggle btn-view" type="button" id="cmsSortBtnMyLeads" data-bs-toggle="dropdown" aria-expanded="false">
+                    Sort
+                  </button>
+                  <ul class="dropdown-menu cms-sort-menu" aria-labelledby="cmsSortBtnMyLeads">
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="5-desc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" checked tabindex="-1" />
+                        Most Recent
+                      </button>
+                    </li>
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="5-asc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                        Least Recent
+                      </button>
+                    </li>
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="1-asc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                        Alphabetical (A-Z)
+                      </button>
+                    </li>
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="1-desc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                        Reverse Alphabetical (Z-A)
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="d-flex gap-10 align-items-center">
+                <small class="ms-brand-color text-primary">Showing
+                  <span id="cmsAccountCountMyLeads" class="border text-dark p-1 rounded-2">10</span>
+                  accounts
+                </small>
+              </div>
+            </div>
+
+            <!-- Table -->
+            <div class="table-responsive rounded">
+              <table id="cmsUserAccessTableMyLeads" class="table align-middle custom-table lead-center-table text-14">
+                <thead class="head-table">
+                  <tr>
+                    <th>&uarr;&darr; #</th>
+                    <th>&uarr;&darr; Name</th>
+                    <th>&uarr;&darr; Business Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>&uarr;&darr; Application Date</th>
+                    <th></th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <td>2102</td>
+                    <td>Jacob Marshall</td>
+                    <td>Wheeler Dealer UK</td>
+                    <td>jacob@wheelerdealer.co.uk</td>
+                    <td>07123456789</td>
+                    <td>13:56, 08/10/25</td>
+                    <td class="text-center"><button class="btn btn-view">Continue</button></td>
+                  </tr>
+
+                  <tr>
+                    <td>2101</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td>10:23, 08/10/25</td>
+                    <td class="text-center"><button class="btn btn-view">Continue</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="d-flex justify-content-end align-items-center mt-3">
+              <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+              </button>
+            </div>
+          </div>
+
+          <!-- All lead in Progress -->
+          <div class="tab-pane fade" id="allLeadsInProgress" role="tabpanel" aria-labelledby="all-in-progress-tab">
+            <!-- Title Section -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h2 class="mb-0 account-main-title ps-1">All Leads In Progress</h2>
+                          <div class="d-flex gap-10 align-items-center search-options w-50">
+                <div class="input-group input-group-sm w-50">
+                  <span class="input-group-text bg-white border-end-0 search-by text-primary">
+                    Search by:
+                  </span>
+
+                  <select id="cmsSearchByAllInProgress" class="form-select border-start-0">
+                    <option value="2" selected>Name</option>
+                    <option value="4">Email</option>
+                    <option value="3">Role</option>
+                    <option value="1">ID</option>
+                    <option value="all">All</option>
+                  </select>
+                </div>
+
+                <input id="cmsSearchInputAllInProgress" type="text" class="form-control form-control-sm search-box" placeholder="Search here..." style="max-width: 520px;"/>
+                    <div class="dropdown sort-dropdown">
+                  <button class="btn btn-white border-0 dropdown-toggle btn-view" type="button" id="cmsFilterBtnAllInProgress" data-bs-toggle="dropdown" aria-expanded="false">
+                    Filters
+                  </button>
+                  <ul class="dropdown-menu" aria-labelledby="cmsFilterBtnAllInProgress">
+                    <li><button class="dropdown-item cms-role-filter text-12" type="button" data-role=">All Roles</button></li>
+                    <li><button class="dropdown-item cms-role-filter text-12" type="button" data-role="Super Admin">Super Admin</button></li>
+                    <li><button class="dropdown-item cms-role-filter text-12" type="button" data-role="Office Manager">Office Manager</button></li>
+                    <li><button class="dropdown-item cms-role-filter text-12" type="button" data-role="Account Manager">Account Manager</button></li>
+                  </ul>
+                </div>
+                <div class="dropdown sort-dropdown">
+                  <button class="btn btn-white border-0 dropdown-toggle btn-view" type="button" id="cmsSortBtnAllInProgress" data-bs-toggle="dropdown" aria-expanded="false">
+                    Sort
+                  </button>
+                  <ul class="dropdown-menu cms-sort-menu" aria-labelledby="cmsSortBtnAllInProgress">
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="0-desc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" checked tabindex="-1" />
+                        Most Recent
+                      </button>
+                    </li>
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="0-asc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                        Least Recent
+                      </button>
+                    </li>
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="1-asc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                        Alphabetical (A-Z)
+                      </button>
+                    </li>
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="1-desc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                        Reverse Alphabetical (Z-A)
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="d-flex gap-10 align-items-center">
+                <small class="ms-brand-color text-primary">Showing
+                  <span id="cmsAccountCountAllInProgress" class="border text-dark p-1 rounded-2">10</span>
+                  accounts
+                </small>
+              </div>
+            </div>
+
+            <!-- Table -->
+            <div class="table-responsive rounded">
+              <table id="cmsUserAccessTableAllInProgress" class="table align-middle custom-table lead-center-table text-14">
+                <thead class="head-table">
+                  <tr>
+                    <th>&uarr;&darr; #</th>
+                    <th>&uarr;&darr; Name</th>
+                    <th>&uarr;&darr; Business Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th class="text-center">Status</th>
+                    <th>Onboarding Lead</th>
+                    <th></th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <td>2102</td>
+                    <td>Jacob Marshall</td>
+                    <td>Wheeler Dealer UK</td>
+                    <td>jacob@wheelerdealer.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="yellow-badge">In Progress</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+
+                  <tr>
+                    <td>2101</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="yellow-badge">In Progress</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+
+                  <tr>
+                    <td>2100</td>
+                    <td>First Name Last Name</td>
+                    <td>Company name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="yellow-badge">In Progress</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+
+                  <tr>
+                    <td>2099</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="yellow-badge">In Progress</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+
+                  <tr>
+                    <td>2098</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="yellow-badge">In Progress</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2097</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="yellow-badge">In Progress</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2096</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="yellow-badge">In Progress</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2095</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="yellow-badge">In Progress</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2094</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="yellow-badge">In Progress</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2093</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="yellow-badge">In Progress</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="d-flex justify-content-end align-items-center mt-3">
+              <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+              </button>
+            </div>
+          </div>
+
+          <!-- All lead in Progress -->
+          <div class="tab-pane fade" id="completedLeads" role="tabpanel" aria-labelledby="completed-leads-tab">
+            <!-- Title Section -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h2 class="mb-0 account-main-title ps-1">Completed Leads</h2>
+                          <div class="d-flex gap-10 align-items-center search-options w-50">
+                <div class="input-group input-group-sm w-50">
+                  <span class="input-group-text bg-white border-end-0 search-by text-primary">
+                    Search by:
+                  </span>
+
+                  <select id="cmsSearchByCompleted" class="form-select border-start-0">
+                    <option value="2" selected>Name</option>
+                    <option value="4">Email</option>
+                    <option value="3">Role</option>
+                    <option value="1">ID</option>
+                    <option value="all">All</option>
+                  </select>
+                </div>
+
+                <input id="cmsSearchInputCompleted" type="text" class="form-control form-control-sm search-box" placeholder="Search here..." style="max-width: 520px;"/>
+                    <div class="dropdown sort-dropdown">
+                  <button class="btn btn-white border-0 dropdown-toggle btn-view" type="button" id="cmsFilterBtnCompleted" data-bs-toggle="dropdown" aria-expanded="false">
+                    Filters
+                  </button>
+                  <ul class="dropdown-menu" aria-labelledby="cmsFilterBtnCompleted">
+                    <li><button class="dropdown-item cms-role-filter text-12" type="button" data-role=">All Roles</button></li>
+                    <li><button class="dropdown-item cms-role-filter text-12" type="button" data-role="Super Admin">Super Admin</button></li>
+                    <li><button class="dropdown-item cms-role-filter text-12" type="button" data-role="Office Manager">Office Manager</button></li>
+                    <li><button class="dropdown-item cms-role-filter text-12" type="button" data-role="Account Manager">Account Manager</button></li>
+                  </ul>
+                </div>
+                <div class="dropdown sort-dropdown">
+                  <button class="btn btn-white border-0 dropdown-toggle btn-view" type="button" id="cmsSortBtnCompleted" data-bs-toggle="dropdown" aria-expanded="false">
+                    Sort
+                  </button>
+                  <ul class="dropdown-menu cms-sort-menu" aria-labelledby="cmsSortBtnCompleted">
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="0-desc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" checked tabindex="-1" />
+                        Most Recent
+                      </button>
+                    </li>
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="0-asc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                        Least Recent
+                      </button>
+                    </li>
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="1-asc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                        Alphabetical (A-Z)
+                      </button>
+                    </li>
+                    <li>
+                      <button class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10" type="button" data-sort="1-desc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                        Reverse Alphabetical (Z-A)
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="d-flex gap-10 align-items-center">
+                <small class="ms-brand-color text-primary">Showing
+                  <span id="cmsAccountCountCompleted" class="border text-dark p-1 rounded-2">10</span>
+                  accounts
+                </small>
+              </div>
+            </div>
+
+            <!-- Table -->
+            <div class="table-responsive rounded">
+              <table id="cmsUserAccessTableCompleted" class="table align-middle custom-table lead-center-table text-14">
+                <thead class="head-table">
+                  <tr>
+                    <th>&uarr;&darr; #</th>
+                    <th>&uarr;&darr; Name</th>
+                    <th>&uarr;&darr; Business Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th class="text-center">Status</th>
+                    <th>Onboarding Lead</th>
+                    <th></th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <td>2102</td>
+                    <td>Jacob Marshall</td>
+                    <td>Wheeler Dealer UK</td>
+                    <td>jacob@wheelerdealer.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="yellow-badge">Approved</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+
+                  <tr>
+                    <td>2101</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="red-badge">Denied</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+
+                  <tr>
+                    <td>2100</td>
+                    <td>First Name Last Name</td>
+                    <td>Company name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="green-badge">Approved</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+
+                  <tr>
+                    <td>2099</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="green-badge">Approved</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+
+                  <tr>
+                    <td>2098</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="red-badge">Denied</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2097</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="green-badge">Approved</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2096</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="red-badge">Denied</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2095</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="red-badge">Denied</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2094</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="green-badge">Approved</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2093</td>
+                    <td>First Name Last Name</td>
+                    <td>Company Name</td>
+                    <td>email@company.co.uk</td>
+                    <td>07123456789</td>
+                    <td><span class="green-badge">Approved</span></td>
+                    <td>Account Manager Name</td>
+                    <td class="text-center"><button class="btn btn-view">View</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="d-flex justify-content-end align-items-center mt-3">
+              <button class="btn ms-brand-color btn-light btn-sm save-spreadsheet">
+                <img src="../../assets/images/user/download-icon.svg" alt="download icon"> Save Spreadsheet
+              </button>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

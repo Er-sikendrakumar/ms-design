@@ -1,0 +1,709 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Account Database Admin Profile Finances Fees</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body">
+    <div class="container-fluid p-0 ">
+      <div class="row g-2">
+        <div class="col-xxl-3 col-xl-4">
+          <div class="admin-card admin-profile pt-10">
+            <section class="active-listing-card mb-0 pt-10 pb-0 border-0 h-auto">
+              <div class="active-listing-title text-dark mb-1 d-flex align-items-center gap-10">
+                <img src="../../assets/images/form/left-arrow.svg" alt="Arrow Icon">
+              </div>
+              <div class="text-center">
+                <div >
+                  <img src="../../assets/images/security.png" alt="User" class="img-fluid">
+                </div>
+                <h2 class="admin-profile-name text-22 pt-1">Kayleigh Marshall</h2>
+                <span class="blue-badge mb-10">Account Admin</span>
+                <hr class="blue-line">
+              </div>
+              <h4>Contact Details</h4>
+              <div class="active-seller-card border-0 pt-0">
+                <div class="active-contact-row small-contact-row"><img src="../../assets/images/lead/business.png"
+                    alt="Envelope icon"> Wheeler Dealer Coventry</div>
+                <div class="active-contact-row small-contact-row"><img src="../../assets/images/lead/email.png"
+                    alt="Envelope icon"> gmannion@pelicancars.com</div>
+                <div class="active-contact-row mb-20 text-primary-700"><img src="../../assets/images/lead/phone.png"
+                    alt="Phone icon"> 07356678012</div>
+              </div>
+              <div class="admin-details-header justify-content-center mt-10">
+                <button class="btn btn-view w-100 px-10">Account Options</button>
+                <button class="btn btn-view w-100">Edit Profile</button>
+              </div>
+            </section>
+          </div>
+          <section class="active-listing-card mt-20 shadow-sm border-0 h-auto">
+            <div class="mb-0">
+              <div class="d-flex align-items-center gap-10 mb-2">
+                <h4 class="mb-0 text-blue">Georgia Clarke</h4>
+                <span class="active-admin-chip btn-faint">Lead Trader</span>
+              </div>
+              <div class="active-contact-row small-contact-row"><img src="../../assets/images/lead/email.png" alt="Envelope icon">
+                accounts@pelicancars.com</div>
+              <div class="active-contact-row small-contact-row"><img src="../../assets/images/lead/phone.png" alt="Phone icon"> 01213550099
+              </div>
+              <div class="admin-details-header justify-content-center mt-20">
+                <button class="btn btn-view w-100 px-10">Account Options</button>
+                <button class="btn btn-view w-100">Edit Profile</button>
+              </div>
+            </div>
+          </section>
+          <section class="active-listing-card mt-20 shadow-sm border-0 h-auto">
+            <div >
+              <h3 class="active-section-title text-18 mb-0">Account Manager</h3>
+              <div class="active-seller-row gap-10 mt-15">
+                <img src="../../assets/images/business-icon-light.jpg" alt="Seller profile"
+                  class="active-seller-img rounded-1">
+                <div>
+                  <h4 class="mb-0 text-20 fw-semibold " style="font-size: 16px !important;">George Mannion</h4>
+                  <span class="orange-badge"><span class="orange-badge-icon">A</span>Account Manager</span>
+                </div>
+              </div>
+            </div>
+            <div class="admin-details-header justify-content-center mt-20">
+              <button class="btn btn-orange w-100">Email Dominic</button>
+              <button class="btn admin-btn-light w-100">View Profile</button>
+            </div>
+          </section>
+        </div>
+        <!-- Right side col-8 -->
+        <div class="col-xxl-9 col-xl-8">
+          <div class="container-fluid">
+            <div class="d-flex align-items-center gap-10 mb-0 justify-content-between position-relative">
+              <div class="account-manager-tabs nav nav-tabs vehicle-drafts-tabs border-0 " id="vehicleDraftTabs"
+                role="tablist">
+                <button class="nav-item nav-link active" id="account-assistance-tab" data-bs-toggle="tab"
+                  data-bs-target="#account-assistance-pane" type="button" role="tab"
+                  aria-controls="account-assistance-pane" aria-selected="false">Motorsapce Fees </button>
+              </div>
+              <div class="d-flex gap-10 ">
+                <!-- Buttons -->
+                <button class="btn btn-white border-0 vehicle-refresh-btn">Generate Statement</button>
+                <button id="activityBtn" class="btn btn-white border-0 vehicle-refresh-btn"> Activity Log </button>
+                <button class="btn btn-white border-0 vehicle-refresh-btn"> Refresh </button>
+
+                <!-- Activity Panel -->
+                <div id="activityPanel" class="activity-wrapper shadow">
+
+                  <div class="d-flex justify-content-between align-items-center">
+                    <h6 class="mb-0 fw-bold text-primary text-20 ps-1">Activity Log</h6>
+                    <button id="closeActivity" class="btn btn-view">Close</button>
+                  </div>
+
+                  <hr class="my-2">
+
+                  <!-- Scroll Area -->
+                  <div class="activity-body">
+
+                    <div class="activity-item">
+                      <div class="d-flex justify-content-between">
+                        <strong>Office Manager Name</strong>
+                        <span>14:21 4/1/2026</span>
+                      </div>
+                      <p class="activity-text mb-0">
+                        [RESOLVED] Charles Langley reported Harriet Francky
+                      </p>
+                    </div>
+
+                    <div class="activity-item">
+                      <div class="d-flex justify-content-between">
+                        <strong>Office Manager Name</strong>
+                        <span>15:01 4/1/2026</span>
+                      </div>
+                      <p class="activity-text mb-0">
+                        Sent a Vehicle Purchase proposal to Jackie Wheeler (Renault Megane - £14,560)
+                      </p>
+                    </div>
+
+                    <div class="activity-item">
+                      <div class="d-flex justify-content-between">
+                        <strong>Office Manager Name</strong>
+                        <span>15:22 4/1/2026</span>
+                      </div>
+                      <p class="activity-text mb-0">
+                        [APPROVED] Listing Price Update by Josh McAddams (Volkswagen Polo - £10,870 → £11,250)
+                      </p>
+                    </div>
+                    <div class="activity-item">
+                      <div class="d-flex justify-content-between text-orange">
+                        <strong>Office Manager Name</strong>
+                        <span>14:21 4/1/2026</span>
+                      </div>
+                      <p class="activity-text mb-0">
+                        [RESOLVED] Charles Langley reported Harriet Francky
+                      </p>
+                    </div>
+                    <div class="activity-item">
+                      <div class="d-flex justify-content-between">
+                        <strong>Office Manager Name</strong>
+                        <span>15:01 4/1/2026</span>
+                      </div>
+                      <p class="activity-text mb-0">
+                        Sent a Vehicle Purchase proposal to Jackie Wheeler (Renault Megane - £14,560)
+                      </p>
+                    </div>
+
+                    <div class="activity-item">
+                      <div class="d-flex justify-content-between">
+                        <strong>Office Manager Name</strong>
+                        <span>15:22 4/1/2026</span>
+                      </div>
+                      <p class="activity-text mb-0">
+                        [APPROVED] Listing Price Update by Josh McAddams (Volkswagen Polo - £10,870 → £11,250)
+                      </p>
+                    </div>
+                    <div class="activity-item">
+                      <div class="d-flex justify-content-between">
+                        <strong>Office Manager Name</strong>
+                        <span>14:21 4/1/2026</span>
+                      </div>
+                      <p class="activity-text mb-0">
+                        [RESOLVED] Charles Langley reported Harriet Francky
+                      </p>
+                    </div>
+
+                  </div>
+
+                  <!-- Footer -->
+                  <div class="activity-footer mt-2">
+                    <div class="input-group input-group-sm">
+                      <input type="text" class="form-control" placeholder="Log an activity...">
+                      <button class="btn btn-light">➤</button>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+            <div class="vehicle-drafts-page card card-custom p-3 p-lg-4 ronded-top-left-0 ">
+
+              <div class="tab-content" id="vehicleDraftTabContent">
+
+                <!-- Motorspace Fees TAB -->
+                <div class="tab-pane fade show active" id="account-assistance-pane" role="tabpanel"
+                  aria-labelledby="account-assistance-tab">
+                  <div class="d-flex align-items-center gap-10 mb-2 justify-content-between mb-20">
+                    <h2 class="mb-0 vehicle-drafts-title text-nowrap">Motorspace Fees</h2>
+                    <div class="d-flex align-items-center gap-10 vehicle-account-count-wrap justify-content-end">
+                      <span class="blue-badge">Account Admin</span>
+                    </div>
+                  </div>
+                  <div class="blue-line"></div>
+                  <div class="row">
+                    <div class="col-lg-8">
+                      <div class="d-flex align-items-center gap-5 mb-2 justify-content-start">
+                        <div class="active-detail-row text-14 w-100"><span class="text-primary-700">Total Motorspace
+                            Fees Paid</span><span>187</span></div>
+                        <div class="active-detail-row text-14 w-100"><span class="text-primary-700">Outstanding
+                            Motorspace Fees</span><span>5</span></div>
+                      </div>
+                      <div class="d-flex align-items-center gap-5 mb-2 justify-content-start ">
+                        <div class="active-detail-row text-14  w-100"><span class="text-primary-700">Total Value of
+                            Motorspace Fees Paid</span><span>£28,050.00</span></div>
+                        <div class="active-detail-row text-14  w-100"><span class="text-primary-700">Overdue
+                            Motorspace Fees</span><span>2</span></div>
+                      </div>
+                    </div>
+                    <div class="col-lg-4">
+                      <div class="d-flex align-items-center gap-5 mb-2 justify-content-start">
+                        <div class="active-detail-row text-14 w-100"><span class="text-primary-700">Outstanding
+                            Balance Owed</span><span class="text-red">-£300.00</span></div>
+                      </div>
+                      <div class="d-flex align-items-center gap-5 mb-2 justify-content-end mt-10 ">
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Accounts Assistance -->
+                  <div >
+                    <div class="d-flex align-items-center gap-10 mb-2 justify-content-between mb-20">
+                      <div
+                        class="top-controls mb-0 d-flex flex-wrap mt-30 align-items-center justify-content-between gap-10  w-100"
+                        style="max-width: 800px;">
+                        <div class="d-flex gap-10 align-items-center search-options w-100 ">
+                          <input type="text"
+                            class="form-control form-control-sm search-box border-1 w-100 vehicle-search-input-js"
+                            placeholder="Search here..." style="max-width: 520px;" />
+                          <button class="btn btn-view border-0 vehicle-filter-toggle-btn">Filters</button>
+                          <div class="dropdown sort-dropdown">
+                            <button class="btn btn-white border-0 dropdown-toggle btn-view" type="button"
+                              id="cmsSortBtn" data-bs-toggle="dropdown" aria-expanded="false">
+                              Sort
+                            </button>
+                            <ul class="dropdown-menu cms-sort-menu" aria-labelledby="cmsSortBtn">
+                              <li>
+                                <button
+                                  class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                                  type="button" data-sort="5-desc">
+                                  <input class="form-check-input cms-sort-check" type="checkbox" checked
+                                    tabindex="-1" />
+                                  Alphabetical (A-Z)
+                                </button>
+                              </li>
+                              <li>
+                                <button
+                                  class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                                  type="button" data-sort="1-asc">
+                                  <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                                  Alphabetical (Business Name)
+                                </button>
+                              </li>
+                              <li>
+                                <button
+                                  class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                                  type="button" data-sort="5-asc">
+                                  <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                                  Alphabetical (Business Name)
+                                </button>
+                              </li>
+
+                              <li>
+                                <button
+                                  class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                                  type="button" data-sort="1-desc">
+                                  <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1" />
+                                  Role Hierarchy
+                                </button>
+                              </li>
+
+                            </ul>
+                          </div>
+
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center gap-10 mt-30 vehicle-account-count-wrap justify-content-end">
+                        <div id="cmsBulkActionBar" class="cms-bulk-action-bar align-items-center gap-10">
+                          <small class="ms-brand-color text-primary">10 Selected </small>
+                          <button class="btn btn-orange btn-sm">Transfer Account</button>
+                          <button class="btn btn-freeze-blue btn-sm">Freeze Account</button>
+                          <button class="btn btn-gray btn-sm">Archive Account</button>
+                          <button type="button" class="btn btn-red">Delete Account</button>
+                        </div>
+                        <small class="ms-brand-color text-primary">Showing
+                          <span class="border text-dark p-1 rounded-2 vehicle-account-count">10</span>
+                          accounts
+                        </small>
+                      </div>
+                    </div>
+                    <div class="vehicle-filters-wrap g-2 mb-2 d-none">
+                      <div class="d-flex gap-10">
+                        <div class="vehicle-draft-filter-10">
+                          <div class="col-auto">
+                            <div class="dropdown custom-filter">
+                              <button class="btn filter-btn dropdown-toggle" data-bs-toggle="dropdown">
+                                Team Role
+                              </button>
+                              <ul class="dropdown-menu custom-menu">
+                                <li><a class="dropdown-item selected" href="#">Team Role</a></li>
+                                <li><a class="dropdown-item" href="#">Admin</a></li>
+                                <li><a class="dropdown-item" href="#">Manager</a></li>
+                              </ul>
+                            </div>
+                          </div>
+
+
+                          <div class="col-auto">
+                            <div class="dropdown custom-filter">
+                              <button class="btn filter-btn dropdown-toggle" data-bs-toggle="dropdown">
+                                Status
+                              </button>
+                              <ul class="dropdown-menu custom-menu">
+                                <li><a class="dropdown-item selected" href="#">Status</a></li>
+                                <li><a class="dropdown-item" href="#">Active</a></li>
+                                <li><a class="dropdown-item" href="#">Inactive</a></li>
+                              </ul>
+                            </div>
+                          </div>
+
+
+                          <div class="col-auto">
+                            <div class="dropdown custom-filter">
+                              <button class="btn filter-btn dropdown-toggle" data-bs-toggle="dropdown">
+                                Business Name
+                              </button>
+                              <ul class="dropdown-menu custom-menu">
+                                <li><a class="dropdown-item selected" href="#">Business Name</a></li>
+                                <li><a class="dropdown-item" href="#">Sale Team</a></li>
+                                <li><a class="dropdown-item" href="#">Company Name</a></li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Account Manager -->
+                    <div class="account-managers-tabs pagination-none">
+                      <div class="tab-content mt-10" id="accountsTabsContent">
+                        <div class="tab-pane fade show active" id="accounts-my-pane" role="tabpanel"
+                          aria-labelledby="accounts-my-tab">
+                          <!-- Account Manager Content -->
+                          <div class="table-responsive rounded vehicle-drafts-table-wrap">
+                            <table id="vehicleDraftTableAll23"
+                              class="table align-middle active-listing-table vehicle-drafts-table-js custom-table mb-0">
+
+                              <thead>
+                                <tr>
+                                  <th><input class="vehicle-select-all" type="checkbox" /></th>
+                                  <th class="text-11">Invoice No.</th>
+                                  <th class="text-11">Reg Plate</th>
+                                  <th class="text-11">Invoice Reference</th>
+                                  <th class="text-11">Invoice Total</th>
+                                  <th class="text-center text-11">Status</th>
+                                  <th class="text-center text-11">Generated</th>
+                                  <th class="text-center text-11">Payment Due</th>
+                                  <th class="text-center text-11">Actions</th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr class="red-row-selected">
+                                  <td><input class="vehicle-row-checkbox" type="checkbox" /></td>
+                                  <td class="text-11">2643</td>
+                                  <td class="text-11">AB12 CDE</td>
+                                  <td class="text-11">Motorspace_Fee_Invoice_123</td>
+                                  <td class="text-11 text-center">150.00</td>
+                                  <td class="text-11 text-center"><span class="red-badge text-11">Overdue</span></td>
+                                  <td class="text-11">13:56 12/10/25</td>
+                                  <td class="text-center text-11">12/10/25</td>
+                                  <td class="text-11">
+                                    <div class="d-flex gap-10 align-items-center justify-content-center">
+                                      <button class="btn btn-orange w-64-px text-11">Unpaid</button>
+                                      <button class="btn btn-view btn-sm text-11 px-1">View Invoice</button>
+                                      <button class="btn btn-white btn-sm text-11 px-1">Resend Invoice</button>
+                                    </div>
+                                  </td>
+                                </tr>
+                               <tr class="red-row-selected">
+                                  <td><input class="vehicle-row-checkbox" type="checkbox" /></td>
+                                  <td class="text-11">2643</td>
+                                  <td class="text-11">AB12 CDE</td>
+                                  <td class="text-11">Motorspace_Fee_Invoice_123</td>
+                                  <td class="text-11 text-center">150.00</td>
+                                  <td class="text-11 text-center"><span class="red-badge text-11">Overdue</span></td>
+                                  <td class="text-11">13:56 12/10/25</td>
+                                  <td class="text-center text-11">12/10/25</td>
+                                  <td class="text-11">
+                                    <div class="d-flex gap-10 align-items-center justify-content-center">
+                                      <button class="btn btn-orange w-64-px text-11">Unpaid</button>
+                                      <button class="btn btn-view btn-sm text-11 px-1">View Invoice</button>
+                                      <button class="btn btn-white btn-sm text-11 px-1">Resend Invoice</button>
+                                    </div>
+                                  </td>
+                                </tr>
+                                <tr class="red-row-selected">
+                                  <td><input class="vehicle-row-checkbox" type="checkbox" /></td>
+                                  <td class="text-11">2643</td>
+                                  <td class="text-11">AB12 CDE</td>
+                                  <td class="text-11">Motorspace_Fee_Invoice_123</td>
+                                  <td class="text-11 text-center">150.00</td>
+                                  <td class="text-11 text-center"><span class="red-badge text-11">Overdue</span></td>
+                                  <td class="text-11">13:56 12/10/25</td>
+                                  <td class="text-center text-11">12/10/25</td>
+                                  <td class="text-11">
+                                    <div class="d-flex gap-10 align-items-center justify-content-center">
+                                      <button class="btn btn-orange w-64-px text-11">Unpaid</button>
+                                      <button class="btn btn-view btn-sm text-11 px-1">View Invoice</button>
+                                      <button class="btn btn-white btn-sm text-11 px-1">Resend Invoice</button>
+                                    </div>
+                                  </td>
+                                </tr>
+                                <tr class="yellow-row-selected">
+                                  <td><input class="vehicle-row-checkbox" type="checkbox" /></td>
+                                  <td class="text-11">2643</td>
+                                  <td class="text-11">AB12 CDE</td>
+                                  <td class="text-11">Motorspace_Fee_Invoice_123</td>
+                                  <td class="text-11 text-center">150.00</td>
+                                  <td class="text-11 text-center"><span class="yellow-badge text-11">To Pay</span>
+                                  </td>
+                                  <td class="text-11">13:56 12/10/25</td>
+                                  <td class="text-center text-11">12/10/25</td>
+                                  <td class="text-11">
+                                    <div class="d-flex gap-10 align-items-center justify-content-center">
+                                      <button class="btn btn-orange w-64-px text-11">Unpaid</button>
+                                      <button class="btn btn-view btn-sm text-11 px-1">View Invoice</button>
+                                      <button class="btn btn-white btn-sm text-11 px-1">Resend Invoice</button>
+                                    </div>
+                                  </td>
+                                </tr>
+                                <tr class="yellow-row-selected">
+                                  <td><input class="vehicle-row-checkbox" type="checkbox" /></td>
+                                  <td class="text-11">2643</td>
+                                  <td class="text-11">AB12 CDE</td>
+                                  <td class="text-11">Motorspace_Fee_Invoice_123</td>
+                                  <td class="text-11 text-center">150.00</td>
+                                  <td class="text-11 text-center"><span class="yellow-badge text-11">To Pay</span>
+                                  </td>
+                                  <td class="text-11">13:56 12/10/25</td>
+                                  <td class="text-center text-11">12/10/25</td>
+                                  <td class="text-11">
+                                    <div class="d-flex gap-10 align-items-center justify-content-center">
+                                      <button class="btn btn-orange w-64-px text-11">Unpaid</button>
+                                      <button class="btn btn-view btn-sm text-11 px-1">View Invoice</button>
+                                      <button class="btn btn-white btn-sm text-11 px-1">Resend Invoice</button>
+                                    </div>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td><input class="vehicle-row-checkbox" type="checkbox" /></td>
+                                  <td class="text-11">2643</td>
+                                  <td class="text-11">AB12 CDE</td>
+                                  <td class="text-11">Motorspace_Fee_Invoice_123</td>
+                                  <td class="text-11 text-center">150.00</td>
+                                  <td class="text-11 text-center"><span class="green-badge text-11">Paid</span></td>
+                                  <td class="text-11">13:56 12/10/25</td>
+                                  <td class="text-center text-11">12/10/25</td>
+                                  <td class="text-11">
+                                    <div class="d-flex gap-10 align-items-center justify-content-center">
+                                      <button class="btn btn-green w-64-px text-11 ">Paid</button>
+                                      <button class="btn btn-view btn-sm text-11 px-1">View Invoice</button>
+                                      <button class="btn btn-white btn-sm text-11 px-1">Resend Invoice</button>
+                                    </div>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td><input class="vehicle-row-checkbox" type="checkbox" /></td>
+                                  <td class="text-11">2643</td>
+                                  <td class="text-11">AB12 CDE</td>
+                                  <td class="text-11">Motorspace_Fee_Invoice_123</td>
+                                  <td class="text-11 text-center">150.00</td>
+                                  <td class="text-11 text-center"><span class="green-badge text-11">Paid</span></td>
+                                  <td class="text-11">13:56 12/10/25</td>
+                                  <td class="text-center text-11">12/10/25</td>
+                                  <td class="text-11">
+                                    <div class="d-flex gap-10 align-items-center justify-content-center">
+                                      <button class="btn btn-green w-64-px text-11 ">Paid</button>
+                                      <button class="btn btn-view btn-sm text-11 px-1">View Invoice</button>
+                                      <button class="btn btn-white btn-sm text-11 px-1">Resend Invoice</button>
+                                    </div>
+                                  </td>
+                                </tr>
+                                <tr class="yellow-row-selected">
+                                  <td><input class="vehicle-row-checkbox" type="checkbox" /></td>
+                                  <td class="text-11">2643</td>
+                                  <td class="text-11">AB12 CDE</td>
+                                  <td class="text-11">Motorspace_Fee_Invoice_123</td>
+                                  <td class="text-11 text-center">150.00</td>
+                                  <td class="text-11 text-center"><span class="yellow-badge text-11">To Pay</span>
+                                  </td>
+                                  <td class="text-11">13:56 12/10/25</td>
+                                  <td class="text-center text-11">12/10/25</td>
+                                  <td class="text-11">
+                                    <div class="d-flex gap-10 align-items-center justify-content-center">
+                                      <button class="btn btn-orange w-64-px text-11">Unpaid</button>
+                                      <button class="btn btn-view btn-sm text-11 px-1">View Invoice</button>
+                                      <button class="btn btn-white btn-sm text-11 px-1">Resend Invoice</button>
+                                    </div>
+                                  </td>
+                                </tr>
+
+                              </tbody>
+                            </table>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,645 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Index</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body">
+  <div class="d-flex flex-wrap align-items-center justify-content-between gap-10 mb-16">
+    <div class="d-flex flex-wrap align-items-center gap-10">
+      <div class="dropdown results-dropdown">
+        <span class="fw-semibold text-primary-600">Results from:</span>
+        <div class="position-relative">
+          <button class="btn btn-white dropdown-toggle d-flex align-items-center gap-10 min-w-110" type="button"
+            data-bs-toggle="dropdown" aria-expanded="false">
+            <span class="text-blue" id="resultsRangeLabel">Select option</span>
+          </button>
+
+          <ul class="dropdown-menu shadow-sm" id="resultsRangeMenu">
+            <li class="form-check">
+              <input class="form-check-input" type="checkbox" id="d7">
+              <label class="form-check-label" for="d7">Last 7 Days</label>
+            </li>
+
+            <li class="form-check">
+              <input class="form-check-input" type="checkbox" id="d30">
+              <label class="form-check-label" for="d30">Last 30 Days</label>
+            </li>
+
+            <li class="form-check">
+              <input class="form-check-input" type="checkbox" id="d90">
+              <label class="form-check-label" for="d90">Last 90 Days</label>
+            </li>
+
+            <li class="form-check">
+              <input class="form-check-input" type="checkbox" id="d6m">
+              <label class="form-check-label" for="d6m">Last 6 Months</label>
+            </li>
+
+            <li class="form-check">
+              <input class="form-check-input" type="checkbox" id="d12m">
+              <label class="form-check-label" for="d12m">Last 12 Months</label>
+            </li>
+
+            <li class="form-check">
+              <input class="form-check-input" type="checkbox" id="custom">
+              <label class="form-check-label" for="custom">Set Custom</label>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="date-filter-bar d-flex align-items-center gap-10">
+        <div class="line-height-0"> <img src="../../assets/images/calender.svg" alt="calender"></div>
+        <div class="date-field d-flex align-items-center gap-10">
+          <label for="startDate" class="form-label text-nowrap text-12 mb-0 text-500 text-uppercase text-primary-700">Start: </label>
+          <input type="text" id="startDate" class="form-control custom-date" placeholder="Select Date">
+        </div>
+
+        <div class="date-field d-flex align-items-center gap-10">
+          <label for="endDate" class="form-label text-nowrap text-12 text-500 mb-0 text-uppercase text-primary-700">End: </label>
+          <input type="text" id="endDate" class="form-control custom-date" placeholder="Select Date">
+        </div>
+      </div>
+    </div>
+    <ul class="d-flex align-items-center gap-10">
+      <li class="fw-medium">
+        <a href="#" class="btn btn-white border-0">
+          Refresh
+        </a>
+      </li>
+
+    </ul>
+  </div>
+
+  <div class="row g-3">
+
+    <!-- Card 1 -->
+    <div class="col-md-3">
+      <div class="stat-card d-flex align-items-center justify-content-between">
+        <div class="stat-icon">
+          <img src="../../assets/images/vehicle-sales2.png" alt="Vehicle Sales">
+        </div>
+        <div class="stat-content">
+          <p>Vehicle Sales</p>
+          <h4 class="text-success text-center">
+            <i class="fas fa-caret-up"></i> 704
+          </h4>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-3">
+      <div class="stat-card d-flex align-items-center justify-content-between">
+        <div class="stat-icon">
+          <img src="../../assets/images/total-motospace-acc.png" alt="Total Motorspace Accounts">
+        </div>
+        <div class="stat-content">
+          <p>Total Motorspace Accounts</p>
+          <h4 class="text-success text-center">
+            <i class="fas fa-caret-up"></i> 250
+          </h4>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-3">
+      <div class="stat-card d-flex align-items-center justify-content-between">
+        <div class="stat-icon">
+          <img src="../../assets/images/active-motospace-acc.png" alt="Active Motorspace Accounts">
+        </div>
+        <div class="stat-content">
+          <p>Active Motorspace Accounts</p>
+          <h4 class="text-danger">
+            <i class="fas fa-caret-down"></i> 243
+          </h4>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-md-3">
+      <div class="stat-card d-flex align-items-center justify-content-between">
+        <div class="stat-icon">
+          <img src="../../assets/images/active-vehicles-listing.png" alt="Active Vehicle Listings">
+        </div>
+        <div class="stat-content">
+          <p>Active Vehicle Listings</p>
+          <h4 class="text-ms-click">1023</h4>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="row gy-4 mt-1">
+
+    <div class="col-xxl-9 col-xl-12">
+      <div class="card h-100">
+        <div class="card-body p-16">
+
+          <div class="d-flex flex-wrap align-items-center gap-1 justify-content-between mb-16">
+            <h2 class="mb-0 text-30">Completed Sales</h2>
+            <a href="javascript:void(0)" class="btn btn-orange">
+              View All
+            </a>
+          </div>
+
+          <div class="dashboard-table">
+            <table id="salesTable" class="table align-middle custom-table">
+              <thead>
+                <tr>
+                  <th>Reg.</th>
+                  <th>&uarr;&darr; Vehicle Name</th>
+                  <th>&uarr;&darr; Sold By</th>
+                  <th class="text-center">&uarr;&darr; Sale Price</th>
+                  <th>&uarr;&darr; Purchased By</th>
+                  <th>&uarr;&darr; Date & Time</th>
+                  <th class="text-center">Motorspace Fee</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>HK23 REF</td>
+                  <td>Nissan Qashqai</td>
+                  <td><img src="../../assets/images/business-icon-light.jpg" alt="business Name">Business Name Here</td>
+                  <td class="text-center">£20,450</td>
+                  <td><img src="../../assets/images/business-icon.jpg" alt="business Name">Business Name Here</td>
+                  <td>12:00, 01/02/2025</td>
+                  <td class="text-danger text-center">Not Paid</td>
+                  <td class="text-center"><button class="btn btn-view">View</button></td>
+                </tr>
+                <tr>
+                  <td>AB12 CDE</td>
+                  <td>Listing Name</td>
+                  <td>
+                    <div class="biz-hover">
+                      <span class="biz-name"><img src="../../assets/images/business-icon-light.jpg" alt="business Name"> Business Name Here</span>
+                      <div class="biz-popup" aria-hidden="true">
+                        <div class="biz-popup-header">
+                          <div class="biz-avatar"><img src="../../assets/images/business-icon-light.jpg" alt="business Name"></div>
+                          <div class="biz-header-text">
+                            <div class="biz-title"> Dominic Schulz</div>
+                            <div class="biz-badge"> <span class="biz-badge-icon">A</span>Account Manager</div>
+                          </div>
+                          <a class="btn btn-view" href="javascript:void(0)">Profile</a>
+                        </div>
+                        <div class="biz-popup-body">
+                          <div class="biz-row">
+                            <i class="fas fa-envelope"></i>
+                            <span>dominic@motorspace.co.uk</span>
+                          </div>
+                          <div class="biz-row">
+                            <i class="fas fa-phone"></i>
+                            <span>07123456789</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="text-center">£20,450</td>
+                  <td>
+                    <div class="biz-hover">
+                      
+                      <span class="biz-name"><img src="../../assets/images/business-icon.jpg" alt="business Name"> Business Name Here</span>
+                      <div class="biz-popup" aria-hidden="true">
+                        <div class="biz-popup-header">
+                          <div class="biz-avatar"><img src="../../assets/images/lead-trader.svg" alt="business Name"></div>
+                          <div class="biz-header-text">
+                            <div class="biz-title">Full Name</div>
+                            <div class="leader-badge">Lead Trader</div>
+                          </div>
+                          <a class="btn btn-view" href="javascript:void(0)">Profile</a>
+                        </div>
+                        <div class="biz-popup-body">
+                          <div class="biz-row">
+                            <img src="../../assets/images/business.svg" alt="business">
+                            <span>Business Name</span>
+                          </div>
+                          <div class="biz-row">
+                            <i class="fas fa-envelope"></i>
+                            <span>email@business.co.uk</span>
+                          </div>
+                          <div class="biz-row">
+                            <i class="fas fa-phone"></i>
+                            <span>07123456789</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>12:00, 01/02/2025</td>
+                  <td class="text-success text-center">Paid</td>
+                  <td class="text-center"><button class="btn btn-view">View</button></td>
+                </tr>
+                <tr>
+                  <td>AB12 CDE</td>
+                  <td>Listing Name</td>
+                  <td><img src="../../assets/images/business-icon-light.jpg" alt="business Name">Business Name Here</td>
+                  <td class="text-center">£20,450</td>
+                  <td><img src="../../assets/images/business-icon.jpg" alt="business Name">Business Name Here</td>
+                  <td>12:00, 01/02/2025</td>
+                  <td class="text-success text-center">Paid</td>
+                  <td class="text-center"><button class="btn btn-view">View</button></td>
+                </tr>
+                <tr>
+                  <td>AB12 CDE</td>
+                  <td>Listing Name</td>
+                  <td><img src="../../assets/images/business-icon-light.jpg" alt="business Name">Business Name Here</td>
+                  <td class="text-center">£20,450</td>
+                  <td><img src="../../assets/images/business-icon.jpg" alt="business Name">Business Name Here</td>
+                  <td>12:00, 01/02/2025</td>
+                  <td class="text-success text-center">Paid</td>
+                  <td class="text-center"><button class="btn btn-view">View</button></td>
+                </tr>
+                <tr>
+                  <td>AB12 CDE</td>
+                  <td>Listing Name</td>
+                  <td><img src="../../assets/images/business-icon-light.jpg" alt="business Name">Business Name Here</td>
+                  <td class="text-center">£20,450</td>
+                  <td><img src="../../assets/images/business-icon.jpg" alt="business Name">Business Name Here</td>
+                  <td>12:00, 01/02/2025</td>
+                  <td class="text-success text-center">Paid</td>
+                  <td class="text-center"><button class="btn btn-view">View</button></td>
+                </tr>
+                <tr>
+                  <td>AB12 CDE</td>
+                  <td>Listing Name</td>
+                  <td><img src="../../assets/images/business-icon-light.jpg" alt="business Name">Business Name Here</td>
+                  <td class="text-center">£20,450</td>
+                  <td><img src="../../assets/images/business-icon.jpg" alt="business Name">Business Name Here</td>
+                  <td>12:00, 01/02/2025</td>
+                  <td class="text-success text-center">Paid</td>
+                  <td class="text-center"><button class="btn btn-view">View</button></td>
+                </tr>
+                <tr>
+                  <td>AB12 CDE</td>
+                  <td>Listing Name</td>
+                  <td><img src="../../assets/images/business-icon-light.jpg" alt="business Name">Business Name Here</td>
+                  <td class="text-center">£20,450</td>
+                  <td><img src="../../assets/images/business-icon.jpg" alt="business Name">Business Name Here</td>
+                  <td>12:00, 01/02/2025</td>
+                  <td class="text-success text-center">Paid</td>
+                  <td class="text-center"><button class="btn btn-view">View</button></td>
+                </tr>
+                <tr>
+                  <td>AB12 CDE</td>
+                  <td>Listing Name</td>
+                  <td><img src="../../assets/images/business-icon-light.jpg" alt="business Name">Business Name Here</td>
+                  <td class="text-center">£20,450</td>
+                  <td><img src="../../assets/images/business-icon.jpg" alt="business Name">Business Name Here</td>
+                  <td>12:00, 01/02/2025</td>
+                  <td class="text-success text-center">Paid</td>
+                  <td class="text-center"><button class="btn btn-view">View</button></td>
+                </tr>
+                <tr>
+                  <td>AB12 CDE</td>
+                  <td>Listing Name</td>
+                  <td><img src="../../assets/images/business-icon-light.jpg" alt="business Name">Business Name Here</td>
+                  <td class="text-center">£20,450</td>
+                  <td><img src="../../assets/images/business-icon.jpg" alt="business Name">Business Name Here</td>
+                  <td>12:00, 01/02/2025</td>
+                  <td class="text-success text-center">Paid</td>
+                  <td class="text-center"><button class="btn btn-view">View</button></td>
+                </tr>
+                <tr>
+                  <td>AB12 CDE</td>
+                  <td>Listing Name</td>
+                  <td><img src="../../assets/images/business-icon-light.jpg" alt="business Name">Business Name Here</td>
+                  <td class="text-center">£20,450</td>
+                  <td><img src="../../assets/images/business-icon.jpg" alt="business Name">Business Name Here</td>
+                  <td>12:00, 01/02/2025</td>
+                  <td class="text-success text-center">Paid</td>
+                  <td class="text-center"><button class="btn btn-view">View</button></td>
+                </tr>
+                <tr>
+                  <td>AB12 CDE</td>
+                  <td>Listing Name</td>
+                  <td><img src="../../assets/images/business-icon-light.jpg" alt="business Name">Business Name Here</td>
+                  <td class="text-center">£20,450</td>
+                  <td><img src="../../assets/images/business-icon.jpg" alt="business Name">Business Name Here</td>
+                  <td>12:00, 01/02/2025</td>
+                  <td class="text-success text-center">Paid</td>
+                  <td class="text-center"><button class="btn btn-view">View</button></td>
+                </tr>
+              </tbody>
+            </table>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-xxl-3 col-xl-12">
+      <div class="card h-100">
+        <div class="card-body p-0">
+          <div class=" p-3 d-flex flex-wrap align-items-center gap-1 justify-content-between">
+            <h2 class="mb-0 text-30">New Account</h2>
+            <a href="javascript:void(0)" class="btn btn-orange">
+              View All
+            </a>
+          </div>
+
+          <div class="account-list">
+            <div class="account-item">
+              <div class="account-left">
+                <div class="avatar">
+                  <img src="../../assets/images/lead-trader.svg" alt="Full Name">
+                </div>
+                <div>
+                  <div class="name">Full Name</div>
+                  <div class="business">Business Name</div>
+                </div>
+              </div>
+              <div class="date">08/10/2025</div>
+            </div>
+
+            <!-- duplicate as needed -->
+            <div class="account-item">
+              <div class="account-left">
+                <div class="avatar">
+                  <img src="../../assets/images/lead-trader.svg" alt="Full Name">
+                </div>
+                <div>
+                  <div class="name">Full Name</div>
+                  <div class="business">Business Name</div>
+                </div>
+              </div>
+              <div class="date">08/10/2025</div>
+            </div>
+            <!-- duplicate as needed -->
+            <div class="account-item">
+              <div class="account-left">
+                <div class="avatar">
+                  <img src="../../assets/images/lead-trader.svg" alt="Full Name">
+                </div>
+                <div>
+                  <div class="name">Full Name</div>
+                  <div class="business">Business Name</div>
+                </div>
+              </div>
+              <div class="date">08/10/2025</div>
+            </div>
+            <!-- duplicate as needed -->
+            <div class="account-item">
+              <div class="account-left">
+                <div class="avatar">
+                  <img src="../../assets/images/lead-trader.svg" alt="Full Name">
+                </div>
+                <div>
+                  <div class="name">Full Name</div>
+                  <div class="business">Business Name</div>
+                </div>
+              </div>
+              <div class="date">08/10/2025</div>
+            </div>
+            <!-- duplicate as needed -->
+            <div class="account-item">
+              <div class="account-left">
+                <div class="avatar">
+                  <img src="../../assets/images/lead-trader.svg" alt="Full Name">
+                </div>
+                <div>
+                  <div class="name">Full Name</div>
+                  <div class="business">Business Name</div>
+                </div>
+              </div>
+              <div class="date">08/10/2025</div>
+            </div>
+            <!-- duplicate as needed -->
+            <div class="account-item">
+              <div class="account-left">
+                <div class="avatar">
+                  <img src="../../assets/images/lead-trader.svg" alt="Full Name">
+                </div>
+                <div>
+                  <div class="name">Full Name</div>
+                  <div class="business">Business Name</div>
+                </div>
+              </div>
+              <div class="date">08/10/2025</div>
+            </div>
+            <!-- duplicate as needed -->
+            <div class="account-item">
+              <div class="account-left">
+                <div class="avatar">
+                  <img src="../../assets/images/lead-trader.svg" alt="Full Name">
+                </div>
+                <div>
+                  <div class="name">Full Name</div>
+                  <div class="business">Business Name</div>
+                </div>
+              </div>
+              <div class="date">08/10/2025</div>
+            </div>
+            <!-- duplicate as needed -->
+            <div class="account-item">
+              <div class="account-left">
+                <div class="avatar">
+                  <img src="../../assets/images/lead-trader.svg" alt="Full Name">
+                </div>
+                <div>
+                  <div class="name">Full Name</div>
+                  <div class="business">Business Name</div>
+                </div>
+              </div>
+              <div class="date">08/10/2025</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Table End -->
+    </div>
+  </div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

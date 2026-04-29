@@ -1,0 +1,381 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/lead-trader.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/account-admin.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../management/location-marketplace.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <div class="accordion" id="leadTraderMenu">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingBuyVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseBuyVehicles" aria-expanded="true" aria-controls="collapseBuyVehicles">
+              <img src="../../assets/images/buy-cars-white.png" alt="Buy Vehicles"> <span>Buy Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseBuyVehicles" class="accordion-collapse collapse show" aria-labelledby="headingBuyVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu">
+                <li>
+                  <a href="../marketplace/marketplace.html">
+                    <img src="../../assets/images/side-menu/marketplace.svg" alt="">
+                    <span>Marketplace</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-purchases/pending-purchase-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offer-sent/offer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Offers Sent</span>
+                    <span class="count blue-count">11</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-received/counteroffer-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Counters Received</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../purchased-vehicles/purchase-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Purchased Vehicles</span>
+                    <span class="count blue-count">52</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingSellVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseSellVehicles" aria-expanded="true" aria-controls="collapseSellVehicles">
+              <img src="../../assets/images/sell-cars-white.png" alt="Sell Vehicles"> <span>Sell Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseSellVehicles" class="accordion-collapse collapse show" aria-labelledby="headingSellVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu2">
+                <li>
+                  <a href="../active-listing/active-listings-home.html">
+                    <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+                    <span>Active Listings</span>
+                    <span class="count blue-count">12</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-sales/pending-sales-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offers-received/offers-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Offers Received</span>
+                    <span class="count">9</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-sent/counteroffer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Counters Sent</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../sold-vehicles/sold-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Sold Vehicles</span>
+                    <span class="count blue-count">83</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../draft/draft-home.html">
+                    <img src="../../assets/images/side-menu/cars-white.svg" alt="">
+                    <span>Draft</span>
+                    <span class="count blue-count">9</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingManagement">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseManagement" aria-expanded="true" aria-controls="collapseManagement">
+              <img src="../../assets/images/management-white.png" alt="Management"> <span>Management</span>
+            </button>
+          </h2>
+          <div id="collapseManagement" class="accordion-collapse collapse show" aria-labelledby="headingManagement">
+            <div class="accordion-body">
+              <ul class="sidebar-menu">
+                <li>
+                  <a href="../approvals/approvals.html">
+                    <img src="../../assets/images/side-menu/approval.svg" alt="">
+                    <span>Approvals</span>
+                    <span class="count">3</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../settings/setting.html">
+                    <img src="../../assets/images/side-menu/settings.svg" alt="">
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main market-data">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0 text-26">Approvals Declined Send Offer</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">James Johnson</h5>
+            <a href="#" class="notification notification-trigger">
+              <img src="../../assets/images/notification.svg" alt="notification">
+              <div class="notification-popup notification-green">
+                <div class="notification-card">
+                  <button class="btn-close"></button>
+                  <div class="notification-title">
+                    Purchase Request Sent
+                  </div>
+                  <div class="notification-desc">
+                    <strong> Mercedes-Benz EQA 250 (£12,599)</strong> - you’ve submitted a purchase request for this vehicle.
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<div class="dashboard-main-body">
+  <div class="container-fluid p-0">
+    <div class="active-listing-grid text-14">
+      <div class="active-listing-left">
+        <section class="active-listing-card shadow-sm border-0 px-10 py-10">
+          <div class="d-flex align-items-start justify-content-between gap-10 mb-0">
+            <div class="d-flex align-items-center gap-20">
+              <img src="../../assets/images/form/left-arrow.svg" alt="Mercedes-Benz Logo">
+              <div class="text-16 text-dark fw-sembold d-flex align-items-center justify-content-start gap-0 mb-0">
+                <div>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M8 16C12.4184 16 16 12.4184 16 8C16 3.5816 12.4184 0 8 0C3.5816 0 0 3.5816 0 8C0 12.4184 3.5816 16 8 16ZM11.2528 4.7472C11.3652 4.8597 11.4283 5.0122 11.4283 5.1712C11.4283 5.3302 11.3652 5.4827 11.2528 5.5952L8.848 8L11.252 10.404C11.358 10.5177 11.4157 10.6682 11.4129 10.8236C11.4102 10.9791 11.3472 11.1274 11.2373 11.2373C11.1274 11.3472 10.9791 11.4102 10.8236 11.4129C10.6682 11.4157 10.5177 11.358 10.404 11.252L8 8.8496L5.596 11.2536C5.54107 11.3125 5.47483 11.3598 5.40123 11.3926C5.32763 11.4254 5.24818 11.4431 5.16762 11.4445C5.08706 11.4459 5.00703 11.4311 4.93232 11.4009C4.85761 11.3707 4.78974 11.3258 4.73277 11.2688C4.67579 11.2119 4.63088 11.144 4.6007 11.0693C4.57053 10.9946 4.55571 10.9145 4.55713 10.834C4.55855 10.7534 4.57618 10.674 4.60898 10.6004C4.64177 10.5268 4.68905 10.4605 4.748 10.4056L7.1504 8L4.7472 5.596C4.68825 5.54107 4.64097 5.47483 4.60818 5.40123C4.57538 5.32763 4.55775 5.24818 4.55633 5.16762C4.55491 5.08706 4.56973 5.00703 4.5999 4.93232C4.63008 4.85761 4.67499 4.78974 4.73197 4.73277C4.78894 4.67579 4.85681 4.63088 4.93152 4.6007C5.00623 4.57053 5.08626 4.55571 5.16682 4.55713C5.24738 4.55855 5.32683 4.57618 5.40043 4.60898C5.47403 4.64177 5.54027 4.68905 5.5952 4.748L8 7.1504L10.404 4.7464C10.5165 4.63404 10.669 4.57093 10.828 4.57093C10.987 4.57093 11.1395 4.63404 11.252 4.7464" fill="#FF0000" />
+                  </svg>
+                </div>
+                <span class="fw-semibold ps-1">Yasmin Tomlinson <span class="fw-medium">purchase was declined</span> </span>
+              </div>
+            </div>
+            <div>
+              <p class="fw-semibold text-14 text-secondary-light d-flex align-items-center gap-10 mb-0"> 1h ago</p>
+            </div>
+          </div>
+        </section>
+        <section class="active-listing-card shadow-sm border-0">
+          <div class="active-listing-box m-0">
+            
+            <div class="d-flex align-items-center justify-content-between mb-10">
+             <h2 class="active-listing-title text-dark mb-1 d-flex align-items-center gap-10">
+              Ford Puma
+            </h2>
+              <button class="btn btn-view fw-medium text-12 ">View Details</button>
+            </div>
+            <p class="active-listing-subtitle mb-2 text-16 mb-10">1.0 EcoBoost Hybrid mHEV ST-Line 5dr DCT</p>
+            <div class="d-flex flex-wrap align-items-center gap-10 mb-10">
+              <span class="active-plate-badge">AB12 CDE</span>
+              <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-speed.png" alt="View Count">12,345</span>
+              <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-round.png" alt="Views Count"></span>
+              <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-setting.png" alt="Views Count"></span>
+              <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-vs.png" alt="Wrench Icon"></span>
+              <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-hpi.png" alt="Views Count"></span>
+              <span class="active-price-line text-14">£250 soft prep +</span>
+              <span class="active-report-chip badge">Condition Report</span>
+            </div>
+
+            <div class="d-flex flex-wrap gap-7 mb-15">
+              <span class="active-tag badge text-dark text-12">Services</span>
+              <span class="active-tag badge text-dark text-12">Keys</span>
+              <span class="active-tag badge text-dark text-12">Owners</span>
+              <span class="active-tag badge text-dark text-12">Colour</span>
+              <span class="active-tag badge text-dark text-12">Reg Plate</span>
+              <span class="active-tag badge text-dark text-12">Trans.</span>
+              <span class="active-tag badge text-dark text-12">Fuel</span>
+              <span class="active-tag active-tag-warn badge text-dark text-12">Ex-Taxi</span>
+              <span class="active-tag active-tag-warn badge text-dark text-12">Import</span>
+              <span class="active-tag active-tag-warn badge text-dark text-12">Modified</span>
+            </div>
+
+            <p class="active-location mb-25 text-16 d-flex align-items-center gap-6"><img src="../../assets/images/active-listing/active-map.png" alt="Location Icon"> Walton on Thames</p>
+
+            <div class="active-price-row d-flex justify-content-between">
+              <div class="min-w-200">
+                <p class="active-cap-price mb-0 text-12">CAP Clean: £25,599</p>
+                <h3 class="active-main-price mb-0 text-red text-30">£15,670</h3>
+              </div>
+              <div class="d-flex align-items-center gap-10 w-100 justify-content-end">
+                <button class="btn btn-red fw-semibold text-12 min-w-200 opacity-50">Purchase Declined</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <section class="active-listing-card shadow-sm border-0">
+          <div class="active-additional-grid">
+            <div>
+              <h3 class="active-section-title  text-primary mb-10">Additional Information</h3>
+              <p class="active-desc-text mb-0 text-14 text-400">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in voluptate.
+              </p>
+            </div>
+            <div class="active-gallery-grid">
+              <img src="../../assets/images/active-listing/car1.png" alt="Vehicle" class="active-gallery-main">
+              <div class="active-gallery-thumbs">
+                <img src="../../assets/images/active-listing/car-dashboard.png" alt="Vehicle interior">
+                <img src="../../assets/images/active-listing/car-sheet.png" alt="Vehicle interior ">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        
+      </div>
+      <div class="active-listing-right">
+        <section class="active-listing-card shadow-sm border-0">
+          <div class="active-overview-grid sales-team-detail-row">
+            <div class="active-column-divider">
+              <div class="d-flex align-items-center justify-content-between mb-10">
+                <h3 class="active-section-title mb-0 text-22 border-0">Overview</h3>
+              </div>
+              <div class="active-detail-list border-0">
+                <div class="active-detail-row text-14 "><span>Vehicle Type</span><span>Input</span></div>
+                <div class="active-detail-row text-14"><span>Body Type</span><span>Input</span></div>
+                <div class="active-detail-row text-14"><span>Vehicle Status</span><span>Input</span></div>
+                <div class="active-detail-row text-14"><span>Timeline</span><span>Input</span></div>
+                <div class="active-detail-row text-14"><span>No. of services</span><span>0</span></div>
+                <div class="active-detail-row text-14 border-0"><span>Date of last service</span><span>dd/mm/yyyy</span></div>
+              </div>
+              <h3 class="active-section-title mb-2 text-22 pt-10">Registration Plate</h3>
+              <div class="active-detail-list border-0 pb-10">
+                <div class="active-detail-row text-14"><span>Registration Date</span><span>yyyy</span></div>
+                <div class="active-detail-row text-14"><span>Private Plate</span><span>y/n</span></div>
+                <div class="active-detail-row text-14 border-0"><span>Is it staying on?</span><span>y/n</span></div>
+              </div>
+            </div>
+
+            <div>
+
+              <h3 class="active-section-title pt-10 mb-2 text-22 d-flex align-items-center gap-10">Tyre Health <img src="../../assets/images/active-listing/active-round.png" alt="Mechanical Health Icon"></h3>
+              <div class="active-detail-list border-0 pb-10">
+                <div class="active-detail-row text-14"><span>All tyres over 3mm?</span><span>y/n</span></div>
+                <div class="active-detail-row text-14"><span>Driver Front</span><span>0.0 mm</span></div>
+                <div class="active-detail-row text-14"><span>Passenger Front</span><span>0.0 mm</span></div>
+                <div class="active-detail-row text-14"><span>Driver Rear</span><span>0.0 mm</span></div>
+                <div class="active-detail-row text-14 border-0"><span>Passenger Rear</span><span>0.0 mm</span></div>
+              </div>
+
+              <h3 class="active-section-title pt-10 mb-2 text-22 d-flex align-items-center gap-10">Mechanical Health <img src="../../assets/images/active-listing/active-setting.png" alt="Mechanical Health Icon"></h3>
+              <div class="active-detail-list border-0 pb-10">
+                <div class="active-detail-row text-14"><span>Any mechanical or electrical issues?</span><span>y/n</span></div>
+              </div>
+              <p class="active-desc-title mb-1 text-14 mt-0 fw-semibold">Description</p>             <p class="active-desc-text mb-0 text-14 text-400">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              </p>
+            </div>
+          </div>
+        </section>
+         <section class="active-listing-card shadow-sm border-0">
+          <div class="row gx-40">
+            <div class="col-md-6">
+              <h3 class="active-section-title mb-3">Exterior Damage Report</h3>
+              <div class="active-damage-item"><a href="#" class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png" alt="Damage icon"> O/S Rear Wheel Arch</a> <a href="#"> <img src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon"></a></div>
+              <div class="active-damage-item"><a href="#" class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png" alt="Damage icon"> N/S Front Doorhandle</a> <a href="#"> <img src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon"></a></div>
+            </div>
+            <div class="col-md-6">
+              <h3 class="active-section-title mb-3">Interior Damage Report</h3>
+              <div class="active-damage-item"><a href="#" class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png" alt="Damage icon"> Front Passenger-Side Seat</a> <a href="#"> <img src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon"></a></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  
+
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

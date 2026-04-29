@@ -1,0 +1,624 @@
+.freeze-cms-modal .modal-dialog {
+  max-width: 520px;
+}
+
+.freeze-cms-modal .modal-content {
+  border-radius: 10px;
+  overflow: visible;
+}
+
+.freeze-cms-popup {
+  background: var(--white);
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 15px 3px 3px 3px;
+  display: flex;
+  border-radius: 10px;
+  flex-direction: column;
+  overflow: visible;
+  width: 100%;
+}
+
+.freeze-cms-cont {
+  max-width: 420px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.freeze-cms-popup h2 {
+  color: var(--blue);
+  font-weight: 600;
+  font-size: 24px;
+  padding-top: 15px;
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--primary-300);
+}
+
+.freeze-cms-popup p {
+  max-width: 415px;
+  margin: 0 auto 10px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+  text-align: center;
+  padding-bottom: 0;
+}
+
+.freeze-search-wrap {
+  max-width: 415px;
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: 0px;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  position: relative;
+}
+
+.freeze-search-input.form-control {
+  height: 32px;
+  max-width: 415px;
+  border: 1px solid var(--gray-300);
+  border-radius: 5px;
+  padding: 8px 12px;
+  font-size: 14px;
+  color: rgba(119, 119, 119, 0.79);
+  box-shadow: none;
+  text-align: left;
+}
+
+.freeze-search-input.form-control:focus {
+  border-color: var(--ms-blue-click);
+  box-shadow: none;
+}
+
+.freeze-search-results {
+  margin-top: 0;
+  border: 1px solid #F0F3F9;
+  border-top: 0;
+  min-height: 170px;
+  max-height: 240px;
+  overflow-y: auto;
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  width: 100%;
+  background: #f6f6f6;
+  z-index: 1070;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  margin-top: -2px;
+  padding: 0 3px 3px;
+}
+
+.freeze-results-table thead th {
+  background: #d3d7df;
+  color: rgb(1 55 161 / 50%);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 8px 16px;
+  line-height: 12px;
+  letter-spacing: -0.3px;
+}
+
+.freeze-results-table thead th:last-child,
+.freeze-results-table tbody td:last-child {
+  text-align: right;
+}
+
+.freeze-results-table tbody td {
+  background: #ffffff;
+  border-bottom: 2px solid #F0F3F9;
+  padding: 10px 16px;
+  font-size: 12px;
+  color: #000000;
+  cursor: pointer;
+  text-align: left;
+  line-height: 120%;
+  letter-spacing: -0.36px;
+}
+
+.freeze-results-table tbody tr:hover td {
+  background: #eef3ff;
+}
+
+/* Freeze Motorspace Account dropdown */
+.freeze-account-search-wrap {
+  max-width: 724px;
+}
+
+.freeze-account-search-input.form-control {
+  height: 32px;
+  border: 1px solid #D4D4D4;
+  border-radius: 5px;
+  padding: 6px 12px;
+  color: #000;
+  font-size: 14px;
+}
+
+.freeze-account-search-input.form-control::placeholder {
+  color: #9b9b9b;
+}
+
+.freeze-account-search-input.form-control:focus {
+  border-color: var(--ms-blue-click);
+}
+
+.freeze-account-results {
+  top: calc(100% + 8px);
+  border: 1px solid #e3e6ee;
+  border-radius: 0 0 10px 10px;
+  border-top: 0;
+  max-height: 320px;
+  background: #fff;
+  box-shadow: 0 14px 30px rgba(15, 31, 69, 0.12);
+}
+
+.freeze-account-results-table {
+  table-layout: fixed;
+}
+
+.freeze-account-results-table thead th {
+  background: #eef2f8;
+  color: rgba(1, 55, 161, 0.5);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 6px 10px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.freeze-account-results-table thead th:last-child,
+.freeze-account-results-table tbody td:last-child {
+  text-align: left;
+}
+
+.freeze-account-results-table tbody td {
+  background: #fff;
+  color: rgba(0, 0, 0, 0.5);
+  font-size: 12px;
+  padding: 4px 10px;
+  border-bottom: 1px solid #edf0f5;
+  vertical-align: middle;
+  line-height: 14.4px;
+  letter-spacing: -0.36px;
+}
+
+.freeze-account-results-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.freeze-account-results-table tbody tr:hover td,
+.freeze-account-results-table tbody tr.is-selected td {
+  background: #f7f9fe;
+}
+
+.freeze-account-results-table .account-name {
+  color: #000;
+  font-weight: 400;
+}
+
+.freeze-account-results-table .account-name strong {
+  font-weight: 700;
+}
+
+.freeze-account-results-table .account-id {
+  color: #7f7f7f;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 767.98px) {
+  .freeze-account-results {
+    max-height: 260px;
+  }
+
+  .freeze-account-search-input.form-control {
+    height: 46px;
+    font-size: 14px;
+  }
+
+  .freeze-account-results-table thead th,
+  .freeze-account-results-table tbody td {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+}
+
+.freeze-popup-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 3px !important;
+}
+
+.freeze-popup-actions .btn {
+  height: 44px;
+  padding: 16px;
+  background: #F6F6F6;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 7px;
+  border: 0;
+  font-family: var(--poppins);
+  letter-spacing: -0.42px;
+  line-height: 120%;
+  width: 100%;
+}
+
+.freeze-popup-actions .btn:hover {
+  background: #f1f1f1;
+}
+
+.freeze-popup-actions {
+  display: flex;
+  align-items: baseline;
+}
+
+.freeze-popup-actions .btn {
+  border-radius: 0;
+  /* reset everything */
+}
+
+/* ✅ Single button */
+.freeze-popup-actions .btn:only-child {
+  border-radius: 0 0 7px 7px;
+}
+
+/* ✅ First button (left corner only) */
+.freeze-popup-actions .btn:first-child {
+  border-bottom-left-radius: 7px;
+  border-top-right-radius: 0;
+  /* ensure no top radius */
+}
+
+/* ✅ Last button (right corner only) */
+.freeze-popup-actions .btn:last-child {
+  border-bottom-right-radius: 7px;
+  border-top-left-radius: 0;
+  /* ensure no top radius */
+}
+
+/* ✅ Middle buttons (for 3+) */
+.freeze-popup-actions .btn:not(:first-child):not(:last-child) {
+  border-radius: 0;
+  /* no radius at all */
+}
+
+.freeze-popup-actions.flex-column .btn {
+  border-radius: 0;
+}
+
+.freeze-popup-actions.flex-column .btn:last-child {
+  border-radius: 0 0 7px 7px;
+}
+
+.freeze-cancel-btn {
+  color: #919191;
+}
+
+.freeze-submit-btn {
+  color: #c6d9fe;
+}
+
+.freeze-submit-btn:not(:disabled) {
+  color: var(--blue);
+}
+
+.freeze-user-info {
+  background: #5082ff0d;
+  padding: 18px 22px;
+  border-radius: 12px;
+}
+
+.freeze-user-avatar {
+  width: 40px;
+  height: 40px;
+  background: var(--ms-blue-click);
+  border-radius: 2px;
+  padding-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.freeze-user-avatar img {
+  width: 40px;
+}
+
+.freeze-user-info h5 {
+  font-size: 18px !important;
+  font-weight: 600;
+  color: var(--blue);
+}
+
+.badge-frozen {
+  background: rgba(80, 129, 255, 0.15);
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.managed-accounts-title h6 {
+  font-weight: 600;
+  color: var(--ms-brand);
+  font-size: 16px;
+}
+
+.managed-icon img {
+  width: 18px;
+  height: 18px;
+  background: rgba(80, 129, 255, 0.15);
+  color: var(--blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.managed-accounts-table {
+  background: #f3f6fb;
+  border-radius: 12px;
+  padding: 10px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.managed-accounts-table table {
+  font-size: 13px;
+}
+
+.managed-accounts-table thead th {
+  font-weight: 600;
+  color: var(--ms-brand);
+  background: transparent;
+  border-bottom: 1px solid #dbe3f5;
+}
+
+.managed-accounts-table tbody tr {
+  background: var(--white);
+  border-radius: 6px;
+}
+
+.managed-accounts-table tbody td {
+  vertical-align: middle;
+  border-bottom: 1px solid var(--gray-200);
+  padding: 10px;
+}
+
+.managed-accounts-table::-webkit-scrollbar {
+  width: 6px;
+}
+
+.managed-accounts-table::-webkit-scrollbar-thumb {
+  background: var(--blue);
+  border-radius: 6px;
+}
+
+.select-manager-label {
+  font-weight: 600;
+  color: var(--ms-brand);
+  font-size: 14px;
+}
+
+.select-manager-input {
+  border-radius: 8px;
+  padding: 10px 12px;
+  border: 1px solid #dbe3f5;
+}
+
+.select-manager-input:focus {
+  border-color: var(--blue);
+  box-shadow: none;
+}
+
+/* navya css */
+.current-ac-manager {
+  background-color: #f0f3f9;
+  max-width: fit-content;
+  border-radius: 0 0 5px 5px;
+}
+
+.text-msblue,
+.placeholder-color::placeholder {
+  color: #0137a1 !important;
+}
+
+.ms-discount {
+  background-color: var(--gray-500);
+}
+
+.discount-btn-1 {
+  border-radius: 10px 10px 0 0;
+}
+
+.discount-btn-2 {
+  border-radius: 0 0 10px 10px;
+}
+
+.cp-edit-btn {
+  background: #f6f6f6;
+  margin-top: 25px !important;
+}
+
+.text-lightblue {
+  color: #7583b4;
+}
+
+.bg-lightblue {
+  background-color: rgba(228, 235, 255, 0.5);
+}
+
+.offer-input::placeholder {
+  color: var(--black);
+}
+
+.form-label-custom {
+  font-weight: 600;
+  margin-bottom: 6px;
+  text-align: left;
+  display: block;
+}
+
+.cap-box {
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.incoming-offers img {
+  width: 16px;
+}
+
+.filter-items-icons {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  align-items: center;
+}
+
+/* lead trader  */
+
+.border-white {
+  border-bottom: 1px solid #fff;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+
+.assign-accounts-search {
+  margin-bottom: 0;
+}
+
+.freeze-search-results-new {
+  max-height: 240px;
+  overflow-y: auto;
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  width: 100%;
+  background: #F0F3F9;
+  z-index: 1070;
+  border-radius: 5px;
+  margin-top: -2px;
+  padding: 14px 14px;
+}
+
+.assign-account-item {
+  border-bottom: 1px solid rgb(132 169 243 / 50%);
+  cursor: pointer;
+  font-family: var(--inter);
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: -0.36px;
+  padding: 5px 0 7px 0 !important;
+}
+
+.assign-account-item:first-child {
+  padding-top: 0 !important;
+
+}
+
+.assign-account-item:last-child {
+  padding-bottom: 0 !important;
+  border-bottom: none;
+}
+
+.assign-account-item:hover {
+  background: #eef3ff;
+}
+
+.create-user-popup .form-label {
+  color: #0137A1;
+  font-family: var(--inter);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: -0.42px;
+  margin-bottom: 9px;
+}
+
+.freeze-cms-cont .filter-value p {
+  font-size: 12px;
+}
+
+.freeze-cms-cont .filter-value h6 {
+  color: #919191;
+}
+
+.form-check.custom-option a {
+  margin-left: 4px;
+}
+
+.popup-invoice .form-control:not(textarea) {
+  text-align: left;
+  background-color: var(--white);
+  border-radius: 5px;
+  padding: 0px 4px;
+  height: 20px;
+  min-height: 20px;
+  width: 75px;
+  color: var(--MS-Blue, #0137A1);
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 140%;
+  letter-spacing: -0.33px;
+}
+
+.popup-invoice .address-box {
+  width: 245px;
+  border-radius: 3px;
+  border: 1px solid var(--Filter-Pressed, #D4D4D4);
+  background: #FFF;
+  color: var(--Black, #000);
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%;
+  text-align: start;
+  letter-spacing: -0.3px;
+  padding: 10px;
+}
+.popup-price-badge{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  border-radius: 5px;
+  font-size: 14px;
+  max-width: 300px;
+  width: 100%;
+  margin: auto;
+}
+.popup-mw-badge{
+  max-width: 300px;
+  width: 100%;
+  margin: auto;
+}
+.popup-price-badge span:first-child {
+  font-size: 14px;
+  font-weight: 600;
+}
+.popup-price-badge span:last-child {
+  font-size: 20px;
+  font-weight: 700;
+}
+.existing-account-admin{
+  display: inline-flex;
+  align-items: center;
+  margin: auto;
+  border-radius: 10px;
+border: 1px solid #84A9F3;
+padding: 13px 20px;
+}
+.existing-account-admin p{margin-bottom: 0;}
+.popup-price-badge .blue-badge:hover {
+    color: var(--blue);
+    background: var(--blue-20);
+}

@@ -1,0 +1,1541 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Account Database Lead Trader Profile</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body pb-40">
+  <div class="container-fluid px-0 create-account-page pb-40">
+    <section class="account-form-card mb-3 bg-white">
+      <div class="account-card-header">
+        <div class="d-flex align-items-center gap-10">
+          <img src="../../assets/images/active-listing/active-profile.png" class="img-fluid" alt="Profile" style="height: 18px;">
+          <h2 class="mb-0 account-main-title ">Jacob Marshall | Wheeler Dealer UK</h2>
+        </div>
+        <div class="d-flex align-item-center gap-10">
+          <button type="button" class="btn btn-view">Save Exit</button>
+        </div>
+      </div>
+
+      <hr class="section-divider">
+
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-10 mb-3">
+        <h3 class="title-18 mb-0">Basic Information</h3>
+      </div>
+
+      <div class="row g-60">
+        <div class="col-12 col-lg-4">
+          <div class="field-row">
+            <label class="form-label" for="fullName">Full Name <span class="required-mark">*</span></label>
+            <input type="text" id="fullName" class="form-control form-control-sm input-blue" placeholder="Full Name">
+          </div>
+          <div class="field-row">
+            <label class="form-label" for="emailAddress">Email Address <span class="required-mark">*</span></label>
+            <input type="email" id="emailAddress" class="form-control form-control-sm input-blue" placeholder="Email Address">
+          </div>
+          <div class="field-row">
+            <label for=" class="form-label">Mobile Number <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Mobile Number">
+          </div>
+          <div class="field-row mb-0">
+            <label for=" class="form-label">Tel. Number</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Tel. Number">
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-4">
+          <div class="field-row">
+            <label for=" class="form-label">Company Name <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Company Name">
+            <p class="field-help mb-0 align-items-center">
+                <img src="../../assets/images/form/material-symbols.svg" alt="info icon" class="mt-0">
+                The name of the business/dealership that the accounts vehicles are being sold from
+              </p>
+          </div>
+          <div class="field-row" style="margin-top: 28px;">
+            <label for=" class="form-label">User ID #</label>
+            <p class="prefilled-value mb-0">0000 (next ID number)</p>
+          </div>
+          <div class="field-row mb-0">
+            <label for=" class="form-label">Joined Motorspace</label>
+            <p class="prefilled-value mb-0">(Current time &amp; date)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="account-form-card bg-white">
+      <h3 class="title-18 mb-4">Additional Information</h3>
+
+      <div class="row g-60">
+
+        <!-- LEFT COLUMN -->
+        <div class="col-12 col-xl-4">
+
+          <div class="field-row">
+            <label for=" class="form-label">Company Position <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Company Position">
+          </div>
+
+          <div class="field-row">
+            <label for=" class="form-label">Account Type <span class="required-mark">*</span></label>
+            <select class="form-select form-select-sm input-blue">
+              <option selected>Main Dealer / Independent / Trader</option>
+            </select>
+          </div>
+
+          <div class="field-row">
+            <label for=" class="form-label">Buyer/Seller centric? <span class="required-mark">*</span></label>
+            <select class="form-select form-select-sm input-blue">
+              <option selected>NA / Buyer / Seller</option>
+            </select>
+            <p class="field-help mb-0">
+              <img src="../../assets/images/form/material-symbols.svg" alt=">
+              This sets the layout of the Motorspace App to favour either purchasing or selling.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- MIDDLE COLUMN -->
+        <div class="col-12 col-xl-4">
+
+          <div class="field-row">
+            <label for=" class="form-label">Company Number <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Company Number">
+          </div>
+
+          <div class="field-row d-flex">
+            <div class="d-flex align-items-center justify-content-between gap-4 w-100">
+              <label for=" class="form-label mb-0">VAT Registered? <span class="required-mark">*</span></label>
+
+              <div class="d-flex align-items-center gap-4">
+                <div class="form-check m-0 d-flex align-items-center gap-10">
+                  <input class="form-check-input mt-0" type="checkbox" id="vatYes">
+                  <label class="form-check-label text-dark text-500" for="vatYes">Yes</label>
+                </div>
+
+                <div class="form-check d-flex align-items-center gap-10 m-0">
+                  <input class="form-check-input" type="checkbox" id="vatNo">
+                  <label class="form-check-label text-dark text-500" for="vatNo">No</label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="field-row ">
+            <label for=" class="form-label">VAT Number <span class="if-yes">(If YES)</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="VAT Number">
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="col-12 col-xl-4">
+
+          <div class="field-row">
+            <label for=" class="form-label">Minimum V5 pages required <span class="required-mark">*</span></label>
+            <select class="form-select form-select-sm input-blue">
+              <option selected>No Minimum / 1 / 2 / 3</option>
+            </select>
+            <p class="field-help mb-0">
+              <img src="../../assets/images/form/material-symbols.svg" alt=">
+              This sets a filter to hide listings without the minimum required V5 pages available.
+            </p>
+          </div>
+
+          <div class="field-row">
+            <label for=" class="form-label">Invoice Name <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" value="Wheeler Dealer UK">
+          </div>
+
+          <div class="field-row">
+            <label for=" class="form-label">Motorspace Fee <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue prefilled-value-field" value="£150.00">
+          </div>
+        </div>
+
+      </div>
+      <div class="row g-60 mt-30">
+        <div class="col-12 col-xl-4">
+          <div class="field-row">
+            <label for=" class="form-label">Main Site Location Name <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Main Site Name">
+          </div>
+
+          <div class="field-row">
+            <label for=" class="form-label">Main Site Address</label>
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">First Line of Address <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="First Line of Address">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">Second Line of Address</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Second Line of Address">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">Town/City</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Town/City">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">County</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="County">
+          </div>
+
+          <div class="field-row mb-0">
+            <label for=" class="form-label">Postcode <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Postcode">
+          </div>
+        </div>
+        <div class="col-12 col-xl-4">
+          <div class="field-row" style="margin-top: 4px;">
+            <label for=" class="form-label">Collection Address</label>
+            <div class="form-check d-flex align-items-center gap-10 m-0">
+              <input class="form-check-input checkbox-16 mt-0" type="checkbox" id="sameCollection">
+              <label class="form-check-label text-10 text-500 text-primary-700" for="sameCollection">
+                Same as Main Site address
+              </label>
+            </div>
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">First Line of Address <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="First Line of Address">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">Second Line of Address</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Second Line of Address">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">Town/City</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Town/City">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">County</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="County">
+          </div>
+
+          <div class="field-row mb-0">
+            <label for=" class="form-label">Postcode <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Postcode">
+          </div>
+
+          <div class="form-check d-flex align-items-center gap-1 mt-3 mb-2">
+            <input class="form-check-input checkbox-18 mt-0" type="checkbox" id="separateCollectionContact">
+            <label class="form-check-label text-14 text-500 text-primary-700" for="separateCollectionContact">
+              Separate contact for vehicle collections?
+            </label>
+          </div>
+          <div class="field-row">
+            <label for=" class="form-label">Full Name <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Full Name">
+          </div>
+          <div class="field-row mb-0">
+            <label for=" class="form-label">Tel. Number</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Tel. Number">
+          </div>
+        </div>
+        <div class="col-12 col-xl-4">
+          <div class="field-row d-flex" style="margin-top: 4px;">
+            <div class="d-flex align-items-center justify-content-between w-100">
+              <label for=" class="form-label mb-0">Invoice Address</label>
+              <div class="form-check d-flex align-items-center gap-10 m-0">
+                <input class="form-check-input checkbox-16 mt-0" type="checkbox" id="sameInvoice">
+                <label class="form-check-label text-10 text-500 text-primary-700" for="sameInvoice">
+                  Same as Main Site address
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">First Line of Address <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="First Line of Address">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">Second Line of Address</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Second Line of Address">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">Town/City</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Town/City">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">County</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="County">
+          </div>
+
+          <div class="field-row mb-0">
+            <label for=" class="form-label">Postcode <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Postcode">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="account-form-card mt-3 bg-white">
+      <h3 class="title-18 mb-3">Proof of Authenticity</h3>
+      <div class="row g-60 proof-row">
+        <div class="col-12 col-lg-4">
+          <div class="field-row mb-0">
+            <label for=" class="form-label">Proof of Address</label>
+            <div class="input-group upload-group">
+              <button class="btn btn-upload" type="button" onclick="document.getElementById('proofAddressFile').click();">Browse</button>
+              <input type="text" class="form-control form-control-sm input-blue upload-input" id="proofAddressFileName" placeholder="Upload File" readonly>
+              <input
+                type="file"
+                id="proofAddressFile"
+                style="display: none;"
+                onchange="document.getElementById('proofAddressFileName').value = this.files.length ? this.files[0].name : ';">
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="field-row mb-0">
+            <label for=" class="form-label">Proof of Trade Insurance</label>
+            <div class="input-group upload-group">
+              <button class="btn btn-upload" type="button" onclick="document.getElementById('tradeInsuranceFile').click();">Browse</button>
+              <input type="text" class="form-control form-control-sm input-blue upload-input" id="tradeInsuranceFileName" placeholder="Upload File" readonly>
+              <input
+                type="file"
+                id="tradeInsuranceFile"
+                style="display: none;"
+                onchange="document.getElementById('tradeInsuranceFileName').value = this.files.length ? this.files[0].name : ';">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="account-form-card mt-3 bg-white">
+      <h3 class="title-18 mb-4">Register Additional Business Locations</h3>
+
+      <!-- Top Checkbox -->
+      <div class="form-check d-flex align-items-center gap-10 mb-4 additional-check pt-20">
+        <input class="form-check-input mt-0" type="checkbox" id="noAdditionalLocation">
+        <label class="form-check-label text-14 text-500 text-primary-700" for="noAdditionalLocation">
+          No additional business locations to register
+          <span class="check-note text-danger">(If selected, hide the rest of this section)</span>
+        </label>
+      </div>
+
+      <div class="row g-60 align-items-start mb-4">
+
+        <!-- LEFT COLUMN -->
+        <div class="col-12 col-xl-4">
+
+          <div class="field-row">
+            <label for=" class="form-label">Location Name <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Location Name">
+          </div>
+
+          <div class="field-row mt-15">
+            <label for=" class="form-label">Location Main Site Address</label>
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">First Line of Address <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="First Line of Address">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">Second Line of Address</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Second Line of Address">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">Town/City</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Town/City">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">County</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="County">
+          </div>
+
+          <div class="field-row">
+            <label for=" class="form-label">Postcode <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Postcode">
+          </div>
+
+          <div class="form-check d-flex align-items-center gap-1 mt-3">
+            <input class="form-check-input checkbox-18 mt-0" type="checkbox" id="receiptLocationLeft">
+            <label class="form-check-label text-14 text-500 text-primary-700" for="receiptLocationLeft">
+              Motorspace Fee Invoice receipt location
+            </label>
+          </div>
+
+        </div>
+
+        <!-- MIDDLE COLUMN -->
+        <div class="col-12 col-xl-4">
+          <div class="field-row  form-check d-flex align-items-center gap-10 additional-check mt-10">
+            <input class="form-check-input m-0" type="checkbox" id="noAdditionalLocation">
+            <label class="form-check-label text-14" for="noAdditionalLocation">
+              No additional business locations to register
+            </label>
+          </div>
+          <div class="field-row d-flex align-items-center justify-content-between mt-10 ">
+            <label for=" class="form-label mb-0">Collection Address</label>
+            <div class="form-check d-flex align-items-center gap-10 m-0">
+              <input class="form-check-input checkbox-16 mt-0" type="checkbox" id="sameMainAddress">
+              <label class="form-check-label text-10 text-500 text-primary-700" for="sameMainAddress">
+                Same as Main Site address
+              </label>
+            </div>
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">First Line of Address <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="First Line of Address">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">Second Line of Address</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Second Line of Address">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">Town/City</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Town/City">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">County</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="County">
+          </div>
+
+          <div class="field-row">
+            <label for=" class="form-label">Postcode <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Postcode">
+          </div>
+
+          <div class="field-row">
+            <label for=" class="form-label">Contact Name</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Full Name">
+          </div>
+
+          <div class="field-row">
+            <label for=" class="form-label">Contact Tel.</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Phone Number">
+          </div>
+
+          <div class="form-check d-flex align-items-center gap-1 mt-3">
+            <input class="form-check-input checkbox-18 mt-0" type="checkbox" id="receiptLocationMiddle">
+            <label class="form-check-label text-14 text-500 text-primary-700" for="receiptLocationMiddle">
+              Motorspace Fee Invoice receipt location
+            </label>
+          </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="col-12 col-xl-4">
+
+          <div class="field-row">
+            <label for=" class="form-label">Location Invoice Name <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Location Invoice Name">
+          </div>
+
+          <div class="field-row d-flex align-items-center justify-content-between mt-10">
+            <label for=" class="form-label mb-0">Location Invoice Address</label>
+            <div class="form-check d-flex align-items-center gap-10 m-0">
+              <input class="form-check-input checkbox-16 mt-0" type="checkbox" id="sameInvoice">
+              <label class="form-check-label text-primary text-10 text-500 text-primary-700" for="sameInvoice">
+                Same as Main Site address
+              </label>
+            </div>
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">First Line of Address <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="First Line of Address">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">Second Line of Address</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Second Line of Address">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">Town/City</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Town/City">
+          </div>
+
+          <div class="field-row border-0">
+            <label for=" class="form-label">County</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="County">
+          </div>
+
+          <div class="field-row">
+            <label for=" class="form-label">Postcode <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Postcode">
+          </div>
+
+          <div class="form-check d-flex align-items-center gap-1 mt-3">
+            <input class="form-check-input checkbox-18 mt-0" type="checkbox" id="receiptLocationRight">
+            <label class="form-check-label text-14 text-500 text-primary-700" for="receiptLocationRight">
+              Motorspace Fee Invoice receipt location
+            </label>
+          </div>
+
+          <!-- Buttons -->
+          <div class="d-flex justify-content-end gap-10 mt-40">
+            <button type="button" class="btn btn-view">Reset Fields</button>
+            <button type="button" class="btn btn-green">Add Location</button>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Registered Business Locations -->
+      <div class="pt-40 mt-10">
+        <h3 class="title-18 mb-3">Registered Business Locations</h3>
+
+        <div class="table-responsive registered-locations-wrap mw-100">
+          <table class="table mb-0 registered-locations-table">
+            <thead>
+              <tr>
+                <th class="text-12">#</th>
+                <th class="text-12">Location Name</th>
+                <th class="text-12">Main Site Address</th>
+                <th class="text-12">Location Invoice Name</th>
+                <th class="text-12">Invoice Address</th>
+                <th class="text-12">Collection Contact</th>
+                <th class="text-12">Contact Phone</th>
+                <th class="text-12">Collection Address</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="text-12">1</td>
+                <td class="text-12">(Main Site)</td>
+                <td class="text-12">First Line of Address<br>Town/City, County, Postcode</td>
+                <td class="text-12">Business Invoice Name</td>
+                <td class="text-12">First Line of Address<br>Town/City, County, Postcode</td>
+                <td class="text-12">Full Name</td>
+                <td class="text-12">07123456789</td>
+                <td class="text-12">First Line of Address<br>Town/City, County, Postcode</td>
+                <td class="text-center"><button class="btn btn-view">Edit</button></td>
+              </tr>
+
+              <tr>
+                <td class="text-12">2</td>
+                <td class="text-12">Location Name</td>
+                <td class="text-12">First Line of Address<br>Town/City, County, Postcode</td>
+                <td class="text-12">Business Invoice Name</td>
+                <td class="text-12">First Line of Address<br>Town/City, County, Postcode</td>
+                <td class="text-12">Full Name</td>
+                <td class="text-12">07123456789</td>
+                <td class="text-12">First Line of Address<br>Town/City, County, Postcode</td>
+                <td class="text-center"><button class="btn btn-view">Edit</button></td>
+              </tr>
+
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="account-form-card mt-3 bg-white">
+      <h3 class="title-18 mb-4">Register Team Members</h3>
+      <div class="row g-60">
+        <div class="col-12 col-xl-4">
+          <div class="field-row">
+            <label for=" class="form-label">Select Business Location <span class="required-mark">*</span></label>
+            <select class="form-select form-select-sm input-blue">
+              <option selected>options from above</option>
+            </select>
+          </div>
+          <div class="field-row">
+            <label for=" class="form-label">Company Position <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Company Position">
+          </div>
+          <div class="field-row">
+            <label for=" class="form-label">Team Role <span class="required-mark">*</span></label>
+            <select class="form-select form-select-sm input-blue">
+              <option selected>Account Admin / Sales Team 1 / 2 / 3</option>
+            </select>
+          </div>
+          <div class="field-row">
+            <label for=" class="form-label">Confirm Key Contact <span class="required-mark">*</span></label>
+            <select class="form-select form-select-sm input-blue">
+              <option selected>Themselves / Lead Trader / Admin</option>
+            </select>
+            <p class="field-note-red mb-0">(only visible if Sales Team 1 / Sales Team 2 is selected)</p>
+            <p class="field-help mb-0">
+              <img src="../../assets/images/form/material-symbols.svg" alt="info icon">
+              This sets who the key contact is for every sale/purchase made by this Team Member.
+            </p>
+          </div>
+          <div class="field-row mb-0">
+            <label for=" class="form-label">Documentation Recipient <span class="required-mark">*</span></label>
+            <select class="form-select form-select-sm input-blue">
+              <option selected>Themselves / Lead Trader / Admin</option>
+            </select>
+            <p class="field-note-red mb-0">(only visible if Sales Team 1 / Sales Team 2 is selected)</p>
+            <p class="field-help align-items-start mb-0">
+              <img src="../../assets/images/form/material-symbols.svg " class="img-fluid pt-1" alt="info icon">
+              This sets who will be the email recipient of documents &amp; paperwork sent by the seller of a vehicle, after a trade has been completed by this Team Member.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-12 col-xl-4">
+          <div class="field-row">
+            <label for=" class="form-label">Full Name <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Full Name">
+          </div>
+          <div class="field-row">
+            <label for=" class="form-label">Email Address <span class="required-mark">*</span></label>
+            <input type="email" class="form-control form-control-sm input-blue" placeholder="Email Address">
+          </div>
+          <div class="field-row">
+            <label for=" class="form-label">Mobile Number <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Mobile Number">
+          </div>
+          <div class="field-row mb-0">
+            <label for=" class="form-label">Tel. Number</label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Tel. Number">
+          </div>
+        </div>
+
+        <div class="col-12 col-xl-4">
+          <div class="field-row">
+            <label for=" class="form-label">Set Password <span class="required-mark">*</span></label>
+            <input type="password" class="form-control form-control-sm input-blue" placeholder="Set Password">
+          </div>
+          <div class="field-row mb-0">
+            <label for=" class="form-label">Confirm Password <span class="required-mark">*</span></label>
+            <input type="password" class="form-control form-control-sm input-blue" placeholder="Confirm Password">
+          </div>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-end gap-10 mb-4">
+        <button type="button" class="btn btn-view">Reset Fields</button>
+        <button type="button" class="btn btn-green">Register</button>
+      </div>
+
+      <h3 class="title-18 mb-3">Registered Team Members</h3>
+
+      <div class="table-responsive registered-locations-wrap mw-100 w-80">
+        <table class="table mb-0 registered-locations-table team-members-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Full Name</th>
+              <th>Location</th>
+              <th>Team Role</th>
+              <th>Email Address</th>
+              <th>Mobile Number</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="site-pill">Lead Trader</span></td>
+              <td>Jacob Marshall</td>
+              <td>Main Site Location</td>
+              <td>Lead Trader</td>
+              <td>jacob@wheelerdealer.co.uk</td>
+              <td>07123456789</td>
+              <td class="text-center"><button class="btn btn-view">Edit</button></td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Full Name</td>
+              <td>Location Name</td>
+              <td>Team Role</td>
+              <td>Email Address</td>
+              <td>07123456789</td>
+              <td class="text-center"><button class="btn btn-view">Edit</button></td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Jacob Marshall</td>
+              <td>Main Site Location</td>
+              <td>Lead Trader</td>
+              <td>jacob@wheelerdealer.co.uk</td>
+              <td>07123456789</td>
+              <td class="text-center"><button class="btn btn-view">Edit</button></td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Full Name</td>
+              <td>Location Name</td>
+              <td>Team Role</td>
+              <td>Email Address</td>
+              <td>07123456789</td>
+              <td class="text-center"><button class="btn btn-view">Edit</button></td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="7" class="text-center py-3 bg-blue-background">
+                <button class="text-secondary-light">
+                  View all registered team members
+                </button>
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+    <!-- ================= Lead Trader Preferences ================= -->
+    <section class="account-form-card mt-3 bg-white preferences-card">
+      <div class="row g-60">
+        <div class="col-12 col-xl-4">
+          <h3 class="title-18 mb-3">Lead Trader Preferences</h3>
+          <div class="row g-60">
+            <div class="col-12 col-lg-12">
+              <div class="field-row compact-field">
+                <label for=" class="form-label">Confirm Key Contact <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected>Themselves / Admin (if app.) / Both</option>
+                </select>
+                <p class="field-help mb-0">
+                  <img src="../../assets/images/form/material-symbols.svg" alt="info icon">
+                  This sets who the key contact is for every sale/purchase made by the Lead Trader.
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-lg-12">
+              <div class="field-row compact-field">
+                <label for=" class="form-label">Documentation Recipient <span class="required-mark">*</span></label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected>Themselves / Admin (if app.) / Both</option>
+                </select>
+                <p class="field-help mb-0">
+                  <img src="../../assets/images/form/material-symbols.svg" alt="info icon">
+                  This sets who will be the email recipient of documents and paperwork sent by the seller of a vehicle, after a trade has been complete by the Lead Trader.
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-lg-12">
+              <div class="field-row compact-field">
+                <label class="form-label" for="monthlyPurchaseEstimate">Monthly Purchase Estimate</label>
+                <input type="text" id="monthlyPurchaseEstimate" class="form-control form-control-sm input-blue" placeholder="Quantative Estimate">
+                <p class="field-help mb-0">
+                  <img src="../../assets/images/form/material-symbols.svg" alt="info icon">
+                  The average number of vehicles estimated to be purchased by this Account (monthly)
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-lg-12">
+              <div class="field-row compact-field">
+                <label class="form-label" for="monthlySalesEstimate">Monthly Sales Estimate</label>
+                <input type="text" id="monthlySalesEstimate" class="form-control form-control-sm input-blue" placeholder="Quantative Estimate">
+                <p class="field-help mb-0">
+                  <img src="../../assets/images/form/material-symbols.svg" alt="info icon">
+                  The average number of vehicles estimated to be sold by this Account (monthly)
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-lg-12">
+              <div class="field-row compact-field compact-field-last">
+                <label class="form-label" for="promoCheck">Eligible for Promotions</label>
+
+                <p class="field-help mb-0">
+                  <img src="../../assets/images/form/material-symbols.svg" alt="info icon">
+                  Make this account eligible to receive discounts and promotions on Motorspace Fees.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-xl-4">
+          <div class="row g-60">
+            <div class="col-12 col-lg-12">
+              <div class="field-row compact-field">
+                <label class="form-label" for="ageOfBusiness">Age of Business</label>
+                <input type="text" id="ageOfBusiness" class="form-control form-control-sm input-blue" placeholder="Numerical Value">
+                <p class="field-help mb-0">
+                  <img src="../../assets/images/form/material-symbols.svg" alt="info icon">
+                  How long has this business/company been operating for?
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-lg-12">
+              <div class="field-row compact-field">
+                <label for=" class="form-label">Hide Accounts</label>
+                <select class="form-select form-select-sm input-blue">
+                  <option selected=">Start Typing.....</option>
+                </select>
+                <p class="field-help mb-0">
+                  <img src="../../assets/images/form/material-symbols.svg" alt="info icon">
+                  Prevent this new account from viewing, buying from or selling to specific Motorspace accounts on the app.
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-lg-12">
+              <div class="field-row compact-field notes-field d-flex flex-column border-0">
+                <label for=" class="form-label">Additional Information/Notes</label>
+                <textarea class="form-control input-blue notes-input" rows="5"></textarea>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="col-12 col-xl-4">
+          <div class="preset-filters-panel filter-custom-data pb-20">
+                <h3 class="title-18 mb-1">Pre-set Marketplace Filters</h3>
+                <p class="field-help mb-3 panel-help">
+                  <img src="../../assets/images/form/material-symbols.svg" alt="info icon">
+                  Pre-set the default filter restrictions for this Account.
+                </p>
+
+                <div class="accordion pre-set-filters" id="accordionExample">
+                  <!-- Vehicle Type -->
+                  <div class="accordion-item ">
+                    <h2 class="accordion-header" id="headingOne">
+                      <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#vehicleType" aria-expanded="true" aria-controls="vehicleType">
+                        <span>Vehicle Type</span>
+                        <hr><img src="../../assets/images/form/down-fade-arrow.svg" alt="info icon"></img>
+                      </button>
+                    </h2>
+                    <div id="vehicleType" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <div class="filter-check-list">
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="vehicleType" checked>
+                            <span class="form-check-label text-12 fw-medium">Car</span>
+                          </label>
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="vehicleType">
+                            <span class="form-check-label text-12 fw-medium">LCV</span>
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Make -->
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#make" aria-expanded="false" aria-controls="make">
+                        <span>Make</span>
+                        <hr><img src="../../assets/images/form/down-fade-arrow.svg" alt="info icon"></img>
+                      </button>
+                    </h2>
+                    <div id="make" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <div class="filter-check-list">
+                          <div class="field-row d-flex flex-column align-items-start border-0 gap-0">
+                            <label for=" class="form-label mb-2">Make</label>
+                            <select class="form-select form-select-sm input-blue">
+                              <option selected=">options 1</option>
+                              <option>options 2</option>
+                              <option>options 3</option>
+                            </select>
+                          </div>
+                          <div class="field-row border-0 d-flex flex-column align-items-start gap-0">
+                            <label for=" class="form-label mb-2">Make</label>
+                            <select class="form-select form-select-sm input-blue">
+                              <option selected=">options 1</option>
+                              <option>options 2</option>
+                              <option>options 3</option>
+                            </select>
+                          </div>
+                          <div class="field-row border-0 d-flex flex-column align-items-start gap-0">
+                            <label for=" class="form-label mb-2">Varient</label>
+                            <select class="form-select form-select-sm input-blue">
+                              <option selected=">options 1</option>
+                              <option>options 2</option>
+                              <option>options 3</option>
+                            </select>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Model -->
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#Model" aria-expanded="false" aria-controls="Model">
+                        <span>Model</span>
+                        <hr><img src="../../assets/images/form/down-fade-arrow.svg" alt="info icon"></img>
+                      </button>
+                    </h2>
+                    <div id="Model" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <div class="filter-check-list">
+                         <div class="field-row d-flex flex-column align-items-start border-0 gap-0">
+                            <label for=" class="form-label mb-2">Make</label>
+                            <select class="form-select form-select-sm input-blue">
+                              <option selected=">options 1</option>
+                              <option>options 2</option>
+                              <option>options 3</option>
+                            </select>
+                          </div>
+                          <div class="field-row border-0 d-flex flex-column align-items-start gap-0">
+                            <label for=" class="form-label mb-2">Make</label>
+                            <select class="form-select form-select-sm input-blue">
+                              <option selected=">options 1</option>
+                              <option>options 2</option>
+                              <option>options 3</option>
+                            </select>
+                          </div>
+                          <div class="field-row border-0 d-flex flex-column align-items-start gap-0">
+                            <label for=" class="form-label mb-2">Varient</label>
+                            <select class="form-select form-select-sm input-blue">
+                              <option selected=">options 1</option>
+                              <option>options 2</option>
+                              <option>options 3</option>
+                            </select>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Body Type -->
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFour">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#bodyType" aria-expanded="false" aria-controls="bodyType">
+                        <span>Body Type</span>
+                        <hr><img src="../../assets/images/form/down-fade-arrow.svg" alt="info icon"></img>
+                      </button>
+                    </h2>
+                    <div id="bodyType" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <div class="filter-check-list">
+                          <div class="accordion custom-accordion" id="vehicleAccordion">
+
+                            <!-- Cars -->
+                            <div class="accordion-item">
+                              <h2 class="accordion-header">
+                                <button class="accordion-button justify-content-between" data-bs-toggle="collapse" data-bs-target="#cars">
+                                  Cars <img src="../../assets/images/form/down-fade-arrow.svg" alt="info icon">
+                                </button>
+                              </h2>
+
+                              <div id="cars" class="accordion-collapse collapse show ">
+                                <div class="accordion-body p-0">
+
+                                  <div class="filter-list">
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle" checked>
+                                      <span class="form-check-label text-12 fw-medium">Convertible</span>
+                                    </label>
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">Coupe</span>
+                                    </label>
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">Estate</span>
+                                    </label>
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">Hatchback</span>
+                                    </label>
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">MPV</span>
+                                    </label>
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">Pickup</span>
+                                    </label>
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">Saloon</span>
+                                    </label>
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">SUV</span>
+                                    </label>
+
+                                  </div>
+
+                                </div>
+                              </div>
+                            </div>
+                            <hr class=" mt-15 text-blue">
+                            <!-- LCV -->
+                            <div class="accordion-item">
+                              <h2 class="accordion-header">
+                                <button class="accordion-button collapsed justify-content-between" data-bs-toggle="collapse" data-bs-target="#lcv">
+                                  LCVs <img src="../../assets/images/form/down-fade-arrow.svg" alt="info icon">
+                                </button>
+                              </h2>
+
+                              <div id="lcv" class="accordion-collapse collapse">
+                                <div class="accordion-body p-0">
+
+                                  <div class="filter-list">
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">Camper</span>
+                                    </label>
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">Combi Van</span>
+                                    </label>
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">Minibus</span>
+                                    </label>
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">MPV</span>
+                                    </label>
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">Panel Van</span>
+                                    </label>
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">Pickup</span>
+                                    </label>
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">Box Van</span>
+                                    </label>
+
+                                    <label class="form-check simple-check">
+                                      <input class="form-check-input m-0" type="radio" name="vehicle">
+                                      <span class="form-check-label text-12 fw-medium">Chassis Cab</span>
+                                    </label>
+
+                                  </div>
+
+                                </div>
+                              </div>
+                            </div>
+
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Transmission -->
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFive">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#Transmission" aria-expanded="false" aria-controls="Transmission">
+                        <span>Transmission</span>
+                        <hr><img src="../../assets/images/form/down-fade-arrow.svg" alt="info icon"></img>
+                      </button>
+                    </h2>
+                    <div id="Transmission" class="accordion-collapse collapse" aria-labelledby="headingFive"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <div class="filter-check-list">
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="transmission" checked>
+                            <span class="form-check-label text-12 fw-medium">Manual</span>
+                          </label>
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="transmission">
+                            <span class="form-check-label text-12 fw-medium">Automatic</span>
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Fuel Type -->
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingSix">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#fuelType" aria-expanded="false" aria-controls="fuelType">
+                        <span>Fuel Type</span>
+                        <hr><img src="../../assets/images/form/down-fade-arrow.svg" alt="info icon"></img>
+                      </button>
+                    </h2>
+                    <div id="fuelType" class="accordion-collapse collapse" aria-labelledby="headingSix"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <div class="filter-check-list">
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="fuelType" checked>
+                            <span class="form-check-label text-12 fw-medium">Petrol</span>
+                          </label>
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="fuelType">
+                            <span class="form-check-label text-12 fw-medium">Diesel</span>
+                          </label>
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="fuelType">
+                            <span class="form-check-label text-12 fw-medium">Electric</span>
+                          </label>
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="fuelType">
+                            <span class="form-check-label text-12 fw-medium">Petrol Hybrid</span>
+                          </label>
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="fuelType">
+                            <span class="form-check-label text-12 fw-medium">Diesel Hybrid</span>
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Mileage -->
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingSeven">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#Mileage" aria-expanded="false" aria-controls="Mileage">
+                        <span>Mileage</span>
+                        <hr><img src="../../assets/images/form/down-fade-arrow.svg" alt="info icon"></img>
+                      </button>
+                    </h2>
+                    <div id="Mileage" class="accordion-collapse collapse" aria-labelledby="headingSeven"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <div class="filter-check-list">
+                        <div class="field-row d-flex flex-column align-items-start border-0 gap-0">
+                            <label for=" class="form-label mb-2">From</label>
+                            <select class="form-select form-select-sm input-blue">
+                              <option selected=">options 1</option>
+                              <option>options 2</option>
+                              <option>options 3</option>
+                            </select>
+                          </div>
+                          <div class="field-row border-0 d-flex flex-column align-items-start gap-0">
+                            <label for=" class="form-label mb-2">Up To</label>
+                            <select class="form-select form-select-sm input-blue">
+                              <option selected=">options 1</option>
+                              <option>options 2</option>
+                              <option>options 3</option>
+                            </select>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Year -->
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingEight">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#Year" aria-expanded="false" aria-controls="Year">
+                        <span>Year</span>
+                        <hr><img src="../../assets/images/form/down-fade-arrow.svg" alt="info icon"></img>
+                      </button>
+                    </h2>
+                    <div id="Year" class="accordion-collapse collapse" aria-labelledby="headingEight"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <div class="filter-check-list">
+                         <div class="field-row d-flex flex-column align-items-start border-0 gap-0">
+                            <label for=" class="form-label mb-2">From</label>
+                            <select class="form-select form-select-sm input-blue">
+                              <option selected=">options 1</option>
+                              <option>options 2</option>
+                              <option>options 3</option>
+                            </select>
+                          </div>
+                          <div class="field-row border-0 d-flex flex-column align-items-start gap-0">
+                            <label for=" class="form-label mb-2">Up To</label>
+                            <select class="form-select form-select-sm input-blue">
+                              <option selected=">options 1</option>
+                              <option>options 2</option>
+                              <option>options 3</option>
+                            </select>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Status -->
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingNine">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#Status" aria-expanded="false" aria-controls="Status">
+                        <span>Status</span>
+                        <hr><img src="../../assets/images/form/down-fade-arrow.svg" alt="info icon"></img>
+                      </button>
+                    </h2>
+                    <div id="Status" class="accordion-collapse collapse" aria-labelledby="headingNine"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <div class="filter-check-list">
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="status" checked>
+                            <span class="form-check-label text-12 fw-medium">Physical</span>
+                          </label>
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="status">
+                            <span class="form-check-label text-12 fw-medium">Dealt & Due in (2-7 days)</span>
+                          </label>
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="status">
+                            <span class="form-check-label text-12 fw-medium">Dealt & Due in (8-14 days)</span>
+                          </label>
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="status">
+                            <span class="form-check-label text-12 fw-medium">Underwrite (2-7 days)</span>
+                          </label>
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="status">
+                            <span class="form-check-label text-12 fw-medium">Underwrite (8-14 days)</span>
+                          </label>
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="status">
+                            <span class="form-check-label text-12 fw-medium">Underwrite (15-28 days)</span>
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- V5 -->
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTen">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#V5" aria-expanded="false" aria-controls="V5">
+                        <span>V5</span>
+                        <hr><img src="../../assets/images/form/down-fade-arrow.svg" alt="info icon"></img>
+                      </button>
+                    </h2>
+                    <div id="V5" class="accordion-collapse collapse" aria-labelledby="headingTen"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <div class="filter-check-list">
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="V5" checked>
+                            <span class="form-check-label text-12 fw-medium">V5 Provided</span>
+                          </label>
+                         
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Exclude Types -->
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingEleven">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#excludeTypes" aria-expanded="false" aria-controls="excludeTypes">
+                        <span>Exclude Types</span>
+                        <hr><img src="../../assets/images/form/down-fade-arrow.svg" alt="info icon"></img>
+                      </button>
+                    </h2>
+                    <div id="excludeTypes" class="accordion-collapse collapse" aria-labelledby="headingEleven"
+                      data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <div class="filter-check-list">
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="excludeTypes" checked>
+                            <span class="form-check-label text-12 fw-medium">Import</span>
+                          </label>
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="excludeTypes">
+                            <span class="form-check-label text-12 fw-medium">Ex-Taxis</span>
+                          </label>
+                          <label class="form-check simple-check">
+                            <input class="form-check-input m-0" type="radio" name="excludeTypes">
+                            <span class="form-check-label text-12 fw-medium">Modified Vehicles </span>
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Payment Details ================= -->
+    <section class="account-form-card mt-3 bg-white payment-bank-card pb-40">
+      <h3 class="title-18 mb-3">Payment Details</h3>
+      <div class="row g-60 payment-top-wrap border-0">
+        <div class="col-12 col-lg-4">
+          <div class="field-row compact-field">
+            <label for=" class="form-label">Who will be paying the fees? <span class="required-mark">*</span></label>
+            <select class="form-select form-select-sm input-blue">
+              <option selected>Themselves / Admin (if app.) / Other</option>
+            </select>
+            <p class="field-help mb-0">
+              <img src="../../assets/images/form/material-symbols.svg" alt="info icon">
+              This confirms who will be making the Motorspace Fee payments via bank transfer.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-60 mt-15">
+        <div class="col-4">
+          <h3 class="title-18">Bank Details</h3>
+          <div class="field-row compact-field">
+            <label for=" class="form-label">Account Name <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Account Name">
+          </div>
+
+          <div class="field-row compact-field">
+            <label for=" class="form-label">Sort Code <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="00-00-00">
+          </div>
+
+          <div class="field-row compact-field">
+            <label for=" class="form-label">Account No. <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="123456789">
+          </div>
+
+          <div class="field-row compact-field compact-field-last">
+            <label for=" class="form-label">Proof of Bank Details</label>
+            <div class="input-group upload-group bank-upload-group">
+              <button class="btn btn-upload" type="button"
+                onclick="document.getElementById('bankDetailsFile').click();">Browse</button>
+              <input type="text" class="form-control form-control-sm input-blue upload-input" id="bankDetailsFileName"
+                placeholder="Upload File" readonly=">
+              <input type="file" id="bankDetailsFile" style="display: none;"
+                onchange="document.getElementById('bankDetailsFileName').value = this.files.length ? this.files[0].name : ';">
+            </div>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class=" d-flex text-center gap-10">
+            <h4 class="title-18 text-primary fw-semibold mb-0">‘Other’ Payee Details</h4>
+            <p class="text-10 fw-medium text-redmb-0">(only visible if 'Other' is selected)</p>
+          </div>
+          <div class="field-row compact-field">
+            <label for=" class="form-label">Full Name <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Full Name">
+          </div>
+
+          <div class="field-row compact-field">
+            <label for=" class="form-label">Contact Number <span class="required-mark">*</span></label>
+            <input type="text" class="form-control form-control-sm input-blue" placeholder="Contact Number">
+          </div>
+          <div class="field-row compact-field">
+            <label for=" class="form-label">Email Address <span class="required-mark">*</span></label>
+            <input type="email" class="form-control form-control-sm input-blue" placeholder="Email Address">
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="form-actions-bottom">
+      <div></div>
+      <a href="#" class="btn btn-back-top">Back to top</a>
+      <div class="d-flex align-item-center gap-10">
+        <bu type="button" class="btn btn-white border-0">Save Exit</bu tton>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

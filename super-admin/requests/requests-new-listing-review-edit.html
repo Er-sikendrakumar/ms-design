@@ -1,0 +1,333 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Requests New Listing Review Edit</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body">
+      <div class="container-fluid p-0">
+        <section class="active-listing-card shadow-sm border-0">
+          <div class="account-card-header opacity-25">
+            <div class="d-flex align-items-center gap-10">
+               <div class="d-flex align-items-center justify-content-between mb-10">
+                  <h2 class=" mb-0 border-0 d-flex align-items-center gap-10">
+                    <img src="../../assets/images/form/left-arrow.svg" alt="Full Vehicle Details">New Listing Review</h2>
+                </div>
+            </div>
+            <div class="d-flex align-items-center gap-10">
+              <h3 class="text-18 text-primary-700 fw-medium d-flex gap-10 mb-0">Registered by:<span class="fw-bold">Kelly Wilson</span></h3>
+               <div class="d-flex align-item-center gap-10">
+                <span class="orange-badge py-1 text-10">Sales Team (Tier II)</span>
+                <button type="button" class="btn btn-view">View Profile</button>
+              </div>
+            </div>
+            <div class="d-flex align-item-center gap-10">
+              <button type="button" class="btn btn-view">Update Info</button>
+              <button type="button" class="btn incoming-btn incoming-btn-deny text-12 text-white min-w-150 btn-red ">Decline</button>
+              <button type="button" class="btn btn-green">Approve</button>
+            </div>
+          </div>
+          <hr class="blue-line">
+
+          <div class="text-14">
+          <div class="active-listing-left">
+            <section class=" border-0 ">
+              <div class="request-review-grid">
+                <div class="full-vehicle-details-divider">
+                  <h3 class="active-section-title mb-3">Vehicle Details</h3>
+                  <div class="active-detail-list border-0">
+                    <div class="active-detail-row text-14 text-orange fw-medium border-0"><span class="fw-medium">Registration Plate &#9888;</span><input type="text" class="form-control form-control-sm review-input" value="DR1V3R"></div>
+                    <div class="active-detail-row text-14 text-dark fw-medium border-0"><span class="active-detail-row-head">Make</span><input type="text" class="form-control form-control-sm review-input" value="FIAT"></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Model</span><input type="text" class="form-control form-control-sm review-input" value="Punto"></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Variant</span><input type="text" class="form-control form-control-sm review-input" value="1.4 GBT EVO 3dr"></div>
+                    <div class="active-detail-row text-14"><span class="active-detail-row-head">Vehicle Type</span><select class="form-select form-select-sm review-select"><option selected>Car</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Mileage</span><input type="text" class="form-control form-control-sm review-input" value="76,780"></div>
+                    <div class="active-detail-row text-14 text-orange fw-medium"><span class="fw-medium">Mileage warranted? &#9888;</span><select class="form-select form-select-sm review-select"><option selected>No</option><option>Yes</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Services</span><input type="text" class="form-control form-control-sm review-input" value="9"></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Last Service</span><input type="text" class="form-control form-control-sm review-input" value="12/03/2024"></div>
+                    <div class="active-detail-row text-14"><span class="active-detail-row-head">Keys</span><select class="form-select form-select-sm review-select"><option selected>2</option><option>1</option><option>3</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Vehicle Status</span><select class="form-select form-select-sm review-select"><option selected>Physical</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Colour</span><select class="form-select form-select-sm review-select"><option selected>White</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Transmission</span><select class="form-select form-select-sm review-select"><option selected>Manual</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Fuel Type</span><select class="form-select form-select-sm review-select"><option selected>Petrol</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Body type</span><select class="form-select form-select-sm review-select"><option selected>Hatchback</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Engine Size</span><input type="text" class="form-control form-control-sm review-input" value="1.4"></div>
+                  </div>
+                </div>
+
+                <div class="full-vehicle-details-divider">
+                  <div class="active-detail-list border-0 mb-20">
+                    <div class="active-detail-row text-14 border-0"></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Previous Owners</span><input type="text" class="form-control form-control-sm review-input" value="4"></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Last Registration</span><input type="text" class="form-control form-control-sm review-input" value="16/06/2020"></div>
+                    <div class="active-detail-row text-14"><span class="active-detail-row-head">Registration Plate no.</span><input type="text" class="form-control form-control-sm review-input" value="12"></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Private Plate?</span><select class="form-select form-select-sm review-select"><option selected>No</option><option>Yes</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Is it staying?</span><select class="form-select form-select-sm review-select"><option selected>N/A</option><option>Yes</option><option>No</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Original Reg. Plate</span><input type="text" class="form-control form-control-sm review-input" value="N/A"></div>
+                    <div class="active-detail-row text-14"><span class="active-detail-row-head">V5 available?</span><select class="form-select form-select-sm review-select"><option selected>Yes</option><option>No</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">V5 pages available</span><select class="form-select form-select-sm review-select"><option selected>3</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Financed?</span><select class="form-select form-select-sm review-select"><option selected>No</option><option>Yes</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">HPI Clear?</span><select class="form-select form-select-sm review-select"><option selected>Yes</option><option>No</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Ex-Taxi?</span><select class="form-select form-select-sm review-select"><option selected>No</option><option>Yes</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Import?</span><select class="form-select form-select-sm review-select"><option selected>No</option><option>Yes</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Store Location</span><select class="form-select form-select-sm review-select"><option selected>Ashby-De-La-Z...</option></select></div>
+                  </div>
+                </div>
+
+                <div class="full-vehicle-details-divider">
+                  <div class="active-detail-list border-0 mb-20">
+                    <div class="section-head-edit">
+                      <h3 class="active-section-title mb-0">Exterior Damages</h3>
+                      <button type="button" class="btn btn-view">Edit</button>
+                    </div>
+                    <div class="active-damage-item"><a href="#" class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png" alt="Damage icon"> O/S Rear Wheel Arch</a> <a href="#"><img src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon"></a></div>
+                    <div class="active-damage-item"><a href="#" class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png" alt="Damage icon"> N/S Door Handle</a> <a href="#"><img src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon"></a></div>
+                    <div class="active-damage-item"><a href="#" class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png" alt="Damage icon"> Rear Windscreen</a> <a href="#"><img src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon"></a></div>
+                  </div>
+
+                  <div class="active-detail-list border-0 mb-20">
+                    <div class="section-head-edit">
+                      <h3 class="active-section-title mb-0">Interior Damages</h3>
+                      <button type="button" class="btn btn-view">Edit</button>
+                    </div>
+                    <div class="active-damage-item"><a href="#" class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png" alt="Damage icon"> Driver Seat Stain</a> <a href="#"><img src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon"></a></div>
+                  </div>
+
+                  <div class="d-flex flex-column gap-10 pt-20">
+                    <div class="section-head-edit mb-15">
+                      <h3 class="active-section-title text-primary mb-0">Additional Info</h3>
+                      <button type="button" class="btn btn-view">Edit</button>
+                    </div>
+                    <img src="../../assets/images/active-listing/car1.png" alt="Vehicle" class="active-gallery-main">
+                    <p class="active-desc-text mb-0 mt-10 text-14">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                  </div>
+                </div>
+
+                <div>
+                  <h3 class="active-section-title mb-2 text-22 d-flex align-items-center gap-10">Tyre Health <img src="../../assets/images/active-listing/round-orange.png" alt="Tyre Health Icon"></h3>
+                  <div class="active-detail-list border-0 pb-10 mb-20">
+                    <div class="active-detail-row text-14"><span class="active-detail-row-head">All tyres over 3mm?</span><select class="form-select form-select-sm review-select"><option selected>No</option><option>Yes</option></select></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">O/S Front</span><input type="text" class="form-control form-control-sm review-input" value="3.1"></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">N/S Front</span><input type="text" class="form-control form-control-sm review-input" value="2.8"></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">O/S Rear</span><input type="text" class="form-control form-control-sm review-input" value="3.3"></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">N/S Rear</span><input type="text" class="form-control form-control-sm review-input" value="3.3"></div>
+                  </div>
+
+                  <h3 class="active-section-title mt-4 mb-2 text-22 d-flex align-items-center gap-1 pt-30">Mechanical Health <img src="../../assets/images/active-listing/setting-orange.png" alt="Mechanical Health Icon"></h3>
+                  <div class="active-detail-list border-0 pb-10">
+                    <div class="active-detail-row text-14"><span class="active-detail-row-head">Any mechanical or electrical issues?</span><select class="form-select form-select-sm review-select"><option selected>No</option><option>Yes</option></select></div>
+                  </div>
+                  <p class="active-desc-title mb-1 text-14 text-blue">Description</p>
+                  <textarea class="form-control review-textarea mb-0" rows="3">input a short description describing the active system alert that is currently showing on the vehicle's dashboard.</textarea>
+
+                  <h3 class="active-section-title mt-4 mb-2 text-22 d-flex align-items-center gap-1 pt-30">Listing Price</h3>
+                  <div class="field-row d-flex flex-column justify-content-end align-items-end gap-0 pt-0">
+                    <p class="active-cap-price mb-0 text-13">CAP Clean: £9,550</p>
+                    <input type="text" class="form-control form-control-sm review-input text-end" value="10,280">
+                  </div>
+
+                  <div class="review-action-row">
+                    <button type="button" class="btn btn-view">Undo Changes</button>
+                    <button type="button" class="btn btn-green">Save</button>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          </div>
+        </section>
+      </div>
+    </div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

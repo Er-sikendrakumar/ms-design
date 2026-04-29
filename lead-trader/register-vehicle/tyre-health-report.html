@@ -1,0 +1,350 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/lead-trader.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/account-admin.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../management/location-marketplace.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <div class="accordion" id="leadTraderMenu">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingBuyVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseBuyVehicles" aria-expanded="true" aria-controls="collapseBuyVehicles">
+              <img src="../../assets/images/buy-cars-white.png" alt="Buy Vehicles"> <span>Buy Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseBuyVehicles" class="accordion-collapse collapse show" aria-labelledby="headingBuyVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu">
+                <li>
+                  <a href="../marketplace/marketplace.html">
+                    <img src="../../assets/images/side-menu/marketplace.svg" alt="">
+                    <span>Marketplace</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-purchases/pending-purchase-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offer-sent/offer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Offers Sent</span>
+                    <span class="count blue-count">11</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-received/counteroffer-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Counters Received</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../purchased-vehicles/purchase-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Purchased Vehicles</span>
+                    <span class="count blue-count">52</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingSellVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseSellVehicles" aria-expanded="true" aria-controls="collapseSellVehicles">
+              <img src="../../assets/images/sell-cars-white.png" alt="Sell Vehicles"> <span>Sell Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseSellVehicles" class="accordion-collapse collapse show" aria-labelledby="headingSellVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu2">
+                <li>
+                  <a href="../active-listing/active-listings-home.html">
+                    <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+                    <span>Active Listings</span>
+                    <span class="count blue-count">12</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-sales/pending-sales-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offers-received/offers-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Offers Received</span>
+                    <span class="count">9</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-sent/counteroffer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Counters Sent</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../sold-vehicles/sold-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Sold Vehicles</span>
+                    <span class="count blue-count">83</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../draft/draft-home.html">
+                    <img src="../../assets/images/side-menu/cars-white.svg" alt="">
+                    <span>Draft</span>
+                    <span class="count blue-count">9</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingManagement">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseManagement" aria-expanded="true" aria-controls="collapseManagement">
+              <img src="../../assets/images/management-white.png" alt="Management"> <span>Management</span>
+            </button>
+          </h2>
+          <div id="collapseManagement" class="accordion-collapse collapse show" aria-labelledby="headingManagement">
+            <div class="accordion-body">
+              <ul class="sidebar-menu">
+                <li>
+                  <a href="../approvals/approvals.html">
+                    <img src="../../assets/images/side-menu/approval.svg" alt="">
+                    <span>Approvals</span>
+                    <span class="count">3</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../settings/setting.html">
+                    <img src="../../assets/images/side-menu/settings.svg" alt="">
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+
+
+
+  <main class="dashboard-main market-data">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Tyre Health Report</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0"> James Johnson </h5>
+            <a href=" $1 " class="notification notification-trigger"><img src="../../assets/images/notification.svg" alt="notification">
+              <div class="notification-popup notification-green">
+                <div class="notification-card">
+                  <button class="btn-close"></button>
+                  <div class="notification-title">
+                    Vehicle Sold!
+                  </div>
+                  <div class="notification-desc">
+                    <strong>Make, Model</strong> - you have successfully sold this vehicle.
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<div class="bg-white min-vh-100 px-3 px-md-4 py-20 d-flex flex-column  login-form">
+      <div class=" d-flex justify-content-between w-100 mb-15">
+        <a href="../../super-admin/dashboard/index.html" class="text-orange text-16 ">
+          <img src="../../assets/images/left-blue-arrow.png" class="img-fluid" alt="logo">
+        </a>
+        <div class="logo">
+          <img src="../../assets/images/motor-space-blue-logo.png" class="img-fluid" alt="logo">
+        </div>
+      </div>
+
+      <div class="login-form-box report-box-form">
+        <form action=" method="get" class="h-100 d-flex flex-column justify-content-between">
+          <div class=" d-flex align-items-center justify-content-start">
+            <div class="container w-100">
+              <h1 class="signup-title mb-4">Tyre Health Report</h1>
+              <div class="row g-4 pt-30">
+                <div class="col-lg-4 col-12">
+                  <div class="field-row mb-25 tyre-health-controls" data-tyre-health-controls>
+                    <label for=" class="text-12 fw-semibold text-dark w-100 pb-1">Are all tyre treads over 3mm in depth? *</label>
+                    <div class="d-flex align-items-center gap-20 flex-wrap">
+                      <button type="button" class="btn btn-view px-20 text-12 min-w-150 tyre-health-choice" data-tyre-choice="yes">Yes</button>
+                      <button type="button" class="btn btn-view px-20 text-12 min-w-150 tyre-health-choice" data-tyre-choice="no">No</button>
+                    </div>
+
+                  </div>
+                  <div class="d-flex gap-10 mb-10 align-items-start d-none" data-tyre-health-info>
+                    <img src="../../assets/images/lead/material-info.png" alt="info icon">
+                    <p class="mb-0 text-orange align-items-center text-12-primary">
+                      <strong class="mb-5 d-block">Please input the tread depth for all tyres that are under the minimum 3mm limit.</strong>
+                      Alternatively, if you wish to also input the tread depths for the tyres that are over 3mm, please do.
+                    </p>
+                  </div>
+                  <label class="terms-acknowledgement mt-10 d-flex align-items-start custom-option ">
+                    <input class="form-check-input h-w-24" type="radio" name="derivative" id="opt2" data-checked="false">
+                    <span class="text-12 text-dark fw-medium ms-10">Tick this box to confirm that the vehicles tyres are as per noted in the diagram above. This impacts vehicle value.</span>
+                  </label>
+                </div>
+                <div class="col-lg-7 col-12">
+                  <div class="damage-report-right ps-4">
+                    <div class="d-flex align-items-center gap-20 damage-upload-row">
+                      <div class="tyre-health-diagram" data-tyre-health-report>
+                        <div class="tyre-health-input tyre-health-input-front-left" data-tyre-position="ns-front">
+                          <label for="nsFrontTyre">N/S Front</label>
+                          <input type="text" id="nsFrontTyre" class="form-control" placeholder="-" value="-" data-tyre-input>
+                        </div>
+
+                        <div class="tyre-health-input tyre-health-input-front-right" data-tyre-position="os-front">
+                          <label for="osFrontTyre">O/S Front</label>
+                          <input type="text" id="osFrontTyre" class="form-control" placeholder="-" value="-" data-tyre-input>
+                        </div>
+
+                        <div class="tyre-health-input tyre-health-input-rear-left" data-tyre-position="ns-rear">
+                          <label for="nsRearTyre">N/S Rear</label>
+                          <input type="text" id="nsRearTyre" class="form-control" placeholder="-" value="-" data-tyre-input>
+                        </div>
+
+                        <div class="tyre-health-input tyre-health-input-rear-right" data-tyre-position="os-rear">
+                          <label for="osRearTyre">O/S Rear</label>
+                          <input type="text" id="osRearTyre" class="form-control" placeholder="-" value="-" data-tyre-input>
+                        </div>
+
+                        <span class="tyre-health-wheel tyre-health-wheel-front-left" data-tyre-wheel="ns-front">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="101" viewBox="0 0 48 101" fill="none">
+                            <rect opacity="0.6" x="0.5" y="0.5" width="46.2673" height="99.264" rx="5.5" fill="#B6B6B6" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="7.66016" y1="2.18557e-08" x2="7.66015" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="39.1758" y1="2.18557e-08" x2="39.1758" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="30.5781" y1="2.18557e-08" x2="30.5781" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="34.8789" y1="2.18557e-08" x2="34.8789" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="11.957" y1="2.18557e-08" x2="11.957" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="16.2539" y1="2.18557e-08" x2="16.2539" y2="100.264" stroke="#B6B6B6" />
+                          </svg>
+                        </span>
+                        <span class="tyre-health-wheel tyre-health-wheel-front-right" data-tyre-wheel="os-front">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="101" viewBox="0 0 48 101" fill="none">
+                            <rect opacity="0.6" x="0.5" y="0.5" width="46.2673" height="99.264" rx="5.5" fill="#B6B6B6" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="7.66016" y1="2.18557e-08" x2="7.66015" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="39.1758" y1="2.18557e-08" x2="39.1758" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="30.5781" y1="2.18557e-08" x2="30.5781" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="34.8789" y1="2.18557e-08" x2="34.8789" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="11.957" y1="2.18557e-08" x2="11.957" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="16.2539" y1="2.18557e-08" x2="16.2539" y2="100.264" stroke="#B6B6B6" />
+                          </svg>
+                        </span>
+                        <span class="tyre-health-wheel tyre-health-wheel-rear-left" data-tyre-wheel="ns-rear">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="101" viewBox="0 0 48 101" fill="none">
+                            <rect opacity="0.6" x="0.5" y="0.5" width="46.2673" height="99.264" rx="5.5" fill="#B6B6B6" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="7.66016" y1="2.18557e-08" x2="7.66015" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="39.1758" y1="2.18557e-08" x2="39.1758" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="30.5781" y1="2.18557e-08" x2="30.5781" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="34.8789" y1="2.18557e-08" x2="34.8789" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="11.957" y1="2.18557e-08" x2="11.957" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="16.2539" y1="2.18557e-08" x2="16.2539" y2="100.264" stroke="#B6B6B6" />
+                          </svg>
+                        </span>
+                        <span class="tyre-health-wheel tyre-health-wheel-rear-right" data-tyre-wheel="os-rear">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="101" viewBox="0 0 48 101" fill="none">
+                            <rect opacity="0.6" x="0.5" y="0.5" width="46.2673" height="99.264" rx="5.5" fill="#B6B6B6" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="7.66016" y1="2.18557e-08" x2="7.66015" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="39.1758" y1="2.18557e-08" x2="39.1758" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="30.5781" y1="2.18557e-08" x2="30.5781" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="34.8789" y1="2.18557e-08" x2="34.8789" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="11.957" y1="2.18557e-08" x2="11.957" y2="100.264" stroke="#B6B6B6" />
+                            <line opacity="0.5" x1="16.2539" y1="2.18557e-08" x2="16.2539" y2="100.264" stroke="#B6B6B6" />
+                          </svg>
+                        </span>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="text-end mb-5">
+            <button type="submit" class="btn-lg btn-primary px-30 ">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+
+  <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  
+
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

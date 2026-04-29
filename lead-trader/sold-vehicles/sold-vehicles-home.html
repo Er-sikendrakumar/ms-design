@@ -1,0 +1,430 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/lead-trader.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/account-admin.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+
+</head>
+
+<body>
+<aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../management/location-marketplace.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <div class="accordion" id="leadTraderMenu">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingBuyVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseBuyVehicles" aria-expanded="true" aria-controls="collapseBuyVehicles">
+              <img src="../../assets/images/buy-cars-white.png" alt="Buy Vehicles"> <span>Buy Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseBuyVehicles" class="accordion-collapse collapse show" aria-labelledby="headingBuyVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu">
+                <li>
+                  <a href="../marketplace/marketplace.html">
+                    <img src="../../assets/images/side-menu/marketplace.svg" alt="">
+                    <span>Marketplace</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-purchases/pending-purchase-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offer-sent/offer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Offers Sent</span>
+                    <span class="count blue-count">11</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-received/counteroffer-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Counters Received</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../purchased-vehicles/purchase-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Purchased Vehicles</span>
+                    <span class="count blue-count">52</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingSellVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseSellVehicles" aria-expanded="true" aria-controls="collapseSellVehicles">
+              <img src="../../assets/images/sell-cars-white.png" alt="Sell Vehicles"> <span>Sell Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseSellVehicles" class="accordion-collapse collapse show" aria-labelledby="headingSellVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu2">
+                <li>
+                  <a href="../active-listing/active-listings-home.html">
+                    <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+                    <span>Active Listings</span>
+                    <span class="count blue-count">12</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-sales/pending-sales-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offers-received/offers-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Offers Received</span>
+                    <span class="count">9</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-sent/counteroffer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Counters Sent</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../sold-vehicles/sold-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Sold Vehicles</span>
+                    <span class="count blue-count">83</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../draft/draft-home.html">
+                    <img src="../../assets/images/side-menu/cars-white.svg" alt="">
+                    <span>Draft</span>
+                    <span class="count blue-count">9</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingManagement">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseManagement" aria-expanded="true" aria-controls="collapseManagement">
+              <img src="../../assets/images/management-white.png" alt="Management"> <span>Management</span>
+            </button>
+          </h2>
+          <div id="collapseManagement" class="accordion-collapse collapse show" aria-labelledby="headingManagement">
+            <div class="accordion-body">
+              <ul class="sidebar-menu">
+                <li>
+                  <a href="../approvals/approvals.html">
+                    <img src="../../assets/images/side-menu/approval.svg" alt="">
+                    <span>Approvals</span>
+                    <span class="count">3</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../settings/setting.html">
+                    <img src="../../assets/images/side-menu/settings.svg" alt="">
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main market-data">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Sold Vehicles </h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0"> James Johnson </h5>
+            <a href=" $1 " class="notification notification-trigger"><img src="../../assets/images/notification.svg" alt="notification">
+              <div class="notification-popup notification-green">
+                <div class="notification-card">
+                  <button class="btn-close"></button>
+                  <div class="notification-title">
+                    Vehicle Sold!
+                  </div>
+                  <div class="notification-desc">
+                    <strong>Make, Model</strong> - you have successfully sold this vehicle.
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<div class="dashboard-main-body">
+      <div class="card h-100 lead-main-wrapper">
+        <div class="card-body p-16">
+          <div class="mb-16">
+            <div class="top-controls mb-0 d-flex flex-wrap align-items-center justify-content-between gap-10 w-100 ">
+              <div class="d-flex gap-10 align-items-center search-options" style="width: 70%;">
+                <input type="text"
+                  class="form-control form-control-sm search-box border-1 w-100 vehicle-search-input-js"
+                  placeholder="Search here..." style="max-width: 520px;">
+               
+                <div class="dropdown sort-dropdown">
+                  <button class="btn btn-white border-0 dropdown-toggle btn-view" type="button" id="cmsSortBtn"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                    Filter
+                  </button>
+                  <ul class="dropdown-menu cms-sort-menu" aria-labelledby="cmsSortBtn">
+                    <li>
+                      <button
+                        class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                        type="button" data-sort="5-desc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" checked=" tabindex="-1">
+                        Show All
+                      </button>
+                    </li>
+                    <li>
+                      <button
+                        class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                        type="button" data-sort="1-asc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1">
+                        Purchases Agreed
+                      </button>
+                    </li>
+                    <li>
+                      <button
+                        class="dropdown-item cms-sort-option text-primary text-12 fw-bold d-flex align-items-center gap-10"
+                        type="button" data-sort="5-asc">
+                        <input class="form-check-input cms-sort-check" type="checkbox" tabindex="-1">
+                        Purchases in Progress
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+
+              </div>
+              <a href="#" class="btn btn-view border-0">Refresh</a>
+            </div>
+          </div>
+
+          <!-- Market Data -->
+          <div class="market-data-wrap">
+            <!-- Market data box -->
+            <div class="pending-purchase-wrap-box">
+              <div class="market-data-wrap-box">
+                <div class="market-data-title-box">
+                  <div>
+                    <h3 class="active-listing-title text-dark mb-1">Nissan Qashqai</h3>
+                    <p class="active-listing-subtitle mb-10">140kW AMG Line Premium 66.5kWh 5dr Auto</p>
+                  </div>
+                  <div class="d-flex flex-wrap align-items-center gap-10 mb-0 mt-10">
+                    <span class="active-plate-badge">AB12 CDE</span>
+                    <span class="active-meta-chip meter-reading"><img
+                        src="../../assets/images/active-listing/active-speed.png" alt="View Count">12,345</span>
+                    <div class="d-flex align-items-center" style="gap: 5px;">
+                      <span class="active-meta-chip text-16"><img
+                          src="../../assets/images/active-listing/active-round.png" alt="Views Count"></span>
+                      <span class="active-meta-chip text-16"><img
+                          src="../../assets/images/active-listing/active-setting.png" alt="Views Count"></span>
+                      <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-vs.png"
+                          alt="Wrench Icon"></span>
+                      <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-hpi.png"
+                          alt="Views Count"></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="market-data-badge-box">
+                  <div class="d-flex flex-wrap gap-10">
+                    <span class="active-price-line text-14">£250 soft prep +</span>
+                    <span class="active-report-chip badge text-12">Condition Report</span>
+                    <span class="active-tag badge active-dealth text-dark text-12">Dealt & Due in</span>
+                    <span class="active-tag badge text-dark text-12">2018 (18 reg)</span>
+                    <span class="active-tag badge text-dark text-12">3x Services</span>
+                    <span class="active-tag badge text-dark text-12">3x Owners</span>
+                    <span class="active-tag badge text-dark text-12">Auto</span>
+                    <span class="active-tag badge text-dark text-12">Electric</span>
+                    <span class="active-tag badge text-dark text-12">Silver</span>
+                  </div>
+                </div>
+
+                <div class="market-data-price-box">
+                  <div>
+                    <h3 class="active-main-price mb-0 text-green">£20,450</h3>
+                      <button class="btn btn-orange py-1 text-10 px-10 mt-10">Fee Invoice Outstanding</button>
+                  </div>
+                </div>
+                <div class="market-data-btn-box">
+                  <button class="btn btn-orange buy-now"><img src="../../assets/images/white-right-arrow.svg" alt="arrow"></button>
+                </div>
+              </div>
+             
+            </div>
+            <!-- Market data box -->
+             <div class="pending-purchase-wrap-box">
+              <div class="market-data-wrap-box">
+                <div class="market-data-title-box">
+                  <div>
+                    <h3 class="active-listing-title text-dark mb-1">Suzuki Swift</h3>
+                    <p class="active-listing-subtitle mb-10">1.4 Boosterjet 48V Hybrid Sport 5dr</p>
+                  </div>
+                  <div class="d-flex flex-wrap align-items-center gap-10 mb-0 mt-10">
+                    <span class="active-plate-badge">AB12 CDE</span>
+                    <span class="active-meta-chip meter-reading"><img
+                        src="../../assets/images/active-listing/active-speed.png" alt="View Count">12,345</span>
+                    <div class="d-flex align-items-center" style="gap: 5px;">
+                      <span class="active-meta-chip text-16"><img
+                          src="../../assets/images/active-listing/active-round.png" alt="Views Count"></span>
+                      <span class="active-meta-chip text-16"><img
+                          src="../../assets/images/active-listing/active-setting.png" alt="Views Count"></span>
+                      <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-vs.png"
+                          alt="Wrench Icon"></span>
+                      <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-hpi.png"
+                          alt="Views Count"></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="market-data-badge-box">
+                  <div class="d-flex flex-wrap gap-10">
+                    <span class="active-price-line text-14">£250 soft prep +</span>
+                    <span class="active-report-chip badge text-12">Condition Report</span>
+                    <span class="active-tag badge active-dealth text-dark text-12">Dealt & Due in</span>
+                    <span class="active-tag badge text-dark text-12">2018 (18 reg)</span>
+                    <span class="active-tag badge text-dark text-12">3x Services</span>
+                    <span class="active-tag badge text-dark text-12">3x Owners</span>
+                    <span class="active-tag badge text-dark text-12">Auto</span>
+                    <span class="active-tag badge text-dark text-12">Electric</span>
+                    <span class="active-tag badge text-dark text-12">Silver</span>
+                  </div>
+                </div>
+
+                <div class="market-data-price-box">
+                  <div>
+                    <h3 class="active-main-price mb-0 text-green">£15,350</h3>
+                        <button class="btn btn-green py-1 text-10 px-10 mt-10">Fee Invoice Paid</button>
+                  </div>
+                </div>
+                <div class="market-data-btn-box">
+                  <button class="btn btn-green buy-now"><img src="../../assets/images/white-right-arrow.svg" alt="arrow"></button>
+                </div>
+              </div>
+            </div>
+             <!-- Market data box -->
+             <div class="pending-purchase-wrap-box">
+              <div class="market-data-wrap-box">
+                <div class="market-data-title-box">
+                  <div>
+                    <h3 class="active-listing-title text-dark mb-1 text-26">Mercedes-Benz EQA 250</h3>
+                    <p class="active-listing-subtitle mb-10">140kW AMG Line Premium 66.5kWh 5dr Auto</p>
+                  </div>
+                  <div class="d-flex flex-wrap align-items-center gap-10 mb-0 mt-10">
+                    <span class="active-plate-badge">AB12 CDE</span>
+                    <span class="active-meta-chip meter-reading"><img
+                        src="../../assets/images/active-listing/active-speed.png" alt="View Count">12,345</span>
+                    <div class="d-flex align-items-center" style="gap: 5px;">
+                      <span class="active-meta-chip text-16"><img
+                          src="../../assets/images/active-listing/active-round.png" alt="Views Count"></span>
+                      <span class="active-meta-chip text-16"><img
+                          src="../../assets/images/active-listing/active-setting.png" alt="Views Count"></span>
+                      <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-vs.png"
+                          alt="Wrench Icon"></span>
+                      <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-hpi.png"
+                          alt="Views Count"></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="market-data-badge-box">
+                  <div class="d-flex flex-wrap gap-10">
+                    <span class="active-price-line text-14">£250 soft prep +</span>
+                    <span class="active-report-chip badge text-12">Condition Report</span>
+                    <span class="active-tag badge active-dealth text-dark text-12">Dealt & Due in</span>
+                    <span class="active-tag badge text-dark text-12">2018 (18 reg)</span>
+                    <span class="active-tag badge text-dark text-12">3x Services</span>
+                    <span class="active-tag badge text-dark text-12">3x Owners</span>
+                    <span class="active-tag badge text-dark text-12">Auto</span>
+                    <span class="active-tag badge text-dark text-12">Electric</span>
+                    <span class="active-tag badge text-dark text-12">Silver</span>
+                  </div>
+                </div>
+
+                <div class="market-data-price-box">
+                  <div>
+                    <h3 class="active-main-price mb-0 text-green">£18,199</h3>
+                      <button class="btn btn-green py-1 text-10 px-10 mt-10">Fee Invoice Paid</button>
+                  </div>
+                </div>
+                <div class="market-data-btn-box">
+                  <button class="btn btn-green buy-now"><img src="../../assets/images/white-right-arrow.svg" alt="arrow"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+  <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  
+
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

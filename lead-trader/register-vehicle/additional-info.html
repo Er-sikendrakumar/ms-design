@@ -1,0 +1,114 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/lead-trader.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/account-admin.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+
+</head>
+
+<body>
+
+  <div class="bg-white min-vh-100 px-3 px-md-4 py-20 d-flex flex-column  login-form">
+    <div class=" d-flex justify-content-between w-100">
+      <a href="../../super-admin/dashboard/index.html" class="text-orange text-16 ">
+        <img src="../../assets/images/left-blue-arrow.png" class="img-fluid" alt="logo">
+      </a>
+      <div class="logo">
+        <img src="../../assets/images/motor-space-blue-logo.png" class="img-fluid" alt="logo">
+      </div>
+    </div>
+
+    <div class="login-form-box report-box-form">
+      <form action="" method="post" class="pt-30 h-100 d-flex flex-column justify-content-between">
+        <div class=" d-flex align-items-center justify-content-start mt-30 pt-30">
+          <div class="container w-100">
+            <h1 class="signup-title mb-4">Additional Information</h1>
+            <p class="text-14 text-darl fw-medium w-50">Include any standout features, specs, or details that could help
+              attract buyers. If you feel like your vehicle sale
+              will benefit from any additional photos feel free to add them below.</p>
+            <div class="row g-4 pt-10">
+              <div class="col-lg-6 col-12">
+
+                <div class="field-row-tyre ">
+                  <label for="additionalInfo" class="text-12 fw-semibold text-dark pb-1">Additional Information </label>
+                  <textarea class="form-control text-12 text-start custom-textarea input-blue" cols="5" rows="5"
+                    type="text" name="additionalInfo"></textarea>
+                </div>
+
+                <div class="damage-report-right">
+                  <div class="d-flex align-items-center gap-20 pt-20  damage-upload-row">
+                    <div class="field-row-report w-50 ">
+                      <label for="damagePhotoName" class="text-12 fw-semibold text-dark pb-1">Provide Photograph(s) of
+                        the Vehicle</label>
+                      <div class="damage-upload-control">
+                        <button type="button" class="damage-upload-button btn-lg btn-primary text-12 fw-medium"
+                          id="damagePhotoSelect">Select</button>
+                        <input id="damagePhotoName" class="damage-upload-name text-12 text-dark bg-white" type="text"
+                          value="" readonly>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="field-row-report d-flex flex-column align-items-start  border-0 mt-0 pt-20">
+                    <div class="d-flex  gap-10 mt-0 w-100" id="photoContainer">
+                      <div class="upload-thumb upload-slot" data-index="0"></div>
+                      <div class="upload-thumb upload-slot" data-index="1"></div>
+                      <div class="upload-thumb upload-slot" data-index="2"></div>
+                    </div>
+                    <input type="file" id="additionalPhotos" class="d-none" accept="image/*">
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-5 col-12">
+                <div class="damage-report-right ps-4">
+
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-end mb-5">
+          <button type="submit" class="btn-lg btn-primary px-30 ">Submit</button>
+        </div>
+      </form>
+    </div>
+
+
+  </div>
+
+
+  <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+
+
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

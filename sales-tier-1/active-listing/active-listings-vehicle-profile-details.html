@@ -1,0 +1,368 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/lead-trader.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/account-admin.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../management/location-marketplace.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <div class="accordion" id="leadTraderMenu">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingBuyVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseBuyVehicles" aria-expanded="true" aria-controls="collapseBuyVehicles">
+              <img src="../../assets/images/buy-cars-white.png" alt="Buy Vehicles"> <span>Buy Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseBuyVehicles" class="accordion-collapse collapse show" aria-labelledby="headingBuyVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu">
+                <li>
+                  <a href="../marketplace/marketplace.html">
+                    <img src="../../assets/images/side-menu/marketplace.svg" alt="">
+                    <span>Marketplace</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-purchases/pending-purchase-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offer-sent/offer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Offers Sent</span>
+                    <span class="count blue-count">11</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-received/counteroffer-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Counters Received</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../purchased-vehicles/purchase-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Purchased Vehicles</span>
+                    <span class="count blue-count">52</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingSellVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseSellVehicles" aria-expanded="true" aria-controls="collapseSellVehicles">
+              <img src="../../assets/images/sell-cars-white.png" alt="Sell Vehicles"> <span>Sell Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseSellVehicles" class="accordion-collapse collapse show" aria-labelledby="headingSellVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu2">
+                <li>
+                  <a href="../active-listing/active-listings-home.html">
+                    <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+                    <span>Active Listings</span>
+                    <span class="count blue-count">12</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-sales/pending-sales-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offers-received/offers-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Offers Received</span>
+                    <span class="count">9</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-sent/counteroffer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Counters Sent</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../sold-vehicles/sold-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Sold Vehicles</span>
+                    <span class="count blue-count">83</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../draft/draft-home.html">
+                    <img src="../../assets/images/side-menu/cars-white.svg" alt="">
+                    <span>Draft</span>
+                    <span class="count blue-count">9</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingManagement">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseManagement" aria-expanded="true" aria-controls="collapseManagement">
+              <img src="../../assets/images/management-white.png" alt="Management"> <span>Management</span>
+            </button>
+          </h2>
+          <div id="collapseManagement" class="accordion-collapse collapse show" aria-labelledby="headingManagement">
+            <div class="accordion-body">
+              <ul class="sidebar-menu">
+                <li>
+                  <a href="../approvals/approvals.html">
+                    <img src="../../assets/images/side-menu/approval.svg" alt="">
+                    <span>Approvals</span>
+                    <span class="count">3</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../settings/setting.html">
+                    <img src="../../assets/images/side-menu/settings.svg" alt="">
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main market-data">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0 text-26">Active Listings Vehicle Profile Details</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">James Johnson</h5>
+            <a href="#" class="notification notification-trigger">
+              <img src="../../assets/images/notification.svg" alt="notification">
+              <div class="notification-popup notification-green">
+                <div class="notification-card">
+                  <button class="btn-close"></button>
+                  <div class="notification-title">
+                    Purchase Request Sent
+                  </div>
+                  <div class="notification-desc">
+                    <strong> Mercedes-Benz EQA 250 (£12,599)</strong> - you’ve submitted a purchase request for this vehicle.
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<div class="dashboard-main-body">
+  <div class="container-fluid p-0">
+    <section class="active-listing-card px-30 py-30 border-0">
+      <h2 class="active-listing-title text-primary fw-semibold mb-25 d-flex align-items-center gap-10 text-24">
+        <img src="../../assets/images/form/left-arrow.svg" alt="Mercedes-Benz Logo">Edit Listing Details
+      </h2>
+      <div class="text-14">
+        <div class="active-listing-left">
+          <section class=" border-0 ">
+            <div class="request-review-grid gap-60">
+              <div class="full-vehicle-details-divider">
+                <h3 class="active-section-title mb-3 text-dark">Vehicle Details</h3>
+                <div class="active-detail-list border-0">
+                  <div class="active-detail-row text-14 text-primary fw-medium border-0"><span class="fw-medium">Registration Plate</span><span class="text-dark">DR1 V3R</span></div>
+                  <div class="active-detail-row text-14 text-dark fw-medium border-0"><span class="active-detail-row-head">Make</span><span>FIAT</span></div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Model</span><span>Punto</span></div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Variant</span><span>1.4 GBT EVO 3dr</span></div>
+                  <div class="active-detail-row text-14 pb-20"><span class="active-detail-row-head">Vehicle Type</span><span>Car</span></div>
+                  <div class="active-detail-row text-14 border-0 pt-20"><span class="active-detail-row-head">Mileage</span><span>76,780</span></div>
+                  <div class="active-detail-row text-14 text-primary fw-medium pb-20"><span class="fw-medium">Mileage warranted? </span><span class="text-dark">No</span></div>
+                  <div class="active-detail-row text-14 border-0 pt-20"><span class="active-detail-row-head">Services</span><span>9</span></div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Last Service</span><span>12/03/2024</span></div>
+                  <div class="active-detail-row text-14 pb-20"><span class="active-detail-row-head">Keys</span><span>2</span></div>
+                  <div class="active-detail-row text-14 border-0 pt-20"><span class="active-detail-row-head">Vehicle Status</span><span>Physical</span></div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Colour</span><span>White</span></div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Transmission</span><span>Manual</span></div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Fuel Type</span><span>Petrol</span></div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Body type</span><span>Hatchback</span></div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Engine Size</span><span>1.4</span></div>
+                </div>
+              </div>
+
+              <div class="full-vehicle-details-divider">
+                <div class="active-detail-list border-0 mb-20">
+                  <div class="text-end">
+                    <button type="button" class="btn btn-view px-25">Edit</button>
+                  </div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Previous Owners</span><span>4</span></div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Last Registration</span><span>16/06/2020</span></div>
+                  <div class="active-detail-row text-14 pb-20"><span class="active-detail-row-head">Registration Plate no.</span><span>12</span></div>
+                  <div class="active-detail-row text-14 border-0 pt-20"><span class="active-detail-row-head">Private Plate?</span><span>No</span></div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Is it staying?</span><span>N/A</span></div>
+                  <div class="active-detail-row text-14 pb-20"><span class="active-detail-row-head">Original Reg. Plate</span><span>N/A</span></div>
+                  <div class="active-detail-row text-14 border-0 pt-20"><span class="active-detail-row-head">V5 available?</span><span>Yes</span></div>
+                  <div class="active-detail-row text-14 pb-20"><span class="active-detail-row-head">V5 pages available</span><span>3</span></div>
+                  <div class="active-detail-row text-14 border-0 pt-20"><span class="active-detail-row-head">Financed?</span><span>No</span></div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">HPI Clear?</span><span>Yes</span></div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Ex-Taxi?</span><span>No</span></div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Import?</span><span>No</span></div>
+                  <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">Store Location</span><span>Ashby-De-La-Zouch</span></div>
+                  <div>
+                    <p class="active-desc-title mb-1 text-14 text-primary fw-medium">Description</p>
+                    <p class="active-desc-text mb-0 text-14 full-vehicle-details-description text-dark fw-normal">
+                      input a short description describing the active system alert that is currently showing on the vehicle's dashboard.
+                    </p>
+
+                  </div>
+                </div>
+              </div>
+
+              <div class="full-vehicle-details-divider">
+                <div class="active-detail-list border-0 mb-20">
+                  <div class="section-head-edit">
+                    <h3 class="active-section-title mb-0 text-dark">Exterior Damages</h3>
+                    <button type="button" class="btn btn-view px-25">Edit</button>
+                  </div>
+                  <div class="active-damage-item"><a href="#" class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png" alt="Damage icon"> O/S Rear Wheel Arch</a> <a href="#"><img src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon"></a></div>
+                  <div class="active-damage-item"><a href="#" class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png" alt="Damage icon"> N/S Door Handle</a> <a href="#"><img src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon"></a></div>
+                  <div class="active-damage-item"><a href="#" class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png" alt="Damage icon"> Rear Windscreen</a> <a href="#"><img src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon"></a></div>
+                </div>
+
+                <div class="active-detail-list border-0 mb-20">
+                  <div class="section-head-edit">
+                    <h3 class="active-section-title mb-0 text-dark">Interior Damages</h3>
+                    <button type="button" class="btn btn-view px-25">Edit</button>
+                  </div>
+                  <div class="active-damage-item"><a href="#" class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png" alt="Damage icon"> Steering Wheel</a> <a href="#"><img src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon"></a></div>
+                  <div class="active-damage-item"><a href="#" class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png" alt="Damage icon"> Drivers Seat</a> <a href="#"><img src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon"></a></div>
+                  <div class="active-damage-item"><a href="#" class="d-flex align-items-center gap-10"><img src="../../assets/images/active-listing/active-cross.png" alt="Damage icon"> Front Passenger Headrest</a> <a href="#"><img src="../../assets/images/active-listing/active-right-arrow.png" alt="Damage icon"></a></div>
+                </div>
+
+                <div class="d-flex flex-column gap-10 pt-20">
+                  <div class="section-head-edit mb-0">
+                    <h3 class="active-section-title mb-0 text-dark">Additional Info</h3>
+                    <button type="button" class="btn btn-view px-25">Edit</button>
+                  </div>
+
+                  <p class="active-desc-text mb-0 mt-10 text-14">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  </p>
+                  <div class="d-flex gap-10">
+                    <img src="../../assets/images/active-listing/car1.png" alt="Vehicle" class="img-fluid w-60">
+                    <div>
+                      <img src="../../assets/images/active-listing/car-dashboard.png" alt="Vehicle" class="img-fluid">
+                      <img src="../../assets/images/active-listing/car-sheet.png" alt="Vehicle" class="img-fluid">
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="health d-flex flex-column justify-content-between align-items-center">
+                <div>
+                  <div class="section-head-edit mb-0">
+                    <h3 class="active-section-title mb-2 text-22 d-flex align-items-center gap-1 text-dark">Tyre Health <img src="../../assets/images/active-listing/round-orange.png" alt="Tyre Health Icon"></h3>
+                    <button type="button" class="btn btn-view px-25">Edit</button>
+                  </div>
+                  <div class="active-detail-list border-0 pb-10 mb-20">
+                    <div class="active-detail-row text-14"><span class="active-detail-row-head">All tyres over 3mm?</span><span>No</span></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">O/S Front</span><span>3.1 mm</span></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">N/S Front</span><span>2.8 mm</span></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">O/S Rear</span><span>3.3 mm</span></div>
+                    <div class="active-detail-row text-14 border-0"><span class="active-detail-row-head">N/S Rear</span><span>3.3 mm</span></div>
+                  </div>
+
+                  <div class="section-head-edit mb-0 pt-30">
+                    <h3 class="active-section-title mt-4 mb-2 text-22 d-flex align-items-center gap-1  text-dark">Mechanical Health <img src="../../assets/images/active-listing/setting-orange.png" alt="Mechanical Health Icon"></h3>
+                    <button type="button" class="btn btn-view px-25">Edit</button>
+                  </div>
+                  <div class="active-detail-list border-0 pb-10">
+                    <div class="active-detail-row text-14"><span class="active-detail-row-head">Any mechanical or electrical issues?</span><span>Yes</span></div>
+                  </div>
+                  <p class="active-desc-title mb-1 text-14 text-primary fw-medium">Description</p>
+                  <p class="active-desc-text mb-0 text-12 fw-medium mt-2 full-vehicle-details-description">
+                    input a short description describing the active system alert that is currently showing on the vehicle's dashboard.
+                  </p>
+                </div>
+                <div class="d-flex gap-10 align-items-center">
+                  <button type="button" class="btn btn-view px-25">Save as Draft</button>
+                  <button type="button" class="btn btn-green px-25">Submit & List</button>
+                </div>
+
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+
+  <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  
+
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

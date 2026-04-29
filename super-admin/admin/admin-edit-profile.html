@@ -1,0 +1,380 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Admin Edit Profile</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body">
+  <div class="container-fluid p-0 admin-page">
+    <div class="d-flex gap-10">
+      <div style="max-width: 500px;">
+        <div class="admin-card admin-profile pt-10">
+          <div class="admin-profile-banner"></div>
+          <div class="admin-profile-body">
+            <div class="upload-photo-card admin-profile-avatar flex-center">
+              <input type="file" id="uploadPhoto" accept="image/*" hidden>
+              <label for="uploadPhoto" class="upload-photo-inner flex-center">
+                <img id="profilePreview" src="../../assets/images/user.png" alt="User">
+                <span class="upload-text">upload photo</span>
+              </label>
+            </div>
+            <div>
+              <p class="edit-admin-profile-name">Sam Anderson</p>
+            </div>
+            <div class="super-admin-btn d-inline-flex">
+              <i class="fas fa-crown"></i>
+              Super Admin
+            </div>
+            <div class="admin-divider"></div>
+            <div class="admin-profile-details">
+              <div class="admin-details-header mb-3">
+                <h4>Contact Details</h4>
+                <button class="btn btn-primary">Save</button>
+              </div>
+              <div class="admin-details-list edit-profile">
+                <div class="admin-detail-item mb-3">
+                  <div class="admin-detail-left">
+                    <span class="admin-detail-icon"><i class="fas fa-envelope"></i></span>
+                    <span class="admin-detail-label">Email Address</span>
+                  </div>
+                  <div class="admin-input">
+                    <input type="password" class="form-control" placeholder="sam@motorspace.co.uk">
+                  </div>
+                </div>
+                <div class="admin-detail-item">
+                  <div class="admin-detail-left">
+                    <span class="admin-detail-icon"><i class="fas fa-phone"></i></span>
+                    <span class="admin-detail-label">Primary Phone</span>
+                  </div>
+                  <div class="admin-input flex-center gap-10">
+                    <input type="password" class="form-control" placeholder="07123456789">
+                    <i class="fas fa-star text-primary"></i>
+                  </div>
+                </div>
+                <div class="admin-detail-item">
+                  <div class="admin-detail-left">
+                    <span class="admin-detail-icon-close line-height-0"><img src="../../assets/images/user/close.svg" alt="close"></span>
+                    <span class="admin-detail-label">Secondary Phone</span>
+                  </div>
+                  <div class="admin-input flex-center gap-10">
+                    <input type="password" class="form-control" placeholder="07549867752">
+                    <i class="far fa-star text-info-main "></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="admin-card admin-password mt-4">
+          <h4 class="mb-16">Update Password</h4>
+          <div class="admin-password-form">
+            <div class="row g-3 align-items-center">
+              <label for="currentPassword" class="col-12 col-md-4 col-lg-4 col-form-label fw-medium text-primary text-14">
+                Current Password:
+              </label>
+              <div class="col-12 col-md-8 col-lg-8 mb-3">
+                <div class="admin-input">
+                  <input id="currentPassword" type="password" class="form-control" placeholder="Type Here">
+                  <img src="../../assets/images/password.png" alt="password icon">
+                </div>
+              </div>
+
+              <label for="newPassword" class="col-12 col-md-4 col-lg-4 col-form-label fw-medium text-primary text-14">
+                New Password:
+              </label>
+              <div class="col-12 col-md-8 col-lg-8">
+                <div class="admin-input">
+                  <input id="newPassword" type="password" class="form-control" placeholder="Type Here">
+                  <img src="../../assets/images/password.png" alt="password icon">
+                </div>
+              </div>
+
+              <label for="confirmPassword" class="col-12 col-md-4 col-lg-4 col-form-label fw-medium text-primary text-14">
+                Confirm Password:
+              </label>
+              <div class="col-12 col-md-8 col-lg-8">
+                <div class="admin-input">
+                  <input id="confirmPassword" type="password" class="form-control" placeholder="Type Here">
+                  <img src="../../assets/images/password.png" alt="password icon">
+                </div>
+              </div>
+
+              <div class="col-12 text-end">
+                <button class="btn btn-primary">Update</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div style="max-width: 370px;">
+        <div class="admin-card admin-tools opacity-25">
+          <div class="admin-tools-section">
+            <div class="admin-tools-header">
+              <h4>CMS User Tools</h4>
+              <span class="admin-tools-line"></span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="admin-tools-list">
+              <button class="admin-tool-btn btn-blue">
+                <img src="../../assets/images/user/edit-user.svg" alt="edit user icon">
+                Edit CMS Users
+              </button>
+              <button class="admin-tool-btn btn-blue">
+                <img src="../../assets/images/user/new-user.svg" alt="new user icon">
+                New CMS User
+              </button>
+              <button class="admin-tool-btn btn-blue">
+                <img src="../../assets/images/user/freeze-user.svg" alt="freeze user icon">
+                Freeze CMS User
+              </button>
+              <button class="admin-tool-btn btn-blue">
+                <img src="../../assets/images/user/delete-user.svg" alt="delete user icon">
+                Delete CMS User
+              </button>
+            </div>
+          </div>
+
+          <div class="admin-tools-section">
+            <div class="admin-tools-header">
+              <h4>Motorspace Accounts</h4>
+              <span class="admin-tools-line"></span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="admin-tools-list">
+              <button class="admin-tool-btn btn-orange">
+                <img src="../../assets/images/user/transfer-user.svg" alt="transfer account icon">
+                Transfer Motorspace Account
+              </button>
+              <button class="admin-tool-btn btn-orange">
+                <img src="../../assets/images/user/new-account.svg" alt="new account icon">
+                New Motorspace Account
+              </button>
+              <button class="admin-tool-btn btn-orange">
+                <img src="../../assets/images/user/freeze-user.svg" alt="freeze account icon">
+                Freeze Motorspace Account
+              </button>
+              <button class="admin-tool-btn btn-orange">
+                <img src="../../assets/images/user/delete-user.svg" alt="delete account icon">
+                Delete Motorspace Account
+              </button>
+            </div>
+          </div>
+
+          <div class="admin-tools-section">
+            <div class="admin-tools-header">
+              <h4>Additional Tools</h4>
+              <span class="admin-tools-line"></span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="admin-tools-list">
+              <button class="admin-tool-btn btn-gray">
+                <img src="../../assets/images/user/new-vehicle.svg" alt="list vehicle icon">
+                List a New Vehicle
+              </button>
+              <button class="admin-tool-btn btn-gray">
+                <img src="../../assets/images/user/free-discount.svg" alt="fee discount icon">
+                Create a Motorspace Fee Discount
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+  </div>
+
+</div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,744 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/lead-trader.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/account-admin.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../management/location-marketplace.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <div class="accordion" id="leadTraderMenu">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingBuyVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseBuyVehicles" aria-expanded="true" aria-controls="collapseBuyVehicles">
+              <img src="../../assets/images/buy-cars-white.png" alt="Buy Vehicles"> <span>Buy Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseBuyVehicles" class="accordion-collapse collapse show" aria-labelledby="headingBuyVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu">
+                <li>
+                  <a href="../marketplace/marketplace.html">
+                    <img src="../../assets/images/side-menu/marketplace.svg" alt="">
+                    <span>Marketplace</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-purchases/pending-purchase-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offer-sent/offer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Offers Sent</span>
+                    <span class="count blue-count">11</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-received/counteroffer-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Counters Received</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../purchased-vehicles/purchase-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Purchased Vehicles</span>
+                    <span class="count blue-count">52</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingSellVehicles">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseSellVehicles" aria-expanded="true" aria-controls="collapseSellVehicles">
+              <img src="../../assets/images/sell-cars-white.png" alt="Sell Vehicles"> <span>Sell Vehicles</span>
+            </button>
+          </h2>
+          <div id="collapseSellVehicles" class="accordion-collapse collapse show" aria-labelledby="headingSellVehicles">
+            <div class="accordion-body">
+              <ul class="sidebar-menu" id="sidebar-menu2">
+                <li>
+                  <a href="../active-listing/active-listings-home.html">
+                    <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+                    <span>Active Listings</span>
+                    <span class="count blue-count">12</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../pending-sales/pending-sales-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Pending Purchases</span>
+                    <span class="count">4</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../offers-received/offers-received-home.html">
+                    <img src="../../assets/images/side-menu/received.svg" alt="">
+                    <span>Offers Received</span>
+                    <span class="count">9</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../counteroffer-sent/counteroffer-sent-home.html">
+                    <img src="../../assets/images/side-menu/sent.svg" alt="">
+                    <span>Counters Sent</span>
+                    <span class="count">2</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../sold-vehicles/sold-vehicles-home.html">
+                    <img src="../../assets/images/side-menu/purchased.svg" alt="">
+                    <span>Sold Vehicles</span>
+                    <span class="count blue-count">83</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../draft/draft-home.html">
+                    <img src="../../assets/images/side-menu/cars-white.svg" alt="">
+                    <span>Draft</span>
+                    <span class="count blue-count">9</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingManagement">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseManagement" aria-expanded="true" aria-controls="collapseManagement">
+              <img src="../../assets/images/management-white.png" alt="Management"> <span>Management</span>
+            </button>
+          </h2>
+          <div id="collapseManagement" class="accordion-collapse collapse show" aria-labelledby="headingManagement">
+            <div class="accordion-body">
+              <ul class="sidebar-menu">
+                <li>
+                  <a href="../approvals/approvals.html">
+                    <img src="../../assets/images/side-menu/approval.svg" alt="">
+                    <span>Approvals</span>
+                    <span class="count">3</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="../settings/setting.html">
+                    <img src="../../assets/images/side-menu/settings.svg" alt="">
+                    <span>Settings</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+
+
+
+  <main class="dashboard-main market-data">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Location Marketplace 4</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0"> James Johnson </h5>
+            <a href=" $1 " class="notification notification-trigger"><img src="../../assets/images/notification.svg" alt="notification">
+              <div class="notification-popup notification-green">
+                <div class="notification-card">
+                  <button class="btn-close"></button>
+                  <div class="notification-title">
+                    Vehicle Sold!
+                  </div>
+                  <div class="notification-desc">
+                    <strong>Make, Model</strong> - you have successfully sold this vehicle.
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<div class="dashboard-main-body">
+      <div class="card h-100 lead-main-wrapper">
+        <div class="card-body p-16">
+          <div class="mb-16">
+            <div class="top-controls mb-0 d-flex flex-wrap align-items-start justify-content-between gap-10 w-100 ">
+              <div>
+                <div
+                  class="profile-header d-flex justify-content-between align-items-center mb-3 light-orange-bg-header">
+                  <div class="d-flex align-items-center gap-10">
+                    <div>
+                      <img src="../../assets/images/profile-approval.png" alt=" width="41">
+                    </div>
+                    <div>
+                      <h6 class="mb-0 text-24 text-black">Hayden Wright</h6>
+                      <small class="text-orange text-14 text-600">Sales Team (II)</small>
+                    </div>
+                  </div>
+                  
+                </div>
+                <div class="d-flex gap-20 align-items-center">
+                  <div class="d-flex gap-10 align-items-center">
+                    <img src="../../assets/images/home.png" alt=">
+                    <h3 class="mb-0 text-20 poppins text-black">KangarooUK Ashby-De-La-Zouch</h3>
+                  </div>
+                  <div class="d-flex gap-6 align-items-center">
+                    <img src="../../assets/images/orange-car.png" alt=" style="height: 30px;">
+                    <h3 class="mb-0 text-20 poppins text-black">42</h3>
+                  </div>
+                </div>
+              </div>
+              <div class="position-relative">
+                <div class="d-flex gap-10">
+                  <a href="#" class="btn btn-shield border-0"><img src="../../assets/images/shield.png" alt="> Matilda
+                    Jones</a>
+                  <a href="#" class="btn btn-view border-0">View Teams</a>
+                  <a href="#" class="btn btn-view border-0">View Location</a>
+                  <a href="#" class="btn btn-orange border-0">(4) Pending Approvals</a>
+                  <a href="#" class="btn btn-view border-0">View Trades</a>
+                </div>
+                <div class="account-card d-none">
+                  <!-- Profile Header -->
+                  <div class="profile-header d-flex justify-content-between align-items-center mb-3">
+                    <div class="d-flex align-items-center gap-10">
+                      <div>
+                        <img src="../../assets/images/shield2.png" alt=">
+                      </div>
+                      <div>
+                        <h6 class="mb-0 text-24 text-black">Matilda Jones</h6>
+                        <small class="text-blue text-14 text-600">Account Admin</small>
+                      </div>
+                    </div>
+                    
+                  </div>
+                  <!-- Location -->
+                  <div class="d-flex gap-10 align-items-center">
+                    <img src="../../assets/images/home.png" alt=" style="width: 24px;">
+                    <h6 class="mb-0 text-16 poppins text-black">KangarooUK Ashby-De-La-Zouch</h6>
+                  </div>
+                  <!-- Buttons -->
+                  <div class="row g-2 mb-3 mt-10">
+                    <div class="col-6">
+                      <button class="btn-lg btn-white w-100 border-0">Profile Details</button>
+                    </div>
+                    <div class="col-6">
+                      <button class="btn-lg btn-white w-100 border-0">View Locations</button>
+                    </div>
+                    <div class="col-12">
+                      <button class="btn-lg btn-white w-100 border-0">Fees & Invoices</button>
+                    </div>
+                  </div>
+                  <!-- Contact Info -->
+                  <div class="info-box">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <div>
+                        <small class="text-orange fw-semibold">Email Address</small><br>
+                        <a href="mailto:accounts@kangarooukcars.co.uk" class="text-decoration-none text-primary">
+                          accounts@kangarooukcars.co.uk
+                        </a>
+                      </div>
+                      <div class="contact-icon">
+                        <i class="far fa-envelope"></i>
+                      </div>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div >
+                        <small class="text-orange fw-semibold">Contact Phone</small><br>
+                        <div class="text-primary"> 07356678012</div>
+                      </div>
+                      <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="market-data-wrap">
+            <!-- Market data box -->
+            <div class="market-data-wrap-box-above-text"> <img
+                src="../../assets/images/send-green.png" alt="Send Icon" class="align-self-center"> <span class="text-600">Hayden Wright</span> wants
+              to purchase a vehicle <span class="text-12 text-600 text-light-gray ms-2">12m ago</span></div>
+            <div class="market-data-wrap-box">
+              <div class="market-data-title-box">
+                <div>
+                  <h3 class="active-listing-title text-dark mb-1 text-26">Mercedes-Benz EQA 250</h3>
+                  <p class="active-listing-subtitle mb-10">140kW AMG Line Premium 66.5kWh 5dr Auto</p>
+                </div>
+                <div class="d-flex flex-wrap align-items-center gap-10 mb-0 mt-10">
+                  <span class="active-plate-badge">AB12 CDE</span>
+                  <span class="active-meta-chip meter-reading"><img
+                      src="../../assets/images/active-listing/active-speed.png" alt="View Count">12,345</span>
+                  <div class="d-flex align-items-center" style="gap: 5px;">
+                    <span class="active-meta-chip text-16"><img
+                        src="../../assets/images/active-listing/active-round.png" alt="Views Count"></span>
+                    <span class="active-meta-chip text-16"><img
+                        src="../../assets/images/active-listing/active-setting.png" alt="Views Count"></span>
+                    <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-vs.png"
+                        alt="Wrench Icon"></span>
+                    <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-hpi.png"
+                        alt="Views Count"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="market-data-badge-box">
+                <div class="d-flex flex-wrap gap-10 mb-0">
+                  <span class="active-price-line text-14">£250 soft prep +</span>
+                  <span class="active-report-chip badge text-12">Condition Report</span>
+                  <span class="active-tag badge active-dealth text-dark text-12">Dealt & Due in</span>
+                  <span class="active-tag badge text-dark text-12">2018 (18 reg)</span>
+                  <span class="active-tag badge text-dark text-12">3x Services</span>
+                  <span class="active-tag badge text-dark text-12">3x Owners</span>
+                  <span class="active-tag badge text-dark text-12">Auto</span>
+                  <span class="active-tag badge text-dark text-12">Electric</span>
+                  <span class="active-tag badge text-dark text-12">Silver</span>
+                </div>
+              </div>
+
+              <div class="market-data-price-box">
+                <div>
+                  <p class="active-cap-price mb-0 text-14"><span>CAP Clean:</span> £15,599</p>
+                  <h3 class="active-main-price mb-0 ">£15,550</h3>
+                  <p class="active-location"><img
+                      src="../../assets/images/home.png" alt="Location Icon" class="align-self-center h-11-px">
+                    Collection Location</p>
+                </div>
+              </div>
+
+              <div class="market-data-btn-box w-80-px">
+                <button class="btn btn-green"><img src="../../assets/images/like.png" alt="arrow"></button>
+                <button class="btn btn-primary"><img src="../../assets/images/white-right-arrow.svg"
+                    alt="arrow"></button>
+              </div>
+            </div>
+            <!-- Market data box -->
+             <div class="market-data-wrap-box-above-text"> <img
+                src="../../assets/images/like-dislike.png" alt="Send Icon" class="align-self-center"> <span class="text-600">Hayden Wright</span> listed a vehicle <span class="text-12 text-600 text-light-gray ms-2">12m ago</span></div>
+            <div class="market-data-wrap-box">
+              <div class="market-data-title-box">
+                <div>
+                  <h3 class="active-listing-title text-dark mb-1 text-26">Mercedes-Benz EQA 250</h3>
+                  <p class="active-listing-subtitle mb-10">140kW AMG Line Premium 66.5kWh 5dr Auto</p>
+                </div>
+                <div class="d-flex flex-wrap align-items-center gap-10 mb-0 mt-10">
+                  <span class="active-plate-badge">AB12 CDE</span>
+                  <span class="active-meta-chip meter-reading"><img
+                      src="../../assets/images/active-listing/active-speed.png" alt="View Count">12,345</span>
+                  <div class="d-flex align-items-center" style="gap: 5px;">
+                    <span class="active-meta-chip text-16"><img
+                        src="../../assets/images/active-listing/active-round.png" alt="Views Count"></span>
+                    <span class="active-meta-chip text-16"><img
+                        src="../../assets/images/active-listing/active-setting.png" alt="Views Count"></span>
+                    <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-vs.png"
+                        alt="Wrench Icon"></span>
+                    <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-hpi.png"
+                        alt="Views Count"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="market-data-badge-box">
+                <div class="d-flex flex-wrap gap-10 mb-0">
+                  <span class="active-price-line text-14">£250 soft prep +</span>
+                  <span class="active-report-chip badge text-12">Condition Report</span>
+                  <span class="active-tag badge active-dealth text-dark text-12">Dealt & Due in</span>
+                  <span class="active-tag badge text-dark text-12">2018 (18 reg)</span>
+                  <span class="active-tag badge text-dark text-12">3x Services</span>
+                  <span class="active-tag badge text-dark text-12">3x Owners</span>
+                  <span class="active-tag badge text-dark text-12">Auto</span>
+                  <span class="active-tag badge text-dark text-12">Electric</span>
+                  <span class="active-tag badge text-dark text-12">Silver</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Ex-Taxi</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Import</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Financed</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Modified</span>
+                </div>
+              </div>
+
+              <div class="market-data-price-box">
+                <div>
+                  <p class="active-cap-price mb-0 text-14"><span>CAP Clean:</span> £15,599</p>
+                  <h3 class="active-main-price mb-0 ">£15,550</h3>
+                  <p class="active-location"><img
+                      src="../../assets/images/location.png" alt="Location Icon" class="align-self-center h-11-px">
+                    Collection Location</p>
+                </div>
+              </div>
+              <div class="market-data-btn-box w-80-px">
+                <button class="btn btn-green"><img src="../../assets/images/like.png" alt="arrow"></button>
+                <button class="btn btn-primary"><img src="../../assets/images/white-right-arrow.svg"
+                    alt="arrow"></button>
+              </div>
+            </div>
+            <!-- Market data box -->
+             <div class="market-data-wrap-box-above-text"> <img
+                src="../../assets/images/send-blue.png" alt="Send Icon" class="align-self-center"> <span class="text-600">Hayden Wright</span> wants to send an offer <span class="text-12 text-600 text-light-gray ms-2">12m ago</span></div>
+            <div class="market-data-wrap-box">
+              <div class="market-data-title-box">
+                <div>
+                  <h3 class="active-listing-title text-dark mb-1 text-26">Mercedes-Benz EQA 250</h3>
+                  <p class="active-listing-subtitle mb-10">140kW AMG Line Premium 66.5kWh 5dr Auto</p>
+                </div>
+                <div class="d-flex flex-wrap align-items-center gap-10 mb-0 mt-10">
+                  <span class="active-plate-badge">AB12 CDE</span>
+                  <span class="active-meta-chip meter-reading"><img
+                      src="../../assets/images/active-listing/active-speed.png" alt="View Count">12,345</span>
+                  <div class="d-flex align-items-center" style="gap: 5px;">
+                    <span class="active-meta-chip text-16"><img
+                        src="../../assets/images/active-listing/active-round.png" alt="Views Count"></span>
+                    <span class="active-meta-chip text-16"><img
+                        src="../../assets/images/active-listing/active-setting.png" alt="Views Count"></span>
+                    <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-vs.png"
+                        alt="Wrench Icon"></span>
+                    <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-hpi.png"
+                        alt="Views Count"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="market-data-badge-box">
+                <div class="d-flex flex-wrap gap-10 mb-0">
+                  <span class="active-price-line text-14">£250 soft prep +</span>
+                  <span class="active-report-chip badge text-12">Condition Report</span>
+                  <span class="active-tag badge active-dealth text-dark text-12">Dealt & Due in</span>
+                  <span class="active-tag badge text-dark text-12">2018 (18 reg)</span>
+                  <span class="active-tag badge text-dark text-12">3x Services</span>
+                  <span class="active-tag badge text-dark text-12">3x Owners</span>
+                  <span class="active-tag badge text-dark text-12">Auto</span>
+                  <span class="active-tag badge text-dark text-12">Electric</span>
+                  <span class="active-tag badge text-dark text-12">Silver</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Ex-Taxi</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Import</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Financed</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Modified</span>
+                </div>
+              </div>
+
+              <div class="market-data-price-box">
+                <div>
+                  <p class="active-cap-price mb-0 text-14"><span>CAP Clean:</span> £15,599</p>
+                  <h3 class="active-main-price mb-0 ">£15,550</h3>
+                  <p class="active-location"><img
+                      src="../../assets/images/location.png" alt="Location Icon" class="align-self-center h-11-px">
+                    Collection Location</p>
+                </div>
+              </div>
+              <div class="market-data-btn-box w-80-px">
+                <button class="btn btn-green"><img src="../../assets/images/like.png" alt="arrow"></button>
+                <button class="btn btn-primary"><img src="../../assets/images/white-right-arrow.svg"
+                    alt="arrow"></button>
+              </div>
+            </div>
+            <!-- Market data box -->
+             <div class="market-data-wrap-box-above-text"> <img
+                src="../../assets/images/send-green.png" alt="Send Icon" class="align-self-center"> <span class="text-600">Hayden Wright</span> wants
+              to purchase a vehicle <span class="text-12 text-600 text-light-gray ms-2">12m ago</span></div>
+            <div class="market-data-wrap-box">
+              <div class="market-data-title-box">
+                <div>
+                  <h3 class="active-listing-title text-dark mb-1 text-26">Mercedes-Benz EQA 250</h3>
+                  <p class="active-listing-subtitle mb-10">140kW AMG Line Premium 66.5kWh 5dr Auto</p>
+                </div>
+                <div class="d-flex flex-wrap align-items-center gap-10 mb-0 mt-10">
+                  <span class="active-plate-badge">AB12 CDE</span>
+                  <span class="active-meta-chip meter-reading"><img
+                      src="../../assets/images/active-listing/active-speed.png" alt="View Count">12,345</span>
+                  <div class="d-flex align-items-center" style="gap: 5px;">
+                    <span class="active-meta-chip text-16"><img
+                        src="../../assets/images/active-listing/active-round.png" alt="Views Count"></span>
+                    <span class="active-meta-chip text-16"><img
+                        src="../../assets/images/active-listing/active-setting.png" alt="Views Count"></span>
+                    <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-vs.png"
+                        alt="Wrench Icon"></span>
+                    <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-hpi.png"
+                        alt="Views Count"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="market-data-badge-box">
+                <div class="d-flex flex-wrap gap-10 mb-0">
+                  <span class="active-price-line text-14">£250 soft prep +</span>
+                  <span class="active-report-chip badge text-12">Condition Report</span>
+                  <span class="active-tag badge active-dealth text-dark text-12">Dealt & Due in</span>
+                  <span class="active-tag badge text-dark text-12">2018 (18 reg)</span>
+                  <span class="active-tag badge text-dark text-12">3x Services</span>
+                  <span class="active-tag badge text-dark text-12">3x Owners</span>
+                  <span class="active-tag badge text-dark text-12">Auto</span>
+                  <span class="active-tag badge text-dark text-12">Electric</span>
+                  <span class="active-tag badge text-dark text-12">Silver</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Ex-Taxi</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Import</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Financed</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Modified</span>
+                </div>
+              </div>
+
+              <div class="market-data-price-box">
+                <div>
+                  <p class="active-cap-price mb-0 text-14"><span>CAP Clean:</span> £15,599</p>
+                  <h3 class="active-main-price mb-0 ">£15,550</h3>
+                  <p class="active-location"><img
+                      src="../../assets/images/location.png" alt="Location Icon" class="align-self-center h-11-px">
+                    Collection Location</p>
+                </div>
+              </div>
+              <div class="market-data-btn-box w-80-px">
+                <button class="btn btn-green"><img src="../../assets/images/like.png" alt="arrow"></button>
+                <button class="btn btn-primary"><img src="../../assets/images/white-right-arrow.svg"
+                    alt="arrow"></button>
+              </div>
+            </div>
+            <!-- Market data box -->
+             <div class="market-data-wrap-box-above-text"> <img
+                src="../../assets/images/send-green.png" alt="Send Icon" class="align-self-center"> <span class="text-600">Hayden Wright</span> wants
+              to purchase a vehicle <span class="text-12 text-600 text-light-gray ms-2">12m ago</span></div>
+            <div class="market-data-wrap-box">
+              <div class="market-data-title-box">
+                <div>
+                  <h3 class="active-listing-title text-dark mb-1 text-26">Mercedes-Benz EQA 250</h3>
+                  <p class="active-listing-subtitle mb-10">140kW AMG Line Premium 66.5kWh 5dr Auto</p>
+                </div>
+                <div class="d-flex flex-wrap align-items-center gap-10 mb-0 mt-10">
+                  <span class="active-plate-badge">AB12 CDE</span>
+                  <span class="active-meta-chip meter-reading"><img
+                      src="../../assets/images/active-listing/active-speed.png" alt="View Count">12,345</span>
+                  <div class="d-flex align-items-center" style="gap: 5px;">
+                    <span class="active-meta-chip text-16"><img
+                        src="../../assets/images/active-listing/active-round.png" alt="Views Count"></span>
+                    <span class="active-meta-chip text-16"><img
+                        src="../../assets/images/active-listing/active-setting.png" alt="Views Count"></span>
+                    <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-vs.png"
+                        alt="Wrench Icon"></span>
+                    <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-hpi.png"
+                        alt="Views Count"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="market-data-badge-box">
+                <div class="d-flex flex-wrap gap-10 mb-0">
+                  <span class="active-price-line text-14">£250 soft prep +</span>
+                  <span class="active-report-chip badge text-12">Condition Report</span>
+                  <span class="active-tag badge active-dealth text-dark text-12">Dealt & Due in</span>
+                  <span class="active-tag badge text-dark text-12">2018 (18 reg)</span>
+                  <span class="active-tag badge text-dark text-12">3x Services</span>
+                  <span class="active-tag badge text-dark text-12">3x Owners</span>
+                  <span class="active-tag badge text-dark text-12">Auto</span>
+                  <span class="active-tag badge text-dark text-12">Electric</span>
+                  <span class="active-tag badge text-dark text-12">Silver</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Ex-Taxi</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Import</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Financed</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Modified</span>
+                </div>
+              </div>
+
+              <div class="market-data-price-box">
+                <div>
+                  <p class="active-cap-price mb-0 text-14"><span>CAP Clean:</span> £15,599</p>
+                  <h3 class="active-main-price mb-0 ">£15,550</h3>
+                  <p class="active-location"><img
+                      src="../../assets/images/location.png" alt="Location Icon" class="align-self-center h-11-px">
+                    Collection Location</p>
+                </div>
+              </div>
+              <div class="market-data-btn-box w-80-px">
+                <button class="btn btn-green"><img src="../../assets/images/like.png" alt="arrow"></button>
+                <button class="btn btn-primary"><img src="../../assets/images/white-right-arrow.svg"
+                    alt="arrow"></button>
+              </div>
+            </div>
+            <!-- Market data box -->
+             <div class="market-data-wrap-box-above-text"> <img
+                src="../../assets/images/send-green.png" alt="Send Icon" class="align-self-center"> <span class="text-600">Hayden Wright</span> wants
+              to purchase a vehicle <span class="text-12 text-600 text-light-gray ms-2">12m ago</span></div>
+            <div class="market-data-wrap-box">
+              <div class="market-data-title-box">
+                <div>
+                  <h3 class="active-listing-title text-dark mb-1 text-26">Mercedes-Benz EQA 250</h3>
+                  <p class="active-listing-subtitle mb-10">140kW AMG Line Premium 66.5kWh 5dr Auto</p>
+                </div>
+                <div class="d-flex flex-wrap align-items-center gap-10 mb-0 mt-10">
+                  <span class="active-plate-badge">AB12 CDE</span>
+                  <span class="active-meta-chip meter-reading"><img
+                      src="../../assets/images/active-listing/active-speed.png" alt="View Count">12,345</span>
+                  <div class="d-flex align-items-center" style="gap: 5px;">
+                    <span class="active-meta-chip text-16"><img
+                        src="../../assets/images/active-listing/active-round.png" alt="Views Count"></span>
+                    <span class="active-meta-chip text-16"><img
+                        src="../../assets/images/active-listing/active-setting.png" alt="Views Count"></span>
+                    <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-vs.png"
+                        alt="Wrench Icon"></span>
+                    <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-hpi.png"
+                        alt="Views Count"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="market-data-badge-box">
+                <div class="d-flex flex-wrap gap-10 mb-0">
+                  <span class="active-price-line text-14">£250 soft prep +</span>
+                  <span class="active-report-chip badge text-12">Condition Report</span>
+                  <span class="active-tag badge active-dealth text-dark text-12">Dealt & Due in</span>
+                  <span class="active-tag badge text-dark text-12">2018 (18 reg)</span>
+                  <span class="active-tag badge text-dark text-12">3x Services</span>
+                  <span class="active-tag badge text-dark text-12">3x Owners</span>
+                  <span class="active-tag badge text-dark text-12">Auto</span>
+                  <span class="active-tag badge text-dark text-12">Electric</span>
+                  <span class="active-tag badge text-dark text-12">Silver</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Ex-Taxi</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Import</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Financed</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Modified</span>
+                </div>
+              </div>
+
+              <div class="market-data-price-box">
+                <div>
+                  <p class="active-cap-price mb-0 text-14"><span>CAP Clean:</span> £15,599</p>
+                  <h3 class="active-main-price mb-0 ">£15,550</h3>
+                  <p class="active-location"><img
+                      src="../../assets/images/location.png" alt="Location Icon" class="align-self-center h-11-px">
+                    Collection Location</p>
+                </div>
+              </div>
+              <div class="market-data-btn-box w-80-px">
+                <button class="btn btn-green"><img src="../../assets/images/like.png" alt="arrow"></button>
+                <button class="btn btn-primary"><img src="../../assets/images/white-right-arrow.svg"
+                    alt="arrow"></button>
+              </div>
+            </div>
+            <!-- Market data box -->
+             <div class="market-data-wrap-box-above-text"> <img
+                src="../../assets/images/send-green.png" alt="Send Icon" class="align-self-center"> <span class="text-600">Hayden Wright</span> wants
+              to purchase a vehicle <span class="text-12 text-600 text-light-gray ms-2">12m ago</span></div>
+            <div class="market-data-wrap-box">
+              <div class="market-data-title-box">
+                <div>
+                  <h3 class="active-listing-title text-dark mb-1 text-26">Mercedes-Benz EQA 250</h3>
+                  <p class="active-listing-subtitle mb-10">140kW AMG Line Premium 66.5kWh 5dr Auto</p>
+                </div>
+                <div class="d-flex flex-wrap align-items-center gap-10 mb-0 mt-10">
+                  <span class="active-plate-badge">AB12 CDE</span>
+                  <span class="active-meta-chip meter-reading"><img
+                      src="../../assets/images/active-listing/active-speed.png" alt="View Count">12,345</span>
+                  <div class="d-flex align-items-center" style="gap: 5px;">
+                    <span class="active-meta-chip text-16"><img
+                        src="../../assets/images/active-listing/active-round.png" alt="Views Count"></span>
+                    <span class="active-meta-chip text-16"><img
+                        src="../../assets/images/active-listing/active-setting.png" alt="Views Count"></span>
+                    <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-vs.png"
+                        alt="Wrench Icon"></span>
+                    <span class="active-meta-chip text-16"><img src="../../assets/images/active-listing/active-hpi.png"
+                        alt="Views Count"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="market-data-badge-box">
+                <div class="d-flex flex-wrap gap-10 mb-0">
+                  <span class="active-price-line text-14">£250 soft prep +</span>
+                  <span class="active-report-chip badge text-12">Condition Report</span>
+                  <span class="active-tag badge active-dealth text-dark text-12">Dealt & Due in</span>
+                  <span class="active-tag badge text-dark text-12">2018 (18 reg)</span>
+                  <span class="active-tag badge text-dark text-12">3x Services</span>
+                  <span class="active-tag badge text-dark text-12">3x Owners</span>
+                  <span class="active-tag badge text-dark text-12">Auto</span>
+                  <span class="active-tag badge text-dark text-12">Electric</span>
+                  <span class="active-tag badge text-dark text-12">Silver</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Ex-Taxi</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Import</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Financed</span>
+                  <span class="active-tag active-tag-warn badge text-dark text-12">Modified</span>
+                </div>
+              </div>
+
+              <div class="market-data-price-box">
+                <div>
+                  <p class="active-cap-price mb-0 text-14"><span>CAP Clean:</span> £15,599</p>
+                  <h3 class="active-main-price mb-0 ">£15,550</h3>
+                  <p class="active-location"><img
+                      src="../../assets/images/location.png" alt="Location Icon" class="align-self-center h-11-px">
+                    Collection Location</p>
+                </div>
+              </div>
+              <div class="market-data-btn-box w-80-px">
+                <button class="btn btn-green"><img src="../../assets/images/like.png" alt="arrow"></button>
+                <button class="btn btn-primary"><img src="../../assets/images/white-right-arrow.svg"
+                    alt="arrow"></button>
+              </div>
+            </div>
+          </div>
+          <!-- Market Data -->
+
+        </div>
+      </div>
+    </div>
+
+
+  <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  
+
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>

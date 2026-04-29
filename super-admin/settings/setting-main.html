@@ -1,0 +1,1269 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Space</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <!-- Fontawesome css -->
+  <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/lead-center.css">
+  <link rel="stylesheet" href="../../assets/css/create-form.css">
+  <link rel="stylesheet" href="../../assets/css/popup.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <button type="button" class="sidebar-close-btn">
+      <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+    </button>
+    <div>
+      <a href="../dashboard/index.html" class="sidebar-logo">
+        <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
+        <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
+      </a>
+    </div>
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <a href="../dashboard/index.html">
+            <img src="../../assets/images/side-menu/dashboard.svg" alt="">
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="../admin/admin-profile.html">
+            <img src="../../assets/images/side-menu/admin.svg" alt="">
+            <span>Admin</span>
+          </a>
+        </li>
+        <li>
+          <a href="../lead-center/lead-center.html">
+            <img src="../../assets/images/side-menu/lead-centre.svg" alt="">
+            <span>Lead Centre</span>
+            <span class="count">18</span>
+          </a>
+        </li>
+        <li>
+          <a href="../draft/draft-vehicle-draft.html">
+            <img src="../../assets/images/side-menu/draft.svg" alt="">
+            <span>Drafts</span>
+          </a>
+        </li>
+        <li>
+          <a href="../active-listing/active-listing.html">
+            <img src="../../assets/images/side-menu/active-listings.svg" alt="">
+            <span>Active Listings</span>
+            <span class="count">1</span>
+          </a>
+        </li>
+        <li>
+          <a href="../live-offers/live-offers-data-tables.html">
+            <img src="../../assets/images/side-menu/live-offers.svg" alt="">
+            <span>Live Offers</span>
+            <span class="count">10</span>
+          </a>
+        </li>
+        <li>
+          <a href="../vehicle-sales/vehicle-sales-data-tables-sell-pur.html">
+            <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
+            <span>Vehicle Sales</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-managers/account-managers.html">
+            <img src="../../assets/images/side-menu/account-managers.svg" alt="">
+            <span>Account Managers</span>
+          </a>
+        </li>
+        <li>
+          <a href="../account-database/account-database.html">
+            <img src="../../assets/images/side-menu/account-database.svg" alt="">
+            <span>Account Database</span>
+          </a>
+        </li>
+        <li>
+          <a href="../requests/request-data-tables.html">
+            <img src="../../assets/images/side-menu/requests.svg" alt="">
+            <span>Requests</span>
+            <span class="count">12</span>
+          </a>
+        </li>
+        <li>
+          <a href="../reports/report-data-tables.html">
+            <img src="../../assets/images/side-menu/reports.svg" alt="">
+            <span>Reports</span>
+            <span class="count">6</span>
+          </a>
+        </li>
+        <li>
+          <a href="../motorspace-fees/motorspace-fees.html">
+            <img src="../../assets/images/side-menu/motorspace-fees.svg" alt="">
+            <span>Motorspace Fees</span>
+            <span class="count">11</span>
+          </a>
+        </li>
+        <li>
+          <a href="../finances/finance-motorspace-account.html">
+            <img src="../../assets/images/side-menu/finances.svg" alt="">
+            <span>Finances</span>
+          </a>
+        </li>
+        <li>
+          <a href="../analytics/analytics-motorspace-account.html">
+            <img src="../../assets/images/side-menu/analytics.svg" alt="">
+            <span>Analytics</span>
+          </a>
+        </li>
+        <li>
+          <a href="../activity-logs/activity-logs-data-tables.html">
+            <img src="../../assets/images/side-menu/activity-logs.svg" alt="">
+            <span>Activity Logs</span>
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-signout pb-2">
+        <ul class="sidebar-menu">
+          <li>
+            <a href="../settings/setting-main.html">
+              <img src="../../assets/images/side-menu/settings.svg" alt="">
+              <span>Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="../login.html">
+              <img src="../../assets/images/side-menu/log-out.svg" alt="">
+              <span>Logout</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="navbar-header">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-15">
+            <button type="button" class="sidebar-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <button type="button" class="sidebar-mobile-toggle">
+              <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
+            </button>
+            <h1 class="mb-0">Setting Main</h1>
+          </div>
+        </div>
+        <div class="col-auto">
+          <div class="d-flex flex-wrap align-items-center gap-10">
+            <h5 class="mb-0">Sam Anderson</h5>
+            <a href="#" class="super-admin-btn">
+              <img src="../../assets/images/side-menu/super-admin.svg" alt="Super Admin">
+              Super Admin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="dashboard-main-body position-relative">
+      <div class="container-fluid p-0">
+        <div class="row">
+          <div class="col-lg-6 col-12">
+            <div class="accordion d-flex flex-column gap-10" id="settingsAccordion">
+              <!-- Organisation -->
+              <div class="accordion-item border-0 shadow-sm rounded-4 bg-white">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed bg-white rounded-10 py-10 px-20" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#org">
+                    <div class="d-flex flex-column text-start">
+                      <span class="fw-semibold text-18 text-primary-700">
+                        Organisation
+                      </span>
+
+                      <span class="text-ms-click text-10 mt-2">
+                        Controls Motorspace's core identity.
+                      </span>
+                    </div>
+                  </button>
+                </h2>
+
+                <div id="org" class="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
+                  <div class="accordion-body border-top">
+                    <div class="mt-20">
+                      <div class="card p-1">
+                        <form action=" method="get">
+                          <div class="row align-items-center text-primary-700 g-4">
+                            <!-- Legal Business Name -->
+                            <div class="col-md-6 mt-0">
+                              <div class="row">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50"> Legal Business Name
+                                  <span>*</span></label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="Motorspace App" />
+                              </div>
+                            </div>
+
+                            <!-- Company No -->
+                            <div class="col-md-6 mt-0">
+                              <div class="row">
+                                <div class="row">
+                                  <label class="form-label fw-semibold text-nowrap text-12 w-50">Company No.</label>
+                                  <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                    placeholder="email address" />
+                                </div>
+                              </div>
+                            </div>
+
+                            <!-- VAT -->
+                            <div class="col-md-6 mt-10">
+                              <div class="row">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">VAT No.</label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="1234567" />
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- Business Address -->
+
+                          <h6 class="fw-bold text-primary mb-3">
+                            Business Address
+                          </h6>
+
+                          <div class="row g-4 text-primary-700">
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">
+                                  First Line <span>*</span>
+                                </label>
+
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50"
+                                  placeholder="first line" />
+                              </div>
+                            </div>
+
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">County</label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="county" />
+                              </div>
+                            </div>
+
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">Second Line</label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="second line" />
+                              </div>
+                            </div>
+
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">
+                                  Postcode <span>*</span>
+                                </label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="1234 567" />
+                              </div>
+                            </div>
+
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">
+                                  Town/City <span>*</span>
+                                </label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="town/city" />
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- Primary Contact -->
+                          <hr class="my-4" />
+
+                          <h6 class="fw-bold text-primary mb-3">
+                            Primary Contact Details
+                          </h6>
+
+                          <div class="row g-4 text-primary-700 align-items-center">
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">
+                                  Email Address
+                                  <span>*</span>
+                                </label>
+                                <input type="email" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="email address" />
+                              </div>
+                            </div>
+
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">
+                                  Contact Phone
+                                  <span>*</span>
+                                </label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="contact phone" />
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- Currency & Timezone -->
+                          <hr class="my-4" />
+
+                          <div class="g-4 text-primary-700 align-items-center">
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">Default Currency</label>
+                                <select class="form-select border-primary-subtle w-50 p-1 text-10">
+                                  <option>GBP (£)</option>
+                                  <option>USD ($)</option>
+                                  <option>INR (₹)</option>
+                                </select>
+                              </div>
+                            </div>
+
+                            <div class="col-md-6 mt-2">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">Time Zone</label>
+                                <select class="form-select border-primary-subtle w-50 p-1 text-10">
+                                  <option>Europe/London, UTC</option>
+                                  <option>Asia/Kolkata, UTC+5:30</option>
+                                </select>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- Save Button -->
+                          <div class="text-end mt-32">
+                            <button type="submit" class="btn btn-green px-4">
+                              Save Changes
+                            </button>
+                          </div>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Communications -->
+              <div class="accordion-item border-0 shadow-sm rounded-4 bg-white">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed bg-white rounded-10 py-10 px-20" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#communications">
+                    <div class="d-flex flex-column text-start">
+                      <span class="fw-semibold text-18 text-primary-700">
+                        Communications
+                      </span>
+
+                      <span class="text-ms-click text-10 mt-2">
+                        Controls which contact details appear internally, on
+                        invoices, and in-app.
+                      </span>
+                    </div>
+                  </button>
+                </h2>
+
+                <div id="communications" class="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
+                  <div class="accordion-body border-top">
+                    <div class="my-1">
+                      <div class="card p-1">
+                        <form action=" method="get">
+                          <h6 class="fw-bold text-primary mb-3">
+                            Main Office (Internal)
+                          </h6>
+                          <div class="row align-items-center text-primary-700 g-4">
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">
+                                  Contact Phone
+                                  <span>*</span>
+                                </label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="contact phone" />
+                              </div>
+                            </div>
+
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-nowrap text-12 w-50">Email Address
+                                  <span>*</span>
+                                </label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="email address" />
+                              </div>
+                            </div>
+                          </div>
+                          <h6 class="fw-bold text-primary mt-15 mb-3">
+                            Accounts & Invoicing
+                          </h6>
+                          <div class="row align-items-center text-primary-700 g-4">
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">
+                                  Contact Phone
+                                </label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="contact phone" />
+                              </div>
+                            </div>
+
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-nowrap text-12 w-50">Email Address
+                                </label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="email address" />
+                              </div>
+                            </div>
+                          </div>
+                          <h6 class="fw-bold text-primary mt-15 mb-3">
+                            Vehicle Documentation
+                          </h6>
+                          <div class="row align-items-center text-primary-700 g-4">
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">
+                                  Contact Phone
+                                </label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="contact phone" />
+                              </div>
+                            </div>
+
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-nowrap text-12 w-50">Email Address
+                                </label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="email address" />
+                              </div>
+                            </div>
+                          </div>
+                          <h6 class="fw-bold text-primary mt-15 mb-3">
+                            Motorspace App Support Line
+                          </h6>
+                          <div class="row align-items-center text-primary-700 g-4">
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">
+                                  Contact Phone <span>*</span>
+                                </label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="contact phone" />
+                              </div>
+                            </div>
+
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-nowrap text-12 w-50">Email Address
+                                  <span>*</span>
+                                </label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="email address" />
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- Save Button -->
+                          <div class="text-end mt-20">
+                            <button type="submit" class="btn btn-green px-4">
+                              Save Changes
+                            </button>
+                          </div>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Billing Payments -->
+              <div class="accordion-item border-0 shadow-sm rounded-4 bg-white">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed bg-white rounded-10 py-10 px-20" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#billing">
+                    <div class="d-flex flex-column text-start">
+                      <span class="fw-semibold text-18 text-primary-700">
+                        Billing Payments
+                      </span>
+
+                      <span class="text-ms-click text-10 mt-2">
+                        Invoice identity and payment configuration.
+                      </span>
+                    </div>
+                  </button>
+                </h2>
+
+                <div id="billing" class="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
+                  <div class="accordion-body border-top">
+                    <div class="my-1">
+                      <div class="card p-1">
+                        <form action=" method="get">
+                          <h6 class="fw-bold text-primary mb-3">
+                            Bank Details (Invoice-facing)
+                          </h6>
+                          <div class="row align-items-center text-primary-700 g-4">
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">
+                                  Account Name
+                                  <span>*</span>
+                                </label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="Motorspace Ltd" />
+                              </div>
+                            </div>
+
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-nowrap text-12 w-50">Sort Code
+                                  <span>*</span></label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="00-00-00" />
+                              </div>
+                            </div>
+
+                            <div class="col-md-6 mt-2">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">Bank Name</label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="Natwest" />
+                              </div>
+                            </div>
+                            <div class="col-md-6 mt-2">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">Account No.
+                                  <span>*</span></label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="12345678" />
+                              </div>
+                            </div>
+                            <div class="col-6"></div>
+                            <div class="col-md-6 mt-2">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">IBAN No.</label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="12345678" />
+                              </div>
+                            </div>
+                          </div>
+
+                          <h6 class="fw-bold text-primary mb-3">
+                            Invoice Settings
+                          </h6>
+
+                          <div class="row g-4 text-primary-700">
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">
+                                  Invoice Prefix
+                                </label>
+
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50"
+                                  placeholder="MS-" />
+                              </div>
+                            </div>
+
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">Starting Invoice
+                                  No.</label>
+                                <input type="number" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="001001" />
+                              </div>
+                            </div>
+
+                            <div class="col-md-6 mt-2">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">
+                                  Payment Terms
+                                </label>
+
+                                <select class="form-select border-primary-subtle w-50 p-1 text-12">
+                                  <option value=">7 Days</option>
+                                  <option value=">6 Days</option>
+                                  <option value=">5 Days</option>
+                                  <option value=">3 Days</option>
+                                  <option value=">2 Days</option>
+                                  <option value=">1 Days</option>
+                                </select>
+                              </div>
+                            </div>
+
+                            <div class="mt-2">
+                              <div class="row align-items-center">
+                                <!-- Label -->
+                                <div class="col-md-2 mt-2">
+                                  <label class="fw-semibold text-primary-700 text-nowrap text-12">
+                                    Footer Notes
+                                  </label>
+                                </div>
+
+                                <!-- Input Field -->
+                                <div class="col-md-10 ps-5">
+                                  <input type="text" class="form-control border-primary-subtle text-10 "
+                                    placeholder="Thank you for using Motorspace. If you have any questions, use the details above." />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <h6 class="fw-bold text-primary mt-15 mb-3">
+                            Statement Settings
+                          </h6>
+                          <div class="row g-4 text-primary-700">
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">Contact Phone</label>
+                                <input type="number" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="07123456789" />
+                              </div>
+                            </div>
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">Contact Email</label>
+                                <input type="number" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="email address" />
+                              </div>
+                            </div>
+
+                            <div >
+                              <div class="row align-items-center">
+                                <!-- Label -->
+                                <div class="col-md-2">
+                                  <label class="fw-semibold text-primary-700 text-nowrap text-12">
+                                    Footer Notes
+                                  </label>
+                                </div>
+
+                                <!-- Input Field -->
+                                <div class="col-md-10 ps-5">
+                                  <input type="text" class="form-control border-primary-subtle text-10 "
+                                    placeholder="Thank you for using Motorspace. If you have any questions, use the details above." />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- Save Button -->
+                          <div class="text-end mt-20">
+                            <button type="submit" class="btn btn-green px-4">
+                              Save Changes
+                            </button>
+                          </div>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Legal & Compliance -->
+              <div class="accordion-item border-0 shadow-sm rounded-4 bg-white">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed bg-white rounded-10 py-10 px-20" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#legal">
+                    <div class="d-flex flex-column text-start">
+                      <span class="fw-semibold text-18 text-primary-700">
+                        Legal & Compliance
+                      </span>
+
+                      <span class="text-ms-click text-10 mt-2">
+                        Platform-wide legal content and enforcement.
+                      </span>
+                    </div>
+                  </button>
+                </h2>
+
+                <div id="legal" class="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
+                  <div class="accordion-body border-top">
+                    <div class="my-1">
+                      <div class="card p-1">
+                        <form action=" method="get">
+                          <h6 class="fw-bold text-primary-700 mb-3">
+                            Terms & Conditions
+                          </h6>
+                          <div class="row align-items-center text-primary-700 text-12 g-4">
+                            <div class="col-md-4 mt-2">
+                              <span class="fw-semibold text-primary">Current Version</span>
+                            </div>
+                            <div class="col-md-8 mt-2">
+                              <button type="button" class="btn btn-view px-4 me-2" data-bs-toggle="collapse"
+                                data-bs-target="#termsPreviewPane" aria-expanded="false"
+                                aria-controls="termsPreviewPane">
+                                Preview
+                              </button>
+                              <button type="button" class="btn btn-view px-4" data-bs-toggle="collapse"
+                                data-bs-target="#termsEditPane" aria-expanded="false" aria-controls="termsEditPane">
+                                Edit
+                              </button>
+                            </div>
+                            <div class="col-12 mt-0">
+                              <div class="collapse" id="termsEditPane" data-bs-parent="#termsModePanels">
+                                <div class="card border-0 shadow-sm rounded-4">
+                                  <div class="card-body p-0">
+                                    <div class="float-right">
+                                      <button type="button"
+                                        class="btn btn-green btn-sm px-4 float-end mb-2">Update</button>
+                                    </div>
+
+                                    <textarea class="form-control border-primary-subtle text-12" rows="14"
+                                      style="resize: none; overflow-y: auto;">
+ 1. Lorem Introduction
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Viverra aliquet eget sit amet tellus cras adipiscing enim.
+
+2. Ipsum Acceptance
+
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Aenean euismod elementum nisi quis eleifend quam adipiscing vitae.
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Gravida neque convallis a cras semper auctor neque vitae.
+
+3. Dolor Usage
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Gravida neque convallis a cras semper auctor neque vitae.
+                                    </textarea>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Last Updated Row -->
+                          <div class="row align-items-center mt-10 mb-2">
+                            <div class="col-md-4 mt-2">
+                              <span class="fw-semibold text-primary text-12">Last Updated</span>
+                            </div>
+                            <div class="col-md-8">
+                              <span class="text-blue text-10">
+                                16:45 12/03/2025
+                              </span>
+                            </div>
+                          </div>
+
+                          <!-- Require Re-acceptance Row -->
+                          <div class="row align-items-center">
+                            <div class="col-md-6">
+                              <div class="d-flex  gap-10">
+                                <span class="fw-semibold text-primary-700 text-nowrap text-12">
+                                Require Re-acceptance on next login
+                              </span>
+                              <div class="form-check">
+                                <input class="form-check-input bg-white" type="checkbox" id="reacceptCheck" checked />
+                              </div>
+                              </div>
+                            </div>
+                            
+                            <!-- Save Button -->
+                            <div class="col-md-4 text-end mt-20">
+                              <button type="submit" class="btn btn-green px-4">
+                                Save Changes
+                              </button>
+                            </div>
+                          </div>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Notifications & Emails -->
+              <div class="accordion-item border-0 shadow-sm rounded-4 bg-white">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed bg-white rounded-10 py-10 px-20" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#notifications">
+                    <div class="d-flex flex-column text-start">
+                      <span class="fw-semibold text-18 text-primary-700">
+                        Notifications & Emails
+                      </span>
+
+                      <span class="text-ms-click text-10 mt-2">
+                        System messaging and communication defaults.
+                      </span>
+                    </div>
+                  </button>
+                </h2>
+
+                <div id="notifications" class="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
+                  <div class="accordion-body border-top">
+                    <div class="my-1">
+                      <div class="card p-1">
+                        <form action=" method="get">
+                          <h6 class="fw-bold text-primary-700 mb-1">
+                            Notification Email Settings
+                          </h6>
+                          <div class="row align-items-center text-primary-700 g-4">
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-12 text-nowrap w-50">
+                                  'Email from' Name *
+                                  <span>*</span>
+                                </label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="Motorspace App" />
+                              </div>
+                            </div>
+
+                            <div class="col-md-6">
+                              <div class="d-flex align-items-center">
+                                <label class="form-label fw-semibold text-nowrap text-12 w-50">Reply-to Email
+                                  <span>*</span></label>
+                                <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                  placeholder="email address" />
+                              </div>
+                            </div>
+                          </div>
+                          <h6 class="fw-bold text-primary-700 mb-3">
+                            Notification Preferences
+                          </h6>
+                          <div class="row align-items-center text-primary-700 text-12 mt-4 g-4">
+                            <div class="col-6 d-flex mt-2">
+                              <div class="col-md-10 d-flex gap-10 align-items-center">
+                                <span class="fw-semibold text-primary-700 text-nowrap text-12">
+                                  Enable Email Notifications
+                                </span>
+                                <div class="form-check">
+                                  <input class="form-check-input bg-white" type="checkbox" id="reacceptCheck" checked />
+                                </div>
+                              </div>
+                              
+                              
+                            </div>
+                            <div class="col-6 d-flex">
+                              <div class="col-md-10 d-flex gap-10">
+                                <span class="fw-semibold text-primary-700 text-nowrap text-12">
+                                  Enable In-App Notifications
+                                </span>
+                                <div class="form-check">
+                                  <input class="form-check-input bg-white" type="checkbox" id="reacceptCheck" checked />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- Save Button -->
+                          <div class="text-end mt-20">
+                            <button type="submit" class="btn btn-green px-4">
+                              Save Changes
+                            </button>
+                          </div>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Security -->
+              <div class="accordion-item border-0 shadow-sm rounded-4 bg-white">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed bg-white rounded-10 py-10 px-20" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#security">
+                    <div class="d-flex flex-column text-start">
+                      <span class="fw-semibold text-18 text-primary-700">
+                        Security
+                      </span>
+
+                      <span class="text-ms-click text-10 mt-2">
+                        Admin protection and session rules.
+                      </span>
+                    </div>
+                  </button>
+                </h2>
+
+                <div id="security" class="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
+                  <div class="accordion-body border-top">
+                    <div class="my-1">
+                      <div class="card p-1">
+                        <form action=" method="get">
+                          <div class="align-items-center text-primary-700 g-4">
+                            <div class="col-6 d-flex align-items-center">
+                              <label class="form-label fw-semibold text-12 text-nowrap w-50">
+                                Session Timeout
+                              </label>
+                              <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                placeholder="30 mins" />
+                            </div>
+
+                            <div class="col-6 d-flex mt-3 align-items-center">
+                              <label class="form-label fw-semibold text-nowrap text-12 w-50">Password Reset</label>
+                              <input type="text" class="form-control border-primary-subtle text-10  w-50 p-1"
+                                placeholder="Never" />
+                            </div>
+                          </div>
+
+                          <!-- Save Button -->
+                          <div class="text-end mt-15">
+                            <button type="submit" class="btn btn-green px-4">
+                              Save Changes
+                            </button>
+                          </div>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Data Recovery -->
+              <div class="accordion-item data-recovery-container border-0 shadow-sm rounded-4 bg-white">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed bg-white rounded-10 py-10 px-20" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#dataRecovery">
+                    <div class="d-flex flex-column text-start">
+                      <span class="fw-semibold text-18 text-primary-700">
+                        Data Recovery
+                      </span>
+
+                      <span class="text-ms-click text-10 mt-2">
+                        View and restore deleted users, accounts and vehicle
+                        listings.
+                      </span>
+                    </div>
+                  </button>
+                </h2>
+
+                <div id="dataRecovery" class="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
+                  <div class="accordion-body data-recovery-box">
+                    <div class="container-fluid ps-0">
+                      <!-- Top Controls -->
+                      <div class="top-controls d-flex flex-wrap align-items-center justify-content-between gap-10">
+                        <div class="lead-center-tab-box">
+                          <ul class="nav nav-tabs lead-center-tabs border-0">
+                            <li class="nav-item">
+                              <button class="nav-link active text-10 bg-light" id="all-leads-tab" data-bs-toggle="tab"
+                                data-bs-target="#allLeadsCard" type="button" role="tab" aria-controls="allLeadsCard"
+                                aria-selected="true">CMS Users</button>
+                            </li>
+                            <li class="nav-item">
+                              <button class="nav-link text-10 bg-light" id="my-leads-tab" data-bs-toggle="tab"
+                                data-bs-target="#myLeadsInProgress" type="button" role="tab"
+                                aria-controls="myLeadsInProgress" aria-selected="false">Accounts</button>
+                            </li>
+                            <li class="nav-item">
+                              <button class="nav-link text-10 bg-light" id="all-in-progress-tab" data-bs-toggle="tab"
+                                data-bs-target="#allLeadsInProgress" type="button" role="tab"
+                                aria-controls="allLeadsInProgress" aria-selected="false">Vehicle Listings</button>
+                            </li>
+
+                          </ul>
+                        </div>
+
+                      </div>
+                      <div class="card card-custom custom-table-card p-0 ronded-top-left-0">
+                        <div class="tab-content pagination-none" id="leadCenterTabContent">
+                          <div class="tab-pane fade show active" id="allLeadsCard" role="tabpanel"
+                            aria-labelledby="all-leads-tab">
+
+                            <!-- Table -->
+                            <div class="table-responsive rounded">
+                              <table id="cmsUserAccessTable"
+                                class="table align-middle custom-table lead-center-table table-text-11 ">
+                                <thead class="head-table">
+                                  <tr>
+                                    <th>&uarr;&darr; #</th>
+                                    <th>Name</th>
+                                    <th>User Role</th>
+                                    <th>Deleted by</th>
+                                    <th>Time & Date</th>
+                                    <th class="text-center">Actions</th>
+                                  </tr>
+                                </thead>
+
+                                <tbody>
+                                  <tr>
+                                    <td>2102</td>
+                                    <td>Kayleigh Marshall</td>
+                                    <td><span class="violet-badge"><span class="violet-badge-icon">O</span>Office
+                                        Manager</span></td>
+                                    <td>Sam Anderson</td>
+                                    <td>13:56, 08/10/25</td>
+                                    <td>
+                                      <div class="d-flex gap-10 align-items-center justify-content-center">
+                                        <button class="btn btn-green btn-sm">Restore</button>
+                                        <button class="btn btn-red btn-sm">Permanently Delete</button>
+                                      </div>
+                                    </td>
+                                  </tr>
+
+
+                                  <tr>
+                                    <td>2102</td>
+                                    <td>Kayleigh Marshall</td>
+                                    <td><span class="orange-badge"><span class="orange-badge-icon">A</span>Account
+                                        Manager</span></td>
+                                    <td>Sam Anderson</td>
+                                    <td>13:56, 08/10/25</td>
+                                    <td>
+                                      <div class="d-flex gap-10 align-items-center justify-content-center">
+                                        <button class="btn btn-green btn-sm">Restore</button>
+                                        <button class="btn btn-red btn-sm">Permanently Delete</button>
+                                      </div>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td>2102</td>
+                                    <td>Kayleigh Marshall</td>
+                                    <td><span class="orange-badge"><span class="orange-badge-icon">A</span>Account
+                                        Manager</span></td>
+                                    <td>Sam Anderson</td>
+                                    <td>13:56, 08/10/25</td>
+                                    <td>
+                                      <div class="d-flex gap-10 align-items-center justify-content-center">
+                                        <button class="btn btn-green btn-sm">Restore</button>
+                                        <button class="btn btn-red btn-sm">Permanently Delete</button>
+                                      </div>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </div>
+                          </div>
+
+                          <!-- My Lead in Progress -->
+                          <div class="tab-pane fade" id="myLeadsInProgress" role="tabpanel"
+                            aria-labelledby="my-leads-tab">
+
+                            <!-- Table -->
+                            <div class="table-responsive rounded">
+                              <table id="cmsUserAccessTableMyLeads"
+                                class="table align-middle custom-table lead-center-table table-text-11">
+                                <thead class="head-table">
+                                  <tr>
+                                    <th>&uarr;&darr; #</th>
+                                    <th>Name</th>
+                                    <th>Business Name</th>
+                                    <th>Deleted by</th>
+                                    <th>Time & Date</th>
+                                    <th class="text-center">Actions</th>
+                                  </tr>
+                                </thead>
+
+                                <tbody>
+                                  <tr>
+                                    <td>2102</td>
+                                    <td>Jacob Marshall</td>
+                                    <td>Wheeler Dealer UK</td>
+                                    <td>Sam Anderson</td>
+                                    <td>13:56, 08/10/25</td>
+                                    <td>
+                                      <div class="d-flex gap-10 align-items-center justify-content-center">
+                                        <button class="btn btn-green btn-sm">Restore</button>
+                                        <button class="btn btn-red btn-sm">Permanently Delete</button>
+                                      </div>
+                                    </td>
+                                  </tr>
+
+                                  <tr>
+                                    <td>2102</td>
+                                    <td>Jacob Marshall</td>
+                                    <td>Wheeler Dealer UK</td>
+                                    <td>Sam Anderson</td>
+                                    <td>13:56, 08/10/25</td>
+                                    <td>
+                                      <div class="d-flex gap-10 align-items-center justify-content-center">
+                                        <button class="btn btn-green btn-sm">Restore</button>
+                                        <button class="btn btn-red btn-sm">Permanently Delete</button>
+                                      </div>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </div>
+                          </div>
+
+                          <!-- All lead in Progress -->
+                          <div class="tab-pane fade" id="allLeadsInProgress" role="tabpanel"
+                            aria-labelledby="all-in-progress-tab">
+                            <!-- Title Section -->
+
+                            <!-- Table -->
+                            <div class="table-responsive rounded">
+                              <table id="cmsUserAccessTableAllInProgress"
+                                class="table align-middle custom-table lead-center-table table-text-11">
+                                <thead class="head-table">
+                                  <tr>
+                                    <th>&uarr;&darr; #</th>
+                                    <th>Name</th>
+                                    <th>Business Name</th>
+                                    <th>Deleted by</th>
+                                    <th>Time & Date</th>
+                                    <th class="text-center">Actions</th>
+                                  </tr>
+                                </thead>
+
+                                <tbody>
+                                  <tr>
+                                    <td>2102</td>
+                                    <td>Jacob Marshall</td>
+                                    <td>Wheeler Dealer UK</td>
+                                    <td>Sam Anderson</td>
+                                    <td>13:56, 08/10/25</td>
+                                    <td>
+                                      <div class="d-flex gap-10 align-items-center justify-content-center">
+                                        <button class="btn btn-green btn-sm">Restore</button>
+                                        <button class="btn btn-red btn-sm">Permanently Delete</button>
+                                      </div>
+                                    </td>
+                                  </tr>
+
+                                  <tr>
+                                    <td>2102</td>
+                                    <td>Jacob Marshall</td>
+                                    <td>Wheeler Dealer UK</td>
+                                    <td>Sam Anderson</td>
+                                    <td>13:56, 08/10/25</td>
+                                    <td>
+                                      <div class="d-flex gap-10 align-items-center justify-content-center">
+                                        <button class="btn btn-green btn-sm">Restore</button>
+                                        <button class="btn btn-red btn-sm">Permanently Delete</button>
+                                      </div>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </div>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-12">
+            <div class="term-condition-box" id="termsModePanels">
+              <div class="collapse" id="termsPreviewPane" data-bs-parent="#termsModePanels">
+                <div class="card border-0 shadow-sm rounded-4">
+                  <div class="card-body p-3 p-md-4">
+                    <div class="border rounded-4 px-30 py-25" style="max-height: 780px; overflow-y: auto;">
+                      <div class="d-flex justify-content-between align-items-start gap-10 mb-3">
+                        <div>
+                          <h3 class="fw-bold text-primary mb-1">Terms &amp; Conditions</h3>
+                        </div>
+                        <div class="text-end">
+                          <div class="d-inline-flex align-items-center rounded-2 overflow-hidden mb-1">
+                            <img src="../../assets/images/motor-space-blue-logo.png" class="img-fluid" alt="logo">
+                          </div>
+                          <div class="text-primary text-12-primary fst-italic mt-2">V1.1 - 12/03/2025</div>
+                        </div>
+                      </div>
+
+                      <div class="term-condition-box text-dark">
+                        <ol class="ps-3 mb-0">
+                          <li class="mb-3">
+                            <div class="fw-medium mb-2 text-12">Lorem Introduction</div>
+                            <p class="mb-0 text-12">
+                              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                              ut labore et dolore magna aliqua. Viverra aliquet eget sit amet tellus cras adipiscing
+                              enim.
+                            </p>
+                          </li>
+                          <li class="mb-3">
+                            <div class="fw-medium mb-2 text-12">Ipsum Acceptance</div>
+                            <p class="mb-2 text-12">
+                              Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                              commodo consequat. Aenean euismod elementum nisi quis eleifend quam adipiscing vitae.
+                            </p>
+                            <p class="mb-0 text-12">
+                              Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                              nulla pariatur. Gravida neque convallis a cras semper auctor neque vitae.
+                            </p>
+                          </li>
+                          <li class="mb-3">
+                            <div class="fw-medium mb-2 text-12">Dolor Usage</div>
+                            <p class="mb-0 text-12">
+                              Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                              nulla pariatur. Gravida neque convallis a cras semper auctor neque vitae.
+                            </p>
+                          </li>
+                          <li class="mb-3">
+                            <div class="fw-medium mb-2 text-12">Sit Content</div>
+                            <p class="mb-2 text-12">
+                              Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit
+                              anim id est laborum. Sed viverra tellus in hac habitasse platea dictumst.
+                            </p>
+                            <p class="mb-0 text-12">
+                              Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                              commodo consequat. Aenean euismod elementum nisi quis eleifend quam adipiscing vitae.
+                            </p>
+                          </li>
+                          <li class="mb-3">
+                            <div class="fw-medium mb-2 text-12">Amet Submissions</div>
+                            <p class="mb-2 text-12">
+                              Lorem donec massa sapien faucibus et molestie ac feugiat sed. Tellus integer feugiat
+                              scelerisque varius morbi enim nunc faucibus a.
+                            </p>
+                            <p class="mb-0 text-12">
+                              Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                              nulla pariatur. Gravida neque convallis a cras semper auctor neque vitae.
+                            </p>
+                          </li>
+                          <li class="mb-3">
+                            <div class="fw-medium mb-2 text-12">Consectetur Liability</div>
+                            <p class="mb-0 text-12">
+                              Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque
+                              laudantium. Tortor dignissim convallis aenean et tortor at risus viverra.
+                            </p>
+                          </li>
+                          <li class="mb-3">
+                            <div class="fw-medium mb-2 text-12">Adipiscing Links</div>
+                            <p class="mb-0 text-12">
+                              At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium.
+                              Eget magna fermentum iaculis eu non diam phasellus vestibulum.
+                            </p>
+                          </li>
+                          <li class="mb-0">
+                            <div class="fw-medium mb-2 text-12">Elit Termination</div>
+                            <p class="mb-0 text-12">
+                              Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus.
+                              Nisl nunc mi ipsum faucibus vitae aliquet nec ullamcorper.
+                            </p>
+                          </li>
+                        </ol>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  
+   <!-- jQuery library js -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/jquery.dataTables.min.js"></script>
+  <script src="../../assets/js/data-table.js"></script>
+  <script src="../../assets/js/flatpickr.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- main js -->
+  <script src="../../assets/js/tables.js"></script>
+  <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/routing.js"></script>
+</body>
+
+</html>
