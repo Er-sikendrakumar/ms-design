@@ -9,20 +9,17 @@
   <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
   <!-- Fontawesome css -->
   <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
   <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+
   <!-- BootStrap css -->
   <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
   <!-- main css -->
-  <link rel="stylesheet" href="../../assets/css/data-tables.css">
   <link rel="stylesheet" href="../../assets/css/style.css">
-  
   <link rel="stylesheet" href="../../assets/css/lead-center.css">
   <link rel="stylesheet" href="../../assets/css/lead-trader.css">
-  <link rel="stylesheet" href="../../assets/css/create-form.css">
   <link rel="stylesheet" href="../../assets/css/popup.css">
-  <link rel="stylesheet" href="../../assets/css/account-admin.css">
   <link rel="stylesheet" href="../../assets/css/responsive.css">
-
 </head>
 
 <body>
@@ -31,12 +28,12 @@
       <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
     </button>
     <div>
-      <a href="../management/location-marketplace.html" class="sidebar-logo">
+      <a href="#" class="sidebar-logo">
         <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
         <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
       </a>
     </div>
-    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between  gap-5">
       <div class="accordion" id="leadTraderMenu">
         <div class="accordion-item">
           <h2 class="accordion-header" id="headingBuyVehicles">
@@ -49,34 +46,34 @@
             <div class="accordion-body">
               <ul class="sidebar-menu" id="sidebar-menu">
                 <li>
-                  <a href="../marketplace/marketplace.html">
+                  <a href="#" class="active">
                     <img src="../../assets/images/side-menu/marketplace.svg" alt="">
                     <span>Marketplace</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../pending-purchases/pending-purchase-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/purchased.svg" alt="">
                     <span>Pending Purchases</span>
                     <span class="count">4</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../offer-sent/offer-sent-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/sent.svg" alt="">
                     <span>Offers Sent</span>
                     <span class="count blue-count">11</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../counteroffer-received/counteroffer-received-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/received.svg" alt="">
                     <span>Counters Received</span>
                     <span class="count">2</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../purchased-vehicles/purchase-vehicles-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/purchased.svg" alt="">
                     <span>Purchased Vehicles</span>
                     <span class="count blue-count">52</span>
@@ -88,8 +85,8 @@
         </div>
         <div class="accordion-item">
           <h2 class="accordion-header" id="headingSellVehicles">
-            <button class="accordion-button" type="button" data-bs-toggle="collapse"
-              data-bs-target="#collapseSellVehicles" aria-expanded="true" aria-controls="collapseSellVehicles">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseSellVehicles" aria-expanded="false" aria-controls="collapseSellVehicles">
               <img src="../../assets/images/sell-cars-white.png" alt="Sell Vehicles"> <span>Sell Vehicles</span>
             </button>
           </h2>
@@ -97,42 +94,42 @@
             <div class="accordion-body">
               <ul class="sidebar-menu" id="sidebar-menu2">
                 <li>
-                  <a href="../active-listing/active-listings-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
                     <span>Active Listings</span>
                     <span class="count blue-count">12</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../pending-sales/pending-sales-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/purchased.svg" alt="">
                     <span>Pending Purchases</span>
                     <span class="count">4</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../offers-received/offers-received-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/received.svg" alt="">
                     <span>Offers Received</span>
                     <span class="count">9</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../counteroffer-sent/counteroffer-sent-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/sent.svg" alt="">
                     <span>Counters Sent</span>
                     <span class="count">2</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../sold-vehicles/sold-vehicles-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/purchased.svg" alt="">
                     <span>Sold Vehicles</span>
                     <span class="count blue-count">83</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../draft/draft-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/cars-white.svg" alt="">
                     <span>Draft</span>
                     <span class="count blue-count">9</span>
@@ -144,8 +141,8 @@
         </div>
         <div class="accordion-item">
           <h2 class="accordion-header" id="headingManagement">
-            <button class="accordion-button" type="button" data-bs-toggle="collapse"
-              data-bs-target="#collapseManagement" aria-expanded="true" aria-controls="collapseManagement">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseManagement" aria-expanded="false" aria-controls="collapseManagement">
               <img src="../../assets/images/management-white.png" alt="Management"> <span>Management</span>
             </button>
           </h2>
@@ -153,14 +150,28 @@
             <div class="accordion-body">
               <ul class="sidebar-menu">
                 <li>
-                  <a href="../approvals/approvals.html">
+                  <a href="javascript:void(0)">
+                    <img src="../../assets/images/side-menu/home.svg" alt="">
+                    <span>Locations</span>
+                    <span class="count blue-count">3</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">
                     <img src="../../assets/images/side-menu/approval.svg" alt="">
                     <span>Approvals</span>
                     <span class="count">3</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../settings/setting.html">
+                  <a href="javascript:void(0)">
+                    <img src="../../assets/images/side-menu/file.svg" alt="">
+                    <span>Fees & Invoices</span>
+                    <span class="count">3</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">
                     <img src="../../assets/images/side-menu/settings.svg" alt="">
                     <span>Settings</span>
                   </a>
@@ -173,35 +184,33 @@
     </div>
   </aside>
 
-
-
-
   <main class="dashboard-main market-data">
     <div class="navbar-header">
       <div class="row align-items-center justify-content-between">
         <div class="col-auto">
-          <div class="d-flex flex-wrap align-items-center gap-15">
+          <div class="d-flex flex-wrap align-items-center gap-4">
             <button type="button" class="sidebar-toggle">
               <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
             </button>
             <button type="button" class="sidebar-mobile-toggle">
               <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
             </button>
-            <h1 class="mb-0">Locations Popup</h1>
+            <h1 class="mb-0">Pending Purchases</h1>
           </div>
         </div>
         <div class="col-auto">
           <div class="d-flex flex-wrap align-items-center gap-10">
-            <h5 class="mb-0"> James Johnson </h5>
-            <a href=" $1 " class="notification notification-trigger"><img src="../../assets/images/notification.svg" alt="notification">
-              <div class="notification-popup notification-green">
+            <h5 class="mb-0">John Smith | <span class="text-orange">KangarooUK</span></h5>
+            <a href="#" class="notification notification-trigger"><img src="../../assets/images/notification.svg"
+                alt="notification">
+              <div class="notification-popup notification-blue">
                 <div class="notification-card">
                   <button class="btn-close"></button>
                   <div class="notification-title">
-                    Vehicle Sold!
+                    Message Sent
                   </div>
                   <div class="notification-desc">
-                    <strong>Make, Model</strong> - you have successfully sold this vehicle.
+                    <strong>Suzuki Swift (£15,599)</strong> – The recipient will receive your message.
                   </div>
                 </div>
               </div>
@@ -211,22 +220,723 @@
       </div>
     </div>
 
-lt_render_html_fragment(__DIR__ . '/locations-popup.html');
+    <div class="dashboard-main-body">
+      <div class="container">
 
+        <div class="row">
+          <div class="col-8">
+            <!-- popup1  -->
+            <h2 class="pt-30">Create a Team Member</h2>
+            <div class="freeze-cms-popup   " style="max-width: 800px;">
+              <div class=" px-3 update-listing ">
+                <div class="d-flex text-start pt-3 pb-3 gap-10 align-items-center  border-bottom">
+                  <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="21" viewBox="0 0 12 21" fill="none">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M0.477123 9.33352L9.69575 1.7059e-06L12 2.33297L3.9335 10.5L12 18.667L9.69575 21L0.477123 11.6665C0.171621 11.3571 -1.02766e-06 10.9375 -9.8941e-07 10.5C-9.51163e-07 10.0625 0.171621 9.64292 0.477123 9.33352Z"
+                        fill="#0137A1" />
+                    </svg>
+                  </div>
+                  <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 27 27" fill="none">
+                      <path
+                        d="M14.85 12.15V6.75H12.15V12.15H6.75V14.85H12.15V20.25H14.85V14.85H20.25V12.15H14.85ZM13.5 27C9.91958 27 6.4858 25.5777 3.95406 23.0459C1.42232 20.5142 0 17.0804 0 13.5C0 9.91958 1.42232 6.4858 3.95406 3.95406C6.4858 1.42232 9.91958 0 13.5 0C17.0804 0 20.5142 1.42232 23.0459 3.95406C25.5777 6.4858 27 9.91958 27 13.5C27 17.0804 25.5777 20.5142 23.0459 23.0459C20.5142 25.5777 17.0804 27 13.5 27Z"
+                        fill="#FF6A00" />
+                    </svg>
+                  </div>
+                  <h2 class="text-primary-700 text-26 text-bold  border-0 p-0 m-0">Create a Team Member</h2>
+                </div>
+
+                <div class="justify-content-start  py-2 d-flex">
+                  <img src="../../assets/images/lead/settings.svg" alt="">
+                  <h6 class="text-primary ps-2 pt-2 fw-semibold  text-18">Personal Details</h6>
+                </div>
+
+                <div class="row gy-3 gx-5">
+                  <div class="col-6 text-start">
+                    <label class="form-label text-14 fw-medium">First Name <span class="required">*</span></label>
+                    <input type="text" class="form-control  " />
+                  </div>
+
+                  <div class="col-6 text-start">
+                    <label class="form-label text-14 fw-medium">Email Address <span class="required">*</span></label>
+                    <input type="email" class="form-control " />
+                  </div>
+
+                  <div class="col-6 text-start">
+                    <label class="form-label text-14 fw-medium">Last Name <span class="required">*</span></label>
+                    <input type="text" class="form-control " />
+                  </div>
+
+                  <div class="col-6 text-start">
+                    <label class="form-label text-14 fw-medium">Contact Number <span class="required">*</span></label>
+                    <input type="text" class="form-control " />
+                  </div>
+
+                  <div class="col-6  text-start">
+                    <label class="form-label text-14 fw-medium">Password <span class="required">*</span></label>
+                    <input type="password" class="form-control " />
+                  </div>
+
+                  <div class="col-6 text-start">
+                    <label class="form-label text-14 fw-medium">Confirm Password <span class="required">*</span></label>
+                    <input type="password" class="form-control " />
+                  </div>
+                </div>
+                <div class="justify-content-start mt-3 py-2 d-flex">
+                  <img src="../../assets/images/lead/settings.svg" alt="">
+                  <h6 class="text-primary ps-2 pt-2 fw-semibold  text-18">Nominate Role</h6>
+                </div>
+                <p class="text-secondary-light text-12 fw-medium text-start m-0">Specify the role this member will play
+                  on your team.</p>
+
+                <label class="form-label justify-content-start text-14 fw-medium m-0 mt-3 mb-1">Team Role</label>
+                <div class="d-flex col-6">
+                  <select class="form-select text-secondary-light text-14 role-select">
+                    <option selected>Account Admin</option>
+                    <option>Manager</option>
+                    <option>Reviewer</option>
+                    <option>Support</option>
+                  </select>
+
+                  <div class="col-2">
+                    <button href="#" class="btn btn-view text-12 ms-2">Role Breakdowns</button>
+                  </div>
+                </div>
+                <div class="justify-content-start align-items-center mt-3 py-2 d-flex">
+                  <img src="../../assets/images/home-orange.png " class="h-20-px" alt="">
+                  <h6 class="text-primary ps-2 pt-2 fw-semibold  text-18">Branch Assignment</h6>
+                </div>
+                <label class="form-label justify-content-start text-14 fw-medium m-0 mt-1 mb-1">Assign
+                  Location(s)</label>
+                <div class="d-flex col-5">
+                  <select class="form-select text-secondary-light text-14 role-select">
+                    <option selected>Account Admin</option>
+                    <option>Manager</option>
+                    <option>Reviewer</option>
+                    <option>Support</option>
+                  </select>
+                </div>
+                <div class="d-flex justify-content-between">
+                  <div class="form-check mb-3 w-40 custom-option">
+                    <div class="d-flex  mt-15">
+                      <input class="form-check-input border-secondary-light radio-check mt-2" type="radio"
+                        name="derivative" id="opt1" checked />
+                      <label class="form-check-label text-12 fw-medium ps-2" for="opt1">
+                        By ticking this box, you confirm that you’ve read and
+                        agreed to the Motorspace Terms & Conditions
+                      </label>
+                    </div>
+                    <a href="#" class="text-primary text-12 fw-semibold ps-4">Click for Full T&Cs
+                    </a>
+                  </div>
+                  <div class=" gap-1 pt-20">
+                    <button type="button" class="btn btn-green  " data-bs-dismiss="modal">Create</button>
+                  </div>
+                </div>
+
+              </div>
+
+
+
+            </div>
+
+          </div>
+          <div class="row">
+            <!-- popup 2  -->
+            <h2 class="pt-30">Team Role Breakdowns</h2>
+
+            <div class="freeze-cms-popup team-role-breakdowns-popup ps-5 pe-5 " style="max-width: 90% !important">
+              <div class=" update-listing ">
+
+                <div class="w-100 d-flex text-start pt-3 pb-3 align-items-center  border-bottom">
+                  <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="21" viewBox="0 0 12 21" fill="none">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M0.477123 9.33352L9.69575 1.7059e-06L12 2.33297L3.9335 10.5L12 18.667L9.69575 21L0.477123 11.6665C0.171621 11.3571 -1.02766e-06 10.9375 -9.8941e-07 10.5C-9.51163e-07 10.0625 0.171621 9.64292 0.477123 9.33352Z"
+                        fill="#0137A1" />
+                    </svg>
+                  </div>
+                  <h2 class="text-primary-700 text-26 text-bold  border-0 p-0 m-0 ms-3">Team Role Breakdowns</h2>
+                </div>
+
+                <!-- Content -->
+                <div class="p-3 p-md-4">
+                  <div class="row g-4">
+
+                    <!-- Account Admin -->
+                    <div class="col-12 col-md-6 col-lg-3 role-card">
+                      <h6 class="text-18 fw-semibold">Account Admin</h6>
+                      <p class="text-12 text-secondary text-start mb-2">
+                        This role manages your invoices and Motorspace fee payments. Free
+                        range to view and monitor all team listings,
+                        sales and purchases, upload vehicles docs and even list vehicles for
+                        fellow Team Members.
+                      </p>
+
+                      <ul>
+                        <li class="d-flex mt-15">
+                          <img src="../../assets/images/lead/check-green.png" class="h-16-px" alt="">
+                          <p class="text-green text-start text-14 ms-2">Manage Fees & Invoices</p>
+                        </li>
+                        <li class="d-flex mt-15">
+                          <img src="../../assets/images/lead/check-green.png" class="h-16-px" alt="">
+                          <p class="text-green text-start text-14 ms-2">Upload Vehicle Documents</p>
+                        </li>
+                        <li class="d-flex mt-15">
+                          <img src="../../assets/images/lead/check-green.png" class="h-16-px" alt="">
+                          <p class="text-green text-start text-14 ms-2">List Vehicles (For Team Members)</p>
+                        </li>
+
+                      </ul>
+                    </div>
+
+                    <!-- Sales Team (Tier 1) -->
+                    <div class="col-12 col-md-6 col-lg-3 gx-5 role-card">
+                      <h6 class="text-18 fw-semibold">Sales Team (Tier 1)</h6>
+                      <p class="text-12 text-secondary text-start mb-2">
+                        The Team Members that you can rely on the most. All permissions for buying, bidding and selling
+                        vehicles. Complete control, no approvals required.
+                      </p>
+
+                      <ul class="mt-4">
+                        <li class="d-flex mt-15">
+                          <img src="../../assets/images/lead/check-green.png" class="h-16-px" alt="">
+                          <p class="text-green text-start text-14 ms-2">List Vehicles</p>
+                        </li>
+                        <li class="d-flex mt-15">
+                          <img src="../../assets/images/lead/check-green.png" class="h-16-px" alt="">
+                          <p class="text-green text-start text-14 ms-2">Sell Vehicles</p>
+                        </li>
+                        <li class="d-flex mt-15">
+                          <img src="../../assets/images/lead/check-green.png" class="h-16-px" alt="">
+                          <p class="text-green text-start text-14 ms-2">Purchase Vehicles</p>
+                        </li>
+                        <li class="d-flex mt-15">
+                          <img src="../../assets/images/lead/check-green.png" class="h-16-px" alt="">
+                          <p class="text-green text-start text-14 ms-2">Send Offers</p>
+                        </li>
+                        <li class="d-flex mt-15">
+                          <img src="../../assets/images/lead/check-green.png" class="h-16-px" alt="">
+                          <p class="text-green text-start text-14 ms-2">Adjust Prices</p>
+                        </li>
+
+                      </ul>
+                    </div>
+
+                    <!-- Sales Team (Tier 2) -->
+                    <div class="col-12 col-md-6 col-lg-3 gx-5  role-card">
+                      <h6 class="text-18 fw-semibold">Sales Team (Tier 2)</h6>
+                      <p class="text-12 text-secondary text-start mb-2">
+                        This role gives your Team Members free range to buy, bid and sell vehicles, along with your
+                        approval. Be notified whenever a decision needs to be made, and guide them to a profit every
+                        time.
+                      </p>
+
+                      <ul>
+                        <li class="d-flex mt-15">
+                          <img src="../../assets/images/check-orange.png" class="h-16-px" alt="">
+                          <p class="text-orange text-start text-14 ms-2">List Vehicles - with Approval</p>
+                        </li>
+                        <li class="d-flex mt-15">
+                          <img src="../../assets/images/check-orange.png" class="h-16-px" alt="">
+                          <p class="text-orange text-start text-14 ms-2">Sell Vehicles - with Approval</p>
+                        </li>
+                        <li class="d-flex mt-15">
+                          <img src="../../assets/images/check-orange.png" class="h-16-px" alt="">
+                          <p class="text-orange text-start text-nowrap text-14 ms-2">Purchase Vehicles - with Approval
+                          </p>
+                        </li>
+                        <li class="d-flex mt-15">
+                          <img src="../../assets/images/check-orange.png" class="h-16-px" alt="">
+                          <p class="text-orange text-start text-14 ms-2">Send Offers - with Approval</p>
+                        </li>
+                        <li class="d-flex mt-15">
+                          <img src="../../assets/images/check-orange.png" class="h-16-px" alt="">
+                          <p class="text-orange text-start text-14 ms-2">Adjust Prices - with Approval</p>
+                        </li>
+
+
+                      </ul>
+                    </div>
+
+                    <!-- Sales Team (Tier 3) -->
+                    <div class="col-12 col-md-6 col-lg-3 role-card">
+                      <h6 class="text-18 fw-semibold">Sales Team (Tier 3)</h6>
+                      <p class="text-12 text-secondary text-start mb-2">
+                        This role gives a Team Member the sole purpose of finding vehicles that are worth buying or
+                        making an offer for. They can advise purchases and send Offer Proposals for your consideration.
+                      </p>
+
+                      <ul>
+                        <li class="d-flex mt-15">
+                          <img src="../../assets/images/lead/check-green.png" class="h-16-px" alt="">
+                          <p class="text-green text-start text-14 ms-2">List Vehicles - with Approval</p>
+                        </li>
+
+
+
+                      </ul>
+                    </div>
+
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+
+          <div class="row text-center">
+            <div class="col-6">
+
+              <!-- popup popups -->
+              <h2 class="pt-30">Account Created!</h2>
+              <div class="freeze-cms-popup text-center">
+                <div class="freeze-cms-cont">
+                  <h2 class="text-orange text-20 border-0">Account Created!</h2>
+                  <p class="text-black fw-medium text-14 w-60">
+                    The new log in details have been sent
+                    to the email provided.
+                  </p>
+                  <p class="text-black fw-medium text-14 w-80">
+                    The new Team Member will approve their personal
+                    information and reset their password upon log in.
+                  </p>
+                  <p class="text-14 fw-medium w-60">They will need to complete this in order
+                    to activate the account.
+                  </p>
+                </div>
+                <div class="freeze-popup-actions w-100 d-flex gap-10">
+                  <button type="button" class="btn freeze-cancel-btn w-100 text-secondary-light"
+                    data-bs-dismiss="modal">
+                    okay
+                  </button>
+
+                </div>
+              </div>
+
+            </div>
+
+            <div class="col-6">
+              <!-- popup  -->
+              <h2 class="pt-30">Existing Account Admin</h2>
+              <div class="freeze-cms-popup text-center">
+                <div class="freeze-cms-cont">
+                  <h2 class="text-blue text-20 border-0">Existing Account Admin</h2>
+
+                  <div class="existing-account-admin mb-20">
+                    <div>
+                      <img src="../../assets/images/security.png" class="h-40-px" alt="">
+                    </div>
+                    <div class="text-start ms-3">
+                      <h6 class="mb-1 fw-semibold">Matilda Jones</h6>
+                      <div class="text-14 d-flex">
+                        <p class="text-warning fw-semibold">KangarooUK</p>
+                        <p class="mx-1 text-muted">|</p>
+                        <p class="text-primary fw-semibold">Account Admin</p>
+                      </div>
+                    </div>
+
+                  </div>
+
+                  <p class="text-black fw-medium text-14">
+                    An Account Admin with the email
+                  </p>
+                  <p class="text-14 fw-semibold ">account@kangarooukcars.com</p>
+                  <p class="text-14 fw-medium w-60 ">
+                    already exists. Do you wish to add this Account Admin to your team?
+                  </p>
+                </div>
+                <div class="freeze-popup-actions w-100 d-flex gap-10">
+                  <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                    Cancel
+                  </button>
+                  <button type="button" class="btn text-blue freeze-submit-btn w-50">
+                    Add to Team
+                  </button>
+                </div>
+              </div>
+
+            </div>
+
+
+          </div>
+
+          <div class="row text-center">
+            <div class="col-6">
+              <!-- popup -->
+              <h2 class="pt-30 text-center">Team Member Actions</h2>
+              <div class="freeze-cms-popup bg-light text-center">
+                <div class="freeze-cms-cont update-listing">
+                  <h2 class="border-0 text-primary">Team Member Actions</h2>
+                </div>
+                <div class="freeze-popup-actions flex-column mt-0">
+                  <button type="button" class="btn bg-white text-black text-14 fw-medium w-100" data-bs-dismiss="modal">
+                    Edit Profile
+                  </button>
+                  <button type="button" class="btn bg-white text-blue text-14 fw-medium mt-1 w-100"
+                    data-bs-dismiss="modal">
+                    Freeze Account
+                  </button>
+                  <button type="button" class="btn bg-white text-red text-14 fw-medium mt-1 w-100">
+                    Delete Account
+                  </button>
+                </div>
+              </div>
+
+            </div>
+
+            <div class=" col-6">
+              <h2 class="pt-30">Delete Account?</h2>
+              <div class="freeze-cms-popup text-center">
+                <div class="freeze-cms-cont">
+                  <h2 class="text-red">Delete Account?</h2>
+                  <p class="text-black fw-medium text-14 w-90">
+                    Deleting this account will permanently remove all of the
+                    Member’s data, listings, and history from Motorspace.
+                  </p>
+                  <p class="text-black fw-bold text-14">
+                    This action cannot be undone.
+                  </p>
+                </div>
+                <div class="freeze-popup-actions w-100 d-flex gap-10">
+                  <button type="button" class="btn freeze-cancel-btn w-50 text-12" data-bs-dismiss="modal">
+                    Cancel
+                  </button>
+                  <button type="button" class="btn freeze-submit-btn w-50">
+                    Delete Account
+                  </button>
+                </div>
+              </div>
+
+            </div>
+
+
+          </div>
+
+          <div class="row text-center">
+            <div class="col-6">
+              <h2 class="pt-30">Delete Account?</h2>
+              <div class="freeze-cms-popup text-center">
+                <div class="freeze-cms-cont">
+                  <h2 class="text-red">Delete Account?</h2>
+                  <p class="text-black fw-medium text-14">
+                    Are you sure you wish to delete this account?
+                  </p>
+                  <p class="text-black fw-bold text-14">
+                    This action cannot be undone.
+                  </p>
+                  <div class="text-start popup-mw-badge pt-20">
+                    <div class="form-check mb-3 custom-option">
+                      <div class="d-flex ">
+                        <input class="form-check-input radio-check mt-2" type="radio" name="derivative" id="opt1"
+                          checked />
+                        <label class="form-check-label text-12 fw-medium ps-2" for="opt1">
+                          By ticking this box, you confirm that you’ve read and
+                          agreed to the Motorspace Terms & Conditions
+                        </label>
+                      </div>
+                      <a href="#" class="text-primary text-12 fw-semibold ps-4 ">Click for
+                        Full
+                        T&Cs
+                      </a>
+
+                    </div>
+
+                  </div>
+                </div>
+                <div class="freeze-popup-actions w-100 d-flex gap-10">
+                  <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                    Cancel
+                  </button>
+                  <button type="button" class="btn freeze-submit-btn w-50 text-red">
+                    Delete Account
+                  </button>
+                </div>
+              </div>
+
+
+            </div>
+
+            <div class="col-6">
+              <h2 class="pt-30">Freeze Account?</h2>
+              <div class="freeze-cms-popup text-center">
+                <div class="freeze-cms-cont">
+                  <h2 class="text-blue">Freeze Account?</h2>
+                  <p class="text-black fw-medium text-14">
+                    Freezing this account will pause all activity.
+                  </p>
+                  <p class="text-black fw-medium  text-14">
+                    The user can still access their account but cannot perform
+                    any actions until you unfreeze them. To unfreeze the account,
+                    just return to ‘Member Actions’ and reactivate it from there.
+                  </p>
+
+
+                </div>
+                <div class="freeze-popup-actions w-100 d-flex gap-1 ">
+                  <button type="button" class="btn freeze-cancel-btn w-50 text-12" data-bs-dismiss="modal">
+                    Cancel
+                  </button>
+                  <button type="button" class="btn freeze-submit-btn w-50 text-blue text-12">
+                    Freeze Account
+                  </button>
+                </div>
+              </div>
+
+
+            </div>
+
+
+          </div>
+
+          <div class="row text-center">
+
+            <div class="col-6">
+              <h2 class="pt-30 text-center">Team Member Actions</h2>
+              <div class="freeze-cms-popup bg-light text-center">
+                <div class="freeze-cms-cont update-listing">
+                  <h2 class="border-0 text-primary">Team Member Actions</h2>
+                </div>
+                <div class="freeze-popup-actions mt-0 flex-column">
+                  <button type="button" class="btn bg-white text-black text-14 fw-medium w-100" data-bs-dismiss="modal">
+                    Edit Profile
+                  </button>
+                  <button type="button" class="btn bg-white text-blue text-14 fw-semibold w-100"
+                    data-bs-dismiss="modal">
+                    <div class="blue-badge">
+                      <img src="../../assets/images/snow.png" alt="">
+                      Frozen
+                    </div>
+                    Unfreeze Account
+                  </button>
+                  <button type="button" class="btn bg-white text-red text-14 fw-medium w-100">
+                    Delete Account
+                  </button>
+                </div>
+              </div>
+
+            </div>
+
+            <div class=" col-6">
+              <h2 class="pt-30 text-center">Team Member Actions</h2>
+              <div class="freeze-cms-popup bg-light text-center">
+                <div class="freeze-cms-cont update-listing">
+                  <h2 class="border-0 text-primary">Team Member Actions</h2>
+                </div>
+                <div class="freeze-popup-actions mt-0 flex-column">
+                  <button type="button" class="btn bg-white text-black text-14 fw-medium w-100" data-bs-dismiss="modal">
+                    Edit Profile
+                  </button>
+                  <button type="button" class="btn bg-white text-blue text-14 fw-medium w-100"
+                    data-bs-dismiss="modal">
+                    Freeze Account Admin
+                  </button>
+                  <button type="button" class="btn bg-white text-red text-14 fw-medium w-100">
+                    Delete Account Admin
+                  </button>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="row text-center">
+            <div class="col-6">
+              <!-- popup-->
+              <h2 class="pt-30">Matilda Jones</h2>
+              <div class="freeze-cms-popup  align-items-center ">
+                <div class=" px-3 update-listing ">
+                  <div class="d-flex align-items-center   p-2 m-3  ">
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="21" viewBox="0 0 12 21" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M0.477123 9.33352L9.69575 1.7059e-06L12 2.33297L3.9335 10.5L12 18.667L9.69575 21L0.477123 11.6665C0.171621 11.3571 -1.02766e-06 10.9375 -9.8941e-07 10.5C-9.51163e-07 10.0625 0.171621 9.64292 0.477123 9.33352Z"
+                            fill="#0137A1" />
+                        </svg>
+                      </div>
+                      <img src="../../assets/images/security.png" class="w-40-px ms-3" alt="">
+                      <div class="text-start ms-3 ">
+                        <h2 class=" text-28 text-black fw-semibold border-0 m-0 p-0">Matilda Jones</h2>
+                        <p class="text-blue text-14 text-start mb-0">Account Admin</p>
+                      </div>
+                    </div>
+
+
+                  </div>
+
+                  <div class="row gy-3 gx-5">
+                    <div class=" text-start w-80">
+                      <label class="form-label text-14 fw-medium">First Name </label>
+                      <input type="text" class="form-control  " placeholder="Matilda" />
+                    </div>
+
+                    <div class="text-start w-80">
+                      <label class="form-label text-14 fw-medium">Last Name </label>
+                      <input type="email" class="form-control " placeholder="Jones" />
+                    </div>
+
+                    <div class=" text-start w-80">
+                      <label class="form-label text-14 fw-medium">Email Address </label>
+                      <input type="text" class="form-control " placeholder="accounts@kangarooukcars.co.uk" />
+                    </div>
+
+                    <div class=" text-start w-80">
+                      <label class="form-label text-14 fw-medium">Contact Number </label>
+                      <input type="text" class="form-control" placeholder="01213456789" />
+
+                    </div>
+
+                    <div class=" text-start w-80">
+                      <label class="form-label text-14 fw-medium">Team Role</label>
+                      <input type="text" class="form-control" placeholder="Account Admin" />
+
+                    </div>
+                    <button class="btn blue-badge w-auto ms-4 mt-2 p-2 ">Role Breakdowns</button>
+
+                    <div class="  text-start w-80">
+                      <label class="form-label text-14 fw-medium">Assigned Locations (2) </label>
+                      <input type="password" class="form-control " placeholder="KangarooUK Ashby-De-La-Zouch..." />
+                    </div>
+                    <div class="d-flex justify-content-between mt-3">
+                      <div >
+                        <p class="text-14 fw-medium ">Join Date</p>
+                        <p class="text-14 fw-medium ms-1 text-blue">07/11/2025</p>
+                      </div>
+                      <div>
+                        <button class="btn btn-green">Update</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+
+            <div class="col-6">
+              <h2 class="pt-30">Delete Account Admin?</h2>
+              <div class="freeze-cms-popup text-center">
+                <div class="freeze-cms-cont">
+                  <h2 class="text-red">Delete Account Admin?</h2>
+                  <p class="text-black fw-medium text-14">
+                    Deleting this account will permanently remove all of the
+                    Member’s data, listings, and history from Motorspace.
+                  </p>
+                  <p class="text-black fw-bold text-14">
+                    This action cannot be undone.
+                  </p>
+                </div>
+                <div class="freeze-popup-actions w-100 d-flex gap-10">
+                  <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                    Cancel
+                  </button>
+                  <button type="button" class="btn freeze-submit-btn w-50 text-red">
+                    Delete Account Admin
+                  </button>
+                </div>
+              </div>
+            </div>
+
+
+
+          </div>
+
+
+
+          <div class="row text-center">
+
+            <div class="col-6">
+              <h2 class="pt-30">Delete Account?</h2>
+              <div class="freeze-cms-popup text-center">
+                <div class="freeze-cms-cont">
+                  <h2 class="text-red">Delete Account?</h2>
+                  <p class="text-black fw-medium text-14">
+                    Are you sure you wish to delete this account?
+                  </p>
+                  <p class="text-black fw-bold text-14">
+                    This action cannot be undone.
+                  </p>
+                  <div class="text-start popup-mw-badge pt-20">
+                    <div class="form-check mb-3 custom-option">
+                      <div class="d-flex ">
+                        <input class="form-check-input radio-check mt-2" type="radio" name="derivative" id="opt1"
+                          checked />
+                        <label class="form-check-label text-12 fw-medium ps-2" for="opt1">
+                          By ticking this box, you confirm that you’ve read and
+                          agreed to the Motorspace Terms & Conditions
+                        </label>
+                      </div>
+                      <a href="#" class="text-primary text-12 fw-semibold ps-4 ">Click for
+                        Full
+                        T&Cs
+                      </a>
+
+                    </div>
+
+                  </div>
+                </div>
+                <div class="freeze-popup-actions w-100 d-flex gap-10">
+                  <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                    Cancel
+                  </button>
+                  <button type="button" class="btn freeze-submit-btn w-50 text-red">
+                    Delete Account
+                  </button>
+                </div>
+              </div>
+
+
+
+            </div>
+            <div class="col-6">
+              <h2 class="pt-30">Freeze Account Admin?</h2>
+              <div class="freeze-cms-popup text-center">
+                <div class="freeze-cms-cont">
+                  <h2 class="text-blue">Freeze Account Admin?</h2>
+                  <p class="text-black fw-medium text-14">
+                    Freezing this account will pause all activity.
+                  </p>
+                  <p class="text-black fw-medium text-14">
+                    The user can still access their account but cannot perform
+                    any actions until you unfreeze them. To unfreeze the account,
+                    just return to ‘Member Actions’ and reactivate it from there.
+                  </p>
+                </div>
+                <div class="freeze-popup-actions w-100 d-flex gap-10">
+                  <button type="button" class="btn freeze-cancel-btn w-50 text-12" data-bs-dismiss="modal">
+                    Cancel
+                  </button>
+                  <button type="button" class="btn freeze-submit-btn w-50 text-blue text-12">
+                    Freeze Account Admin
+                  </button>
+                </div>
+              </div>
+
+            </div>
+
+
+          </div>
+
+
+
+
+        </div>
+      </div>
+  </main>
 
   <!-- jQuery library js -->
   <script src="../../assets/js/jquery-3.7.1.min.js"></script>
   <script src="../../assets/js/jquery.dataTables.min.js"></script>
   <script src="../../assets/js/data-table.js"></script>
-  <script src="../../assets/js/flatpickr.js"></script>
   <!-- Bootstrap js -->
   <script src="../../assets/js/bootstrap.bundle.min.js"></script>
   <!-- main js -->
-  <script src="../../assets/js/tables.js"></script>
   <script src="../../assets/js/app.js"></script>
-  
-
-  <script src="../../assets/js/routing.js"></script>
+  <script src="../../assets/js/tables.js"></script>
 </body>
 
 </html>

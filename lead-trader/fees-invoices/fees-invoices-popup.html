@@ -9,20 +9,17 @@
   <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
   <!-- Fontawesome css -->
   <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
+  <link rel="stylesheet" href="../../assets/css/data-tables.css">
   <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+
   <!-- BootStrap css -->
   <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
   <!-- main css -->
-  <link rel="stylesheet" href="../../assets/css/data-tables.css">
   <link rel="stylesheet" href="../../assets/css/style.css">
-  
   <link rel="stylesheet" href="../../assets/css/lead-center.css">
   <link rel="stylesheet" href="../../assets/css/lead-trader.css">
-  <link rel="stylesheet" href="../../assets/css/create-form.css">
   <link rel="stylesheet" href="../../assets/css/popup.css">
-  <link rel="stylesheet" href="../../assets/css/account-admin.css">
   <link rel="stylesheet" href="../../assets/css/responsive.css">
-
 </head>
 
 <body>
@@ -31,12 +28,12 @@
       <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
     </button>
     <div>
-      <a href="../management/location-marketplace.html" class="sidebar-logo">
+      <a href="#" class="sidebar-logo">
         <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
         <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
       </a>
     </div>
-    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between  gap-5">
       <div class="accordion" id="leadTraderMenu">
         <div class="accordion-item">
           <h2 class="accordion-header" id="headingBuyVehicles">
@@ -49,34 +46,34 @@
             <div class="accordion-body">
               <ul class="sidebar-menu" id="sidebar-menu">
                 <li>
-                  <a href="../marketplace/marketplace.html">
+                  <a href="#" class="active">
                     <img src="../../assets/images/side-menu/marketplace.svg" alt="">
                     <span>Marketplace</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../pending-purchases/pending-purchase-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/purchased.svg" alt="">
                     <span>Pending Purchases</span>
                     <span class="count">4</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../offer-sent/offer-sent-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/sent.svg" alt="">
                     <span>Offers Sent</span>
                     <span class="count blue-count">11</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../counteroffer-received/counteroffer-received-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/received.svg" alt="">
                     <span>Counters Received</span>
                     <span class="count">2</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../purchased-vehicles/purchase-vehicles-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/purchased.svg" alt="">
                     <span>Purchased Vehicles</span>
                     <span class="count blue-count">52</span>
@@ -88,8 +85,8 @@
         </div>
         <div class="accordion-item">
           <h2 class="accordion-header" id="headingSellVehicles">
-            <button class="accordion-button" type="button" data-bs-toggle="collapse"
-              data-bs-target="#collapseSellVehicles" aria-expanded="true" aria-controls="collapseSellVehicles">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseSellVehicles" aria-expanded="false" aria-controls="collapseSellVehicles">
               <img src="../../assets/images/sell-cars-white.png" alt="Sell Vehicles"> <span>Sell Vehicles</span>
             </button>
           </h2>
@@ -97,42 +94,42 @@
             <div class="accordion-body">
               <ul class="sidebar-menu" id="sidebar-menu2">
                 <li>
-                  <a href="../active-listing/active-listings-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
                     <span>Active Listings</span>
                     <span class="count blue-count">12</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../pending-sales/pending-sales-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/purchased.svg" alt="">
                     <span>Pending Purchases</span>
                     <span class="count">4</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../offers-received/offers-received-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/received.svg" alt="">
                     <span>Offers Received</span>
                     <span class="count">9</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../counteroffer-sent/counteroffer-sent-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/sent.svg" alt="">
                     <span>Counters Sent</span>
                     <span class="count">2</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../sold-vehicles/sold-vehicles-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/purchased.svg" alt="">
                     <span>Sold Vehicles</span>
                     <span class="count blue-count">83</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../draft/draft-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/cars-white.svg" alt="">
                     <span>Draft</span>
                     <span class="count blue-count">9</span>
@@ -144,8 +141,8 @@
         </div>
         <div class="accordion-item">
           <h2 class="accordion-header" id="headingManagement">
-            <button class="accordion-button" type="button" data-bs-toggle="collapse"
-              data-bs-target="#collapseManagement" aria-expanded="true" aria-controls="collapseManagement">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseManagement" aria-expanded="false" aria-controls="collapseManagement">
               <img src="../../assets/images/management-white.png" alt="Management"> <span>Management</span>
             </button>
           </h2>
@@ -153,14 +150,28 @@
             <div class="accordion-body">
               <ul class="sidebar-menu">
                 <li>
-                  <a href="../approvals/approvals.html">
+                  <a href="javascript:void(0)">
+                    <img src="../../assets/images/side-menu/home.svg" alt="">
+                    <span>Locations</span>
+                    <span class="count blue-count">3</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">
                     <img src="../../assets/images/side-menu/approval.svg" alt="">
                     <span>Approvals</span>
                     <span class="count">3</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../settings/setting.html">
+                  <a href="javascript:void(0)">
+                    <img src="../../assets/images/side-menu/file.svg" alt="">
+                    <span>Fees & Invoices</span>
+                    <span class="count">3</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">
                     <img src="../../assets/images/side-menu/settings.svg" alt="">
                     <span>Settings</span>
                   </a>
@@ -173,35 +184,33 @@
     </div>
   </aside>
 
-
-
-
   <main class="dashboard-main market-data">
     <div class="navbar-header">
       <div class="row align-items-center justify-content-between">
         <div class="col-auto">
-          <div class="d-flex flex-wrap align-items-center gap-15">
+          <div class="d-flex flex-wrap align-items-center gap-4">
             <button type="button" class="sidebar-toggle">
               <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
             </button>
             <button type="button" class="sidebar-mobile-toggle">
               <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
             </button>
-            <h1 class="mb-0">Fees Invoices Popup</h1>
+            <h1 class="mb-0">Fees & Invoice</h1>
           </div>
         </div>
         <div class="col-auto">
           <div class="d-flex flex-wrap align-items-center gap-10">
-            <h5 class="mb-0"> James Johnson </h5>
-            <a href=" $1 " class="notification notification-trigger"><img src="../../assets/images/notification.svg" alt="notification">
-              <div class="notification-popup notification-green">
+            <h5 class="mb-0">John Smith | <span class="text-orange">KangarooUK</span></h5>
+            <a href="#" class="notification notification-trigger"><img src="../../assets/images/notification.svg"
+                alt="notification">
+              <div class="notification-popup notification-blue">
                 <div class="notification-card">
                   <button class="btn-close"></button>
                   <div class="notification-title">
-                    Vehicle Sold!
+                    Message Sent
                   </div>
                   <div class="notification-desc">
-                    <strong>Make, Model</strong> - you have successfully sold this vehicle.
+                    <strong>Suzuki Swift (£15,599)</strong> – The recipient will receive your message.
                   </div>
                 </div>
               </div>
@@ -211,22 +220,305 @@
       </div>
     </div>
 
-lt_render_html_fragment(__DIR__ . '/fees-invoices-popup.html');
+    <div class="dashboard-main-body">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col-12">
+            <!-- popup1 popups -->
+            <h2 class="pt-30 text-center">Generate Statement?</h2>
+            <div class="freeze-cms-popup text-center">
+              <div class="freeze-cms-cont mb-4">
+                <h2 class="text-primary-700">Generate Statement?</h2>
+                <p class="text-primary-700 fw-medium text-12">
+                  Generate and send a custom statement to this account.
+                </p>
+              </div>
+              <div class="form-check mb-3 d-flex align-items-center text-12 ms-5">
+                <input class="form-check-input" type="checkbox" id="openBalance" />
+                <label class="form-check-label fw-semibold text-primary" for="openBalance">
+                  Statement of Open Balances (All unpaid invoices)
+                </label>
+              </div>
+              <div class="form-check mb-4 d-flex align-items-center text-12 gap-10 ms-5">
+                <input class="form-check-input" type="checkbox" />
+                <label class="form-check-label fw-semibold text-primary" for="fullStatement">
+                  Full Statement (All invoices)
+                </label>
+              </div>
+              <h6 class="fw-semibold text-primary mb-3 d-flex mt-10 align-items-center text-12 gap-10 ms-5">
+                Select a custom time scale
+              </h6>
+              <div class="date-filter-bar d-flex align-items-center gap-1 m-auto ">
+                <div class="line-height-0"> <img src="../../assets/images/calender.svg" alt="calender"></div>
+                <div class="date-field d-flex align-items-center gap-1 border-1 border-gray">
+                  <label for="startDate"
+                    class="form-label text-nowrap text-12 mb-0 text-uppercase text-primary-700">Start: </label>
+                  <input type="text" id="startDate" class="form-control custom-date" placeholder="Select Date">
+                </div>
 
+                <div class="date-field d-flex align-items-center gap-1 border-1 border-gray">
+                  <label for="endDate"
+                    class="form-label text-nowrap text-12 text-500 mb-0 text-uppercase text-primary-700">End:
+                  </label>
+                  <input type="text" id="endDate" class="form-control custom-date" placeholder="Select Date">
+                </div>
+              </div>
+
+              <div class="freeze-popup-actions">
+                <button type="button" class="btn freeze-cancel-btn w-50 text-primary-700" data-bs-dismiss="modal">
+                  Cancel</button><button type="button" class="btn freeze-submit-btn w-50 text-primary-700">
+                  Generate
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-12">
+              <h2 class="pt-30 text-center">PREVIEW</h2>
+              <div class="freeze-cms-popup text-center">
+                <div class="freeze-cms-cont border-bottom" style="max-width: calc(100% - 48px);">
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <!--   Logo -->
+                    <img src="../../assets/images/MotorS.jpg" alt="Logo" style="height: 25px">
+                    <h5 class="fw-bold text-primary-700 mb-0 text-18">
+                      STATEMENT
+                    </h5>
+                  </div>
+                </div>
+                <div class="mx-4 border-bottom pb-2 text-12 text-primary-700 pt-3">
+                  <div class="row">
+                    <div class="col-md-6 text-start">
+                      <strong>BILL TO:</strong><br>
+                      Business Name<br>
+                      Address Line 1<br>
+                      Address Line 2<br>
+                      City / Town<br>
+                      Postcode
+                    </div>
+                    <div class="col-md-6 text-md-end small-text">
+                      <div class="d-inline-flex justify-content-between min-w-150 border-bottom pb-1">
+                        Date:<strong>23/06/2025</strong>
+                      </div>
+                      <br>
+                      <div class="d-inline-flex justify-content-between min-w-150 border-bottom pb-1">
+                        Statement No:<strong>12345</strong>
+                      </div>
+                      <br>
+                      <div class="d-inline-flex justify-content-between min-w-150 pb-1">
+                        Account ID:<strong>0158</strong>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="mx-4 text-10">
+                  <h6 class="fw-bold text-start text-primary-700 border-bottom mt-2 pb-2">
+                    INVOICES
+                  </h6>
+                  <!-- Table -->
+                  <div class="table-responsive">
+                    <table class="table invoice-table table-sm text-start align-middle mb-0">
+                      <thead class="bg-light">
+                        <tr class=" small">
+                          <th>DATE</th>
+                          <th>INVOICE</th>
+                          <th>DESCRIPTION</th>
+                          <th class="text-end">FEE</th>
+                          <th class="text-end">VAT</th>
+                          <th class="text-end">TOTAL</th>
+                        </tr>
+                      </thead>
+                      <tbody class="small">
+                        <tr>
+                          <td>80/6/2025</td>
+                          <td>MS-1234</td>
+                          <td>Make &amp; Model (AB12 DEF)</td>
+                          <td class="text-end">£150.00</td>
+                          <td class="text-end">£30.00</td>
+                          <td class="text-end fw-semibold">£180.00</td>
+                        </tr>
+                        <tr class="table-danger">
+                          <td>12/6/2025</td>
+                          <td>MS-1234</td>
+                          <td>Make &amp; Model (AB12 DEF)</td>
+                          <td class="text-end">£150.00</td>
+                          <td class="text-end">£30.00</td>
+                          <td class="text-end fw-semibold">£180.00</td>
+                        </tr>
+
+                        <tr>
+                          <td>14/6/2025</td>
+                          <td>MS-1234</td>
+                          <td>Make &amp; Model (AB12 DEF)</td>
+                          <td class="text-end">£150.00</td>
+                          <td class="text-end">£30.00</td>
+                          <td class="text-end fw-semibold">£180.00</td>
+                        </tr>
+
+                        <tr>
+                          <td>16/6/2025</td>
+                          <td>MS-1234</td>
+                          <td>Make &amp; Model (AB12 DEF)</td>
+                          <td class="text-end">£150.00</td>
+                          <td class="text-end">£30.00</td>
+                          <td class="text-end fw-semibold">£180.00</td>
+                        </tr>
+
+                        <tr>
+                          <td>17/6/2025</td>
+                          <td>MS-1234</td>
+                          <td>Make &amp; Model (AB12 DEF)</td>
+                          <td class="text-end">£150.00</td>
+                          <td class="text-end">£30.00</td>
+                          <td class="text-end fw-semibold">£180.00</td>
+                        </tr>
+
+                        <tr>
+                          <td>18/6/2025</td>
+                          <td>MS-1234</td>
+                          <td>Make &amp; Model (AB12 DEF)</td>
+                          <td class="text-end">£150.00</td>
+                          <td class="text-end">£30.00</td>
+                          <td class="text-end fw-semibold">£180.00</td>
+                        </tr>
+
+                        <tr>
+                          <td>18/6/2025</td>
+                          <td>MS-1234</td>
+                          <td>Make &amp; Model (AB12 DEF)</td>
+                          <td class="text-end">£150.00</td>
+                          <td class="text-end">£30.00</td>
+                          <td class="text-end fw-semibold">£180.00</td>
+                        </tr>
+
+                        <tr class="table-danger">
+                          <td>20/6/2025</td>
+                          <td>MS-1234</td>
+                          <td>Make &amp; Model (AB12 DEF)</td>
+                          <td class="text-end">£150.00</td>
+                          <td class="text-end">£30.00</td>
+                          <td class="text-end fw-semibold">£180.00</td>
+                        </tr>
+
+                        <tr class="table-danger">
+                          <td>20/6/2025</td>
+                          <td>MS-1234</td>
+                          <td>Make &amp; Model (AB12 DEF)</td>
+                          <td class="text-end">£150.00</td>
+                          <td class="text-end">£30.00</td>
+                          <td class="text-end fw-semibold">£180.00</td>
+                        </tr>
+
+                        <tr>
+                          <td>22/6/2025</td>
+                          <td>MS-1234</td>
+                          <td>Make &amp; Model (AB12 DEF)</td>
+                          <td class="text-end">£150.00</td>
+                          <td class="text-end">£30.00</td>
+                          <td class="text-end fw-semibold">£180.00</td>
+                        </tr>
+                      </tbody>
+                      <!-- Subtotal -->
+                      <tfoot>
+                        <tr>
+                          <td colspan="5" class="text-end fw-semibold text-red border-bottom-0">
+                            UNPAID FEE TOTAL
+                          </td>
+                          <td class="text-end fw-bold text-red border-bottom-0">
+                            £450.00
+                          </td>
+                        </tr>
+
+                        <tr>
+                          <td colspan="5" class="text-end fw-semibold text-red border-top-0">
+                            UNPAID VAT
+                          </td>
+                          <td class="text-end fw-bold text-red border-top-0">
+                            £90.00
+                          </td>
+                        </tr>
+
+                        <tr>
+                          <td colspan="5" class="text-end fw-bold text-primary-700 border-bottom-0"
+                            vertical-align="middle">
+                            OUTSTANDING BALANCE OWED
+                          </td>
+
+                          <td class="border-bottom-0 text-end">
+                            <span
+                              class="text-end fw-bold bg-primary text-white gap-10 text-center rounded-1  px-2 py-1">£540.00</span>
+                          </td>
+
+                        </tr>
+                      </tfoot>
+                    </table>
+                  </div>
+                </div>
+                <!-- Totals -->
+                <div class="text-primary-700 text-start border-bottom pb-3 text-10 mx-4 mt-3">
+                  <div class="row ">
+                    <div class="col-md-6">
+                      <h5 class="mb-2 text-uppercase fw-bold text-primary text-12 text-start">Bank Details</h5>
+                      <p class="mb-0 fw-medium text-11 text-primary text-start mt-1">Account Name: <strong>Motorspace
+                          Ltd</strong></p>
+                      <p class=" fw-medium text-11 text-primary text-start m-0">Sort Code: <strong>12-34-56</strong></p>
+                      <p class="mb-0 fw-semibold text-primary text-10 text-start">Account No: <strong>12345678</strong>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+
+                <!-- Payment Terms -->
+                <div class="mt-2">
+                  <p class="text-primary text-9 text-nowrap fst-italic">
+                    For all enquiries please contact:
+                    <strong>07123456789</strong> or alternatively email:
+                    <strong>accounts@motor-space.co.uk</strong>
+                  </p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <h2 class="pt-30 text-center">Statement Options</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-primary-700">Statement Options</h2>
+              <p class="text-primary-700 w-60 text-12 mb-10 text-500">
+                Download or print this statement before sending it to the
+                Account holder.
+              </p>
+            </div>
+            <div class="text-11">
+              <button class="btn btn-view w-50 text-center mb-5">
+                Download as PDF
+              </button>
+            </div>
+            <div class="freeze-popup-actions w-100 d-flex gap-1 text-12">
+              <button type="button" class="btn freeze-cancel-btn w-50 text-primary-700" data-bs-dismiss="modal">
+                Go back
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-green">
+                Confirm
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
 
   <!-- jQuery library js -->
   <script src="../../assets/js/jquery-3.7.1.min.js"></script>
   <script src="../../assets/js/jquery.dataTables.min.js"></script>
   <script src="../../assets/js/data-table.js"></script>
-  <script src="../../assets/js/flatpickr.js"></script>
   <!-- Bootstrap js -->
   <script src="../../assets/js/bootstrap.bundle.min.js"></script>
   <!-- main js -->
-  <script src="../../assets/js/tables.js"></script>
   <script src="../../assets/js/app.js"></script>
-  
-
-  <script src="../../assets/js/routing.js"></script>
+  <script src="../../assets/js/tables.js"></script>
 </body>
 
 </html>

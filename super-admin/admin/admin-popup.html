@@ -161,7 +161,7 @@
             <button type="button" class="sidebar-mobile-toggle">
               <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
             </button>
-            <h1 class="mb-0">Admin Popup</h1>
+            <h1 class="mb-0">Account Database Popup</h1>
           </div>
         </div>
         <div class="col-auto">
@@ -175,48 +175,257 @@
         </div>
       </div>
     </div>
+    <div class="dashboard-main-body">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-6">
+          <!-- Freeze Motorspace Account -->
+        <div class="freeze-cms-popup text-center">
+          <div class="freeze-cms-cont">
 
+            <h2 id="freezeCmsUserLabel">Freeze Motorspace Account</h2>
 
+            <p>
+              Freezing this Account will pause all activity. The user can still access their account but cannot perform any actions until you unfreeze them.
+            </p>
 
-<div class="dashboard-main-body">
-      <div class="container">
-        <div class="row text-center">
-          <div class="col-6">
-            <!-- Freeze Motorspace Account -->
+            <p>
+              To unfreeze the account, go to ‘Account Options’ and reactivate it from there.
+            </p>
+
+            <div class="freeze-search-wrap">
+              <input type="text" 
+                    class="form-control freeze-search-input" 
+                    id="freezeCmsSearch" 
+                    placeholder="Search user...">
+
+              <div class="freeze-search-results d-none" id="freezeCmsResultsWrap">
+                <table class="table mb-0 freeze-results-table">
+                  <thead>
+                    <tr>
+                      <th>Name</th>
+                      <th>#</th>
+                      <th>User Role</th>
+                      <th>Business Name</th>
+                    </tr>
+                  </thead>
+                  <tbody id="freezeCmsResultsBody"></tbody>
+                </table>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="freeze-popup-actions d-flex gap-10">
+            <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+              Cancel
+            </button>
+
+            <button type="button" class="btn freeze-submit-btn w-50 text-blue" id="freezeCmsUserConfirm" disabled>
+              Freeze Account
+            </button>
+          </div>
+        </div>
+        <script>
+          document.addEventListener("DOMContentLoaded", function () {
+            const users = [
+              { name: "Harry Cavell", id: "1075", role: "Lead Trader", business: "Wheeler Dealer UK" },
+              { name: "Harry Carter", id: "0278", role: "Lead Trader", business: "Pelican Cars Surrey" },
+              { name: "Harry Franklin", id: "2687", role: "Lead Trader", business: "Harrow Auto Sales" },
+              { name: "Harry Potting", id: "0619", role: "Lead Trader", business: "Elephant Motors Ltd" }
+            ];
+
+            const searchInput = document.getElementById("freezeCmsSearch");
+            const resultsWrap = document.getElementById("freezeCmsResultsWrap");
+            const resultsBody = document.getElementById("freezeCmsResultsBody");
+            const confirmBtn = document.getElementById("freezeCmsUserConfirm");
+            const popup = document.querySelector(".freeze-search-wrap");
+
+            let selectedUser = null;
+
+            // ✅ Render rows
+            function renderRows(data) {
+              resultsBody.innerHTML = "";
+
+              data.forEach(user => {
+                const tr = document.createElement("tr");
+
+                tr.innerHTML = `
+                  <td><strong>${user.name.split(" ")[0]}</strong> ${user.name.split(" ").slice(1).join(" ")}</td>
+                  <td>${user.id}</td>
+                  <td>${user.role}</td>
+                  <td>${user.business}</td>
+                `;
+
+                tr.addEventListener("click", function () {
+                  selectedUser = user;
+
+                  searchInput.value = user.name;
+                  confirmBtn.disabled = false;
+
+                  // ✅ CLOSE dropdown after select
+                  resultsWrap.classList.add("d-none");
+                });
+
+                resultsBody.appendChild(tr);
+              });
+            }
+
+            // ✅ Search handler
+            function handleSearch() {
+              const term = searchInput.value.trim().toLowerCase();
+
+              if (!term) {
+                closeDropdown();
+                return;
+              }
+
+              const filtered = users.filter(user =>
+                user.name.toLowerCase().includes(term) ||
+                user.id.includes(term)
+              );
+
+              renderRows(filtered);
+
+              resultsWrap.classList.toggle("d-none", filtered.length === 0);
+
+              confirmBtn.disabled = true;
+              selectedUser = null;
+            }
+
+            // ✅ Close dropdown helper
+            function closeDropdown() {
+              resultsWrap.classList.add("d-none");
+            }
+
+            // ✅ Click outside → close dropdown
+            document.addEventListener("click", function (e) {
+              if (!popup.contains(e.target)) {
+                closeDropdown();
+              }
+            });
+
+            // ✅ Prevent closing when clicking inside
+            popup.addEventListener("click", function (e) {
+              e.stopPropagation();
+            });
+
+            // Events
+            searchInput.addEventListener("input", handleSearch);
+
+          });
+        </script>
+        <!-- Freeze Motorspace Account end -->
+
+          <!-- create new user -->
+          <h2 class="text-center mb-3 text-primary mt-25">Create New User</h2>
+          <div class="freeze-cms-popup text-center create-user-popup">
+            <div class="freeze-cms-cont text-start">
+              <h2 class="text-center mb-3 text-primary">Create New User</h2>
+              <div class="row g-3 px-20">
+                <div class="col-4">
+                  <label class="form-label text-14 text-primary fw-medium">Profile Photo</label>
+                  <div class="rounded-1 position-relative" style="width: 97px; height: 97px;">
+                    <input type="file" id="userPhotoInput" accept="image/*" style="display:none;" />
+                    <div id="UserPhotoview" class="rounded-1 d-flex justify-content-center align-items-center" style="width: 97px; height: 97px; background: #F0F3F9; cursor:pointer;">
+                      <span class="text-40 text-white fw-medium">+</span>
+                    </div>
+                  </div>
+                  <small class="text-muted d-none">Click the plus to upload photo</small>
+                </div>
+                  <div class="col-8">
+                    <div class="row flex-column align-items-start justify-content-start g-3">
+                        <div class="col-md-12">
+                        <label class="form-label text-14 text-primary fw-medium ">First Name *</label>
+                        <input type="text" class="form-control" placeholder="input" />
+                      </div>
+
+                      <div class="col-md-12">
+                        <label class="form-label text-14 text-primary fw-medium ">Last Name *</label>
+                        <input type="text" class="form-control" placeholder="input" />
+                      </div>
+                    </div>
+                  </div>
+                <div class="col-12">
+                  <label class="form-label text-14 text-primary fw-medium ">Email Address *</label>
+                  <input type="email" class="form-control" placeholder="input" />
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label text-14 text-primary fw-medium ">Primary Contact Number *</label>
+                  <input type="text" class="form-control" placeholder="input" />
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label text-14 text-primary fw-medium ">Secondary Contact Number</label>
+                  <input type="text" class="form-control" placeholder="input" />
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label text-14 text-primary fw-medium ">User Role *</label>
+                  <select class="form-select">
+                    <option selected disabled>select role...</option>
+                    <option>Admin</option>
+                    <option>Account Manager</option>
+                    <option>Lead Trader</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label text-14 text-primary fw-medium">Assign Motorspace Accounts</label>
+                  <div class="freeze-search-wrap">
+                    <input type="text" class="form-control freeze-search-input assign-accounts-search" id="assignAccountSearch" placeholder="Start typing..." autocomplete="off" />
+                    <div class="freeze-search-results-new d-none" id="assignAccountResults">
+                      <div class="assign-account-item d-flex align-items-center gap-10 pb-1" data-value="First Name Last Name"><img src="../../assets/images/super-admin.png" width="16" height="16" />First Name Last Name</div>
+                      <div class="assign-account-item d-flex align-items-center gap-10 pb-1" data-value="First Name Last Name"><img src="../../assets/images/super-admin.png" width="16" height="16" />First Name Last Name</div>
+                      <div class="assign-account-item d-flex align-items-center gap-10" data-value="First Name Last Name"><img src="../../assets/images/super-admin.png" width="16" height="16" />First Name Last Name</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Cancel
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-blue">
+                Create User
+              </button>
+            </div>
+          </div>
+
+          <!-- New user -->
+          <h2 class="text-center mb-3 text-primary mt-25">Freeze CMS User</h2>
           <div class="freeze-cms-popup text-center">
             <div class="freeze-cms-cont">
-
-              <h2 id="freezeCmsUserLabel">Freeze Motorspace Account</h2>
+              <h2>Freeze CMS User</h2>
 
               <p>
-                Freezing this Account will pause all activity. The user can still access their account but cannot perform any actions until you unfreeze them.
+                Freezing this User will pause all activity. The user can still access the CMS but cannot perform any actions until you unfreeze them.
               </p>
 
               <p>
-                To unfreeze the account, go to ‘Account Options’ and reactivate it from there.
+                To unfreeze the user, go to £Edit CMS Users£ and reactivate them from there.
               </p>
 
-              <div class="freeze-search-wrap">
-                <input type="text" 
-                      class="form-control freeze-search-input" 
-                      id="freezeCmsSearch" 
-                      placeholder="Search user...">
+              <div class="freeze-search-wrap" id="AdminUser1Wrap">
+                <input type="text"
+                  class="form-control freeze-search-input text-12"
+                  id="AdminUser1Search"
+                  placeholder="Search here..." />
 
-                <div class="freeze-search-results d-none" id="freezeCmsResultsWrap">
+                <div class="freeze-search-results d-none" id="AdminUser1ResultsWrap">
                   <table class="table mb-0 freeze-results-table">
                     <thead>
                       <tr>
                         <th>Name</th>
                         <th>#</th>
-                        <th>User Role</th>
-                        <th>Business Name</th>
                       </tr>
                     </thead>
-                    <tbody id="freezeCmsResultsBody"></tbody>
+                    <tbody id="AdminUser1ResultsBody"></tbody>
                   </table>
                 </div>
               </div>
-
             </div>
 
             <div class="freeze-popup-actions d-flex gap-10">
@@ -224,1344 +433,1132 @@
                 Cancel
               </button>
 
-              <button type="button" class="btn freeze-submit-btn w-50 text-blue" id="freezeCmsUserConfirm" disabled>
-                Freeze Account
+              <button type="button" class="btn freeze-submit-btn w-50 text-blue" id="AdminUser1Confirm" disabled>
+                Freeze User
               </button>
             </div>
           </div>
           <script>
-           document.addEventListener("DOMContentLoaded", function () {
-              const users = [
-                { name: "Harry Cavell", id: "1075", role: "Lead Trader", business: "Wheeler Dealer UK" },
-                { name: "Harry Carter", id: "0278", role: "Lead Trader", business: "Pelican Cars Surrey" },
-                { name: "Harry Franklin", id: "2687", role: "Lead Trader", business: "Harrow Auto Sales" },
-                { name: "Harry Potting", id: "0619", role: "Lead Trader", business: "Elephant Motors Ltd" }
-              ];
+            document.addEventListener("DOMContentLoaded", function () {
 
-              const searchInput = document.getElementById("freezeCmsSearch");
-              const resultsWrap = document.getElementById("freezeCmsResultsWrap");
-              const resultsBody = document.getElementById("freezeCmsResultsBody");
-              const confirmBtn = document.getElementById("freezeCmsUserConfirm");
-              const popup = document.querySelector(".freeze-search-wrap");
+                const users = [
+                  { name: "Harry Cavell", id: "1075" },
+                  { name: "Harry Carter", id: "0278" },
+                  { name: "Harry Franklin", id: "2687" },
+                  { name: "Harry Potting", id: "0619" }
+                ];
 
-              let selectedUser = null;
+                const searchInput = document.getElementById("AdminUser1Search");
+                const resultsWrap = document.getElementById("AdminUser1ResultsWrap");
+                const resultsBody = document.getElementById("AdminUser1ResultsBody");
+                const popup = document.getElementById("AdminUser1Wrap");
+                const confirmBtn = document.getElementById("AdminUser1Confirm");
 
-              // ✅ Render rows
-              function renderRows(data) {
-                resultsBody.innerHTML = ";
+                let selectedUser = null;
 
-                data.forEach(user => {
-                  const tr = document.createElement("tr");
+                function renderRows(data) {
+                  resultsBody.innerHTML = "";
 
-                  tr.innerHTML = `
-                    <td><strong>${user.name.split(" ")[0]}</strong> ${user.name.split(" ").slice(1).join(" ")}</td>
-                    <td>${user.id}</td>
-                    <td>${user.role}</td>
-                    <td>${user.business}</td>
-                  `;
+                  data.forEach(user => {
+                    const tr = document.createElement("tr");
 
-                  tr.addEventListener("click", function () {
-                    selectedUser = user;
+                    const first = user.name.split(" ")[0];
+                    const rest = user.name.split(" ").slice(1).join(" ");
 
-                    searchInput.value = user.name;
-                    confirmBtn.disabled = false;
+                    tr.innerHTML = `
+                      <td><strong>${first}</strong> ${rest}</td>
+                      <td>${user.id}</td>
+                    `;
 
-                    // ✅ CLOSE dropdown after select
-                    resultsWrap.classList.add("d-none");
+                    tr.addEventListener("click", function () {
+                      document.querySelectorAll("#AdminUser1ResultsBody tr").forEach(row => {
+                        row.classList.remove("active");
+                      });
+
+                      tr.classList.add("active");
+
+                      selectedUser = user;
+                      searchInput.value = user.name;
+                      confirmBtn.disabled = false;
+
+                      resultsWrap.classList.add("d-none");
+                    });
+
+                    resultsBody.appendChild(tr);
                   });
+                }
 
-                  resultsBody.appendChild(tr);
+                function handleSearch() {
+                  const term = searchInput.value.trim().toLowerCase();
+
+                  if (!term) {
+                    closeDropdown();
+                    confirmBtn.disabled = true;
+                    selectedUser = null;
+                    return;
+                  }
+
+                  const filtered = users.filter(user =>
+                    user.name.toLowerCase().includes(term) ||
+                    user.id.includes(term)
+                  );
+
+                  renderRows(filtered);
+
+                  resultsWrap.classList.toggle("d-none", filtered.length === 0);
+
+                  confirmBtn.disabled = true;
+                  selectedUser = null;
+                }
+
+                function closeDropdown() {
+                  resultsWrap.classList.add("d-none");
+                }
+
+                // outside click
+                document.addEventListener("click", function (e) {
+                  if (!popup.contains(e.target)) {
+                    closeDropdown();
+                  }
                 });
-              }
 
-              // ✅ Search handler
-              function handleSearch() {
-                const term = searchInput.value.trim().toLowerCase();
+                // prevent close inside
+                popup.addEventListener("click", function (e) {
+                  e.stopPropagation();
+                });
 
-                if (!term) {
-                  closeDropdown();
-                  return;
-                }
+                searchInput.addEventListener("input", handleSearch);
 
-                const filtered = users.filter(user =>
-                  user.name.toLowerCase().includes(term) ||
-                  user.id.includes(term)
-                );
-
-                renderRows(filtered);
-
-                resultsWrap.classList.toggle("d-none", filtered.length === 0);
-
-                confirmBtn.disabled = true;
-                selectedUser = null;
-              }
-
-              // ✅ Close dropdown helper
-              function closeDropdown() {
-                resultsWrap.classList.add("d-none");
-              }
-
-              // ✅ Click outside → close dropdown
-              document.addEventListener("click", function (e) {
-                if (!popup.contains(e.target)) {
-                  closeDropdown();
-                }
               });
-
-              // ✅ Prevent closing when clicking inside
-              popup.addEventListener("click", function (e) {
-                e.stopPropagation();
-              });
-
-              // Events
-              searchInput.addEventListener("input", handleSearch);
-
-            });
           </script>
-          <!-- Freeze Motorspace Account end -->
 
-            <!-- create new user -->
-            <h2 class="text-center mb-3 text-primary mt-25">Create New User</h2>
-            <div class="freeze-cms-popup text-center create-user-popup">
-              <div class="freeze-cms-cont text-start">
-                <h2 class="text-center mb-3 text-primary">Create New User</h2>
-                <div class="row g-3 px-20">
-                  <div class="col-4">
-                    <label class="form-label text-14 text-primary fw-medium">Profile Photo</label>
-                    <div class="rounded-1 position-relative" style="width: 97px; height: 97px;">
-                      <input type="file" id="userPhotoInput" accept="image/*" style="display:none;" />
-                      <div id="UserPhotoview" class="rounded-1 d-flex justify-content-center align-items-center" style="width: 97px; height: 97px; background: #F0F3F9; cursor:pointer;">
-                        <span class="text-40 text-white fw-medium">+</span>
+          <!-- popup2 -->
+          <h2 class="pt-30">Unfreeze CMS User Name</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <!-- Title -->
+              <h2 class="freeze-title">Freeze CMS User</h2>
+
+              <!-- Subtitle -->
+              <p class="freeze-subtitle">
+                Do you wish to Freeze the following user?
+              </p>
+
+              <!-- User Info Box -->
+
+              <div class="w-70 mx-auto p-3 mt-2 mb-2 rounded-1" style="background-color: rgba(151, 71, 255, 0.05);">
+                <div class="d-flex align-items-center gap-10">
+                  <img src="../../assets/images/office-manager2.png" alt="Office Manager" class="rounded" width="40" />
+                  <div class="d-flex text-start">
+                    <div>
+                      <div class="d-flex align-items-center gap-10">
+                        <h3 class="fw-bold text-primary text-nowrap mb-0 text-18">
+                          User Name
+                        </h3>
+                        <span class="blue-badge text-10 mb-2 py-1 min-w-70"><img src="../../assets/images/snow.png"
+                            alt="" />
+                          Frozen</span>
                       </div>
-                    </div>
-                    <small class="text-muted d-none">Click the plus to upload photo</small>
-                  </div>
-                    <div class="col-8">
-                      <div class="row flex-column align-items-start justify-content-start g-3">
-                         <div class="col-md-12">
-                          <label class="form-label text-14 text-primary fw-medium ">First Name *</label>
-                          <input type="text" class="form-control" placeholder="input" />
-                        </div>
-
-                        <div class="col-md-12">
-                          <label class="form-label text-14 text-primary fw-medium ">Last Name *</label>
-                          <input type="text" class="form-control" placeholder="input" />
-                        </div>
-                      </div>
-                    </div>
-                  <div class="col-12">
-                    <label class="form-label text-14 text-primary fw-medium ">Email Address *</label>
-                    <input type="email" class="form-control" placeholder="input" />
-                  </div>
-
-                  <div class="col-md-6">
-                    <label class="form-label text-14 text-primary fw-medium ">Primary Contact Number *</label>
-                    <input type="text" class="form-control" placeholder="input" />
-                  </div>
-
-                  <div class="col-md-6">
-                    <label class="form-label text-14 text-primary fw-medium ">Secondary Contact Number</label>
-                    <input type="text" class="form-control" placeholder="input" />
-                  </div>
-
-                  <div class="col-12">
-                    <label class="form-label text-14 text-primary fw-medium ">User Role *</label>
-                    <select class="form-select">
-                      <option selected disabled>select role...</option>
-                      <option>Admin</option>
-                      <option>Account Manager</option>
-                      <option>Lead Trader</option>
-                    </select>
-                  </div>
-
-                  <div class="col-12">
-                    <label class="form-label text-14 text-primary fw-medium">Assign Motorspace Accounts</label>
-                    <div class="freeze-search-wrap">
-                      <input type="text" class="form-control freeze-search-input assign-accounts-search" id="assignAccountSearch" placeholder="Start typing..." autocomplete="off" />
-                      <div class="freeze-search-results-new d-none" id="assignAccountResults">
-                        <div class="assign-account-item d-flex align-items-center gap-10 pb-1" data-value="First Name Last Name"><img src="../../assets/images/super-admin.png" width="16" height="16" />First Name Last Name</div>
-                        <div class="assign-account-item d-flex align-items-center gap-10 pb-1" data-value="First Name Last Name"><img src="../../assets/images/super-admin.png" width="16" height="16" />First Name Last Name</div>
-                        <div class="assign-account-item d-flex align-items-center gap-10" data-value="First Name Last Name"><img src="../../assets/images/super-admin.png" width="16" height="16" />First Name Last Name</div>
-                      </div>
+                      <span class="violet-badge text-12 fw-semibold">
+                        <img src="../../assets/images/violet-bage-img.png" alt="" />
+                        Office Manager</span>
                     </div>
                   </div>
                 </div>
               </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Cancel
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-blue">
-                  Create User
-                </button>
+
+              <p class="freeze-note text-12 pt-20 text-dark w-50">
+                <strong>NOTE:</strong> Freezing a CMS User will not freeze
+                the accounts they manage.
+              </p>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Go Back
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50" >
+                Freeze User
+              </button>
+            </div>
+          </div>
+
+          <!-- popup3 -->
+          <h2 class="pt-30">Freeze CMS User</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2>CMS User Frozen</h2>
+              <p>User frozen successfully.</p>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-submit-btn w-100 text-blue" >
+                Okay
+              </button>
+            </div>
+          </div>
+
+          <!-- popup4 -->
+          <h2 class="pt-30">Delete CMS User</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-danger-main text-red">Delete CMS User</h2>
+              <p>
+                Deleting this user will remove them, and all of their data
+                from the Motorspace CMS.
+              </p>
+              <p>
+                Any accounts managed by this user at the time of its
+                deletion will need to be re-assigned to a new user first.
+              </p>
+
+              <div class="freeze-search-wrap">
+                <input type="text" class="form-control freeze-search-input text-12" id="freezeCmsSearchw"
+                  placeholder="Search here..." />
+                <div class="freeze-search-results d-none" id="freezeCmsResultsWrapsd">
+                  <table class="table mb-0 freeze-results-table">
+                    <thead>
+                      <tr>
+                        <th>Name</th>
+                        <th>#</th>
+                      </tr>
+                    </thead>
+                    <tbody id="freezeCmsResultsBody"></tbody>
+                  </table>
+                </div>
+              </div>
+              <p class="freeze-note text-12 pt-20 text-dark w-50">
+                <strong>NOTE:</strong> This action cannot be undone.
+              </p>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Cancel
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-red" >
+                Delete User
+              </button>
+            </div>
+          </div>
+
+          <!-- popup5 -->
+          <h2 class="pt-30">Delete CMS User</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-danger-main text-red">Delete CMS User</h2>
+              <p>
+                Deleting this user will remove them, and all of their data
+                from the Motorspace CMS. Any accounts managed by this user
+                at the time of its deletion will need to be re-assigned to a
+                new user first.
+              </p>
+
+              <div class="w-70 mx-auto p-3 mt-2 mb-2 rounded-1" style="background-color: rgba(151, 71, 255, 0.05);">
+                <div class="d-flex align-items-center gap-10">
+                  <img src="../../assets/images/office-manager2.png" alt="Office Manager" class="rounded" width="40" />
+                  <div class="d-flex text-start">
+                    <div>
+                      <div class="d-flex align-items-center gap-10">
+                        <h3 class="fw-bold text-primary mb-0 text-18">
+                          User Name
+                        </h3>
+                      </div>
+                      <span class="violet-badge text-12 fw-semibold">
+                        <img src="../../assets/images/violet-bage-img.png" alt="" />Office Manager</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="freeze-note text-12 pt-20 text-dark">
+                <strong>NOTE:</strong> This action CANNOT be reversed.
+              </p>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Cancel
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-red opacity-100" >
+                Continue
+              </button>
+            </div>
+          </div>
+
+          <!-- popup6 -->
+          <h2 class="pt-30">Transfer Motorspace Accounts</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-primary">Transfer Motorspace Accounts</h2>
+              <p>
+                Before deleting this user, transfer their existing managed
+                accounts to a new Account Manager.
+              </p>
+
+              <!-- Managed Accounts Title -->
+              <div class="managed-accounts-title d-flex align-items-center gap-10 mt-4">
+                <div class="managed-icon">
+                  <img src="../../assets/images/super-admin.png" alt="managed accounts icon" />
+                </div>
+                <h6 class="mb-0">User Name's Managed Accounts</h6>
+              </div>
+
+              <!-- Accounts Table -->
+              <div class="managed-accounts-table mt-3">
+                <table class="table mb-0">
+                  <thead>
+                    <tr>
+                      <th>#</th>
+                      <th>Lead Trader</th>
+                      <th>Business Name</th>
+                      <th>Join Date</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>3421</td>
+                      <td>Adam Lavelle</td>
+                      <td>Solihull Motors Ltd.</td>
+                      <td>12/03/2025</td>
+                    </tr>
+                    <tr>
+                      <td>2287</td>
+                      <td>Brian Johnson</td>
+                      <td>Car Castle Ltd.</td>
+                      <td>12/03/2025</td>
+                    </tr>
+                    <tr>
+                      <td>1654</td>
+                      <td>Cara Danvers</td>
+                      <td>Cash4Vans Battersea</td>
+                      <td>12/03/2025</td>
+                    </tr>
+                    <tr>
+                      <td>1435</td>
+                      <td>Dave Rowe</td>
+                      <td>MotorMan Sales</td>
+                      <td>12/03/2025</td>
+                    </tr>
+                    <tr>
+                      <td>0932</td>
+                      <td>Elliot Freeman</td>
+                      <td>Luxury Rides Ltd.</td>
+                      <td>12/03/2025</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Select New Manager -->
+              <div class="select-manager-section mt-20 text-start">
+                <label for="" class="select-manager-label mb-2">
+                  Select New Account Manager
+                </label>
+                <input type="text" class="form-control select-manager-input text-12" placeholder="Start typing..." />
               </div>
             </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal" >
+                Cancel
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50" style="color: rgba(1, 55, 161, 0.3)">
+                Confirm Transfer
+              </button>
+            </div>
+          </div>
 
-            <!-- New user -->
-            <h2 class="text-center mb-3 text-primary mt-25">Freeze CMS User</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2>Freeze CMS User</h2>
+          <!-- popup7 -->
+          <h2 class="pt-30">Delete CMS User</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-danger-main text-red">
+                Confirm User Deletion
+              </h2>
+              <p>
+                Are you sure you wish to delete this CMS User?
+                <strong>This cannot be undone.</strong>
+              </p>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Cancel
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-red opacity-100" >
+                Delete User
+              </button>
+            </div>
+          </div>
 
-                <p>
-                  Freezing this User will pause all activity. The user can still access the CMS but cannot perform any actions until you unfreeze them.
-                </p>
+          <!-- popup3 -->
+          <h2 class="pt-30">Freeze CMS User</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-red">CMS User Deleted</h2>
+              <p>User deleted successfully.</p>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-submit-btn w-100 text-blue" >
+                Okay
+              </button>
+            </div>
+          </div>
 
-                <p>
-                  To unfreeze the user, go to £Edit CMS Users£ and reactivate them from there.
-                </p>
-
-                <div class="freeze-search-wrap" id="AdminUser1Wrap">
-                  <input type="text"
-                    class="form-control freeze-search-input text-12"
-                    id="AdminUser1Search"
-                    placeholder="Search here..." />
-
-                  <div class="freeze-search-results d-none" id="AdminUser1ResultsWrap">
+          <!--popup 9-->
+          <h2 class="pt-30">Transfer Motorspace Account</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-primary-700">Transfer Motorspace Account</h2>
+              <p>
+                Transfer a Motorspace Account to a new Account Manager by
+                selecting an Account and then selecting the Account Manager
+                you wish to transfer it to. This will transfer all
+                responsibility and data access to the selected Account
+                Manager and remove it from the Accounts previous Account
+                Manager.
+              </p>
+              <div class="freeze-search-wrap">
+                <h6 class="text-start mt-3">Select Motorspace Account to Transfer</h6>
+                <input type="text" class="form-control text-start text-12" id="freezeCmsAccountSearch"
+                  placeholder="Search here..." />
+                <div class="freeze-search-results d-none" id="freezeCmsResultsWrapd">
+                  <div class="freeze-search-results d-none" id="freezeCmsResultsWrapdd">
                     <table class="table mb-0 freeze-results-table">
                       <thead>
                         <tr>
-                          <th>Name</th>
                           <th>#</th>
+                          <th>Lead Trader</th>
+                          <th>Business Name</th>
+                          <th>Account Manager</th>
                         </tr>
                       </thead>
-                      <tbody id="AdminUser1ResultsBody"></tbody>
+                      <tbody id="freezeCmsResultsBodyty"></tbody>
                     </table>
                   </div>
                 </div>
               </div>
+              <h6 class="text-start mt-3">Select New Account Manager</h6>
+              <input type="text" class="form-control freeze-search-input text-12" id="freezeCmsSearchd"
+                placeholder="Search here..." />
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Cancel
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-blue" >
+                Confirm Transfer
+              </button>
+            </div>
+          </div>
+          <!--popup 10-->
+          <h2 class="pt-30">Transfer Motorspace Account</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-primary">Transfer Motorspace Account</h2>
+              <p>
+                Transfer a Motorspace Account to a new Account Manager by
+                selecting an Account and then selecting the Account Manager
+                you wish to transfer it to. This will transfer all
+                responsibility and data access to the selected Account
+                Manager and remove it from the Accounts previous Account
+                Manager.
+              </p>
+              <div class="freeze-search-wrap">
+                <h6 class="text-start mt-3 text-500">Select Account to Transfer</h6>
+                <input type="text" class="form-control freeze-search-input text-start text-12" id="freezeCmsSearchh"
+                  placeholder="Search here..." />
+                <div class="px-3 py-2 d-inline-flex text-12 align-items-center current-ac-manager">
+                  <span class="me-2 text-dark">
+                    Current Account Manager:
+                  </span>
 
+                  <div class="d-flex align-items-center fw-semibold text-dark">
+                    <div class="managed-icon pe-1">
+                      <img src="../../assets/images/super-admin.png" alt="managed accounts icon" />
+                    </div>
+                    James Smith
+                  </div>
+                </div>
+                <h6 class="text-start mt-3 text-500">Select Account to Transfer</h6>
+                <input type="text" class="form-control freeze-search-input text-12" id="freezeCmsSearche"
+                  placeholder="Search here..." />
+                <div class="freeze-search-results d-none" id="freezeCmsResultsWrapr">
+                  <table class="table mb-0 freeze-results-table">
+                    <thead>
+                      <tr>
+                        <th>Name</th>
+                        <th>#</th>
+                      </tr>
+                    </thead>
+                    <tbody id="freezeCmsResultsBodyt"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Cancel
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-blue" >
+                Confirm Transfer
+              </button>
+            </div>
+          </div>
+          <!-- popup 11 -->
+          <h2 class="pt-30">Account Transferred!</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-primary">Account Transferred!</h2>
+              <p>Motorspace Account was successfully transferred.</p>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-submit-btn w-100 text-primary">
+                Okay
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6">
+          <!-- popup 12 -->
+          <h2 class="pt-30">Freeze Motorspace Account</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2>Freeze Motorspace Account</h2>
+              <p>
+                Freezing this Account will pause all activity. The user can
+                still access their account but cannot perform any actions
+                until you unfreeze them. To unfreeze the account, go to
+                'Account Options' and reactivate it from there.
+              </p>
+
+              <div class="freeze-search-wrap">
+                <input type="text" class="form-control freeze-search-input text-12" id="freezeCmsSearch45"
+                  placeholder="Search here..." />
+                <div class="freeze-search-results d-none" id="freezeCmsResultsWrap23">
+                  <table class="table mb-0 freeze-results-table">
+                    <thead>
+                      <tr>
+                        <th>Name</th>
+                        <th>#</th>
+                      </tr>
+                    </thead>
+                    <tbody id="freezeCmsResultsBodyc"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Cancel
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-blue" >
+                Freeze User
+              </button>
+            </div>
+          </div>
+
+          <!-- popup 13 -->
+          <h2 class="pt-30">Motorspace Account Frozen</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-blue">Motorspace Account Frozen</h2>
+              <p>Entire account successfully frozen.</p>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-submit-btn w-100 text-primary">
+                Okay
+              </button>
+            </div>
+          </div>
+
+          <!-- popup 14 -->
+          <h2 class="pt-30">Delete Motorspace Account</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-danger-main text-red">
+                Delete Motorspace Account
+              </h2>
+              <p>
+                Deleting this account will also delete all connected
+                subaccounts. The account will be removed from the system
+                indefinitely, along with their listed vehicles. Any active
+                trades taking place will be cancelled and their parties will
+                be notified accordingly.
+              </p>
+
+              <div class="freeze-search-wrap">
+                <input type="text" class="form-control freeze-search-input text-12" id="freezeCmsSearchse"
+                  placeholder="Search here..." />
+                <div class="freeze-search-results d-none" id="freezeCmsResultsW">
+                  <table class="table mb-0 freeze-results-table">
+                    <thead>
+                      <tr>
+                        <th>Name</th>
+                        <th>#</th>
+                      </tr>
+                    </thead>
+                    <tbody id="freezeCmsResultsBod"></tbody>
+                  </table>
+                </div>
+              </div>
+              <p class="freeze-note text-12 pt-20 text-dark w-50">
+                <strong>NOTE:</strong> This action cannot be undone..
+              </p>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Cancel
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-red" >
+                Delete Account
+              </button>
+            </div>
+          </div>
+
+          <!-- popup 15 -->
+          <h2 class="pt-30">Confirm Account Deletion</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-danger-main text-red">
+                Confirm Account Deletion
+              </h2>
+              <p>
+                Are you sure you wish to delete this account?
+                <strong>This cannot be undone.</strong>
+              </p>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Cancel
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-red opacity-100" >
+                Delete Account
+              </button>
+            </div>
+          </div>
+
+          <!-- popup 16 -->
+          <h2 class="pt-30">Account Deleted</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-red">Account Deleted</h2>
+              <p>Account successfully deleted.</p>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-submit-btn w-100 text-blue">
+                Okay
+              </button>
+            </div>
+          </div>
+
+          <!-- popup 17 -->
+          <h2 class="pt-30">Motorspace Discounts</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-primary">Motorspace Discounts</h2>
+              <p>Select an option:</p>
+            </div>
+            <div>
+              <p class="text-primary p-3 fw-semibold ms-discount bg-light discount-btn-1">
+                Create a Promotion for Eligible Accounts only
+              </p>
+              <p class="text-primary p-3 fw-semibold ms-discount bg-light discount-btn-2">
+                Manually Select Accounts for a Custom Promotion
+              </p>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-submit-btn w-100 text-secondary">
+                Cancel
+              </button>
+            </div>
+          </div>
+
+          <!-- popup 18 -->
+          <h2 class="pt-30">Promotion for Eligible Accounts</h2>
+          <div class="freeze-cms-popup">
+            <div class="freeze-cms-cont">
+              <h2 class="text-primary text-center">
+                Promotion for Eligible Accounts
+              </h2>
+              <p>
+                Create a site-wide discount on Motorspace Fees for all
+                qualifying Accounts.
+              </p>
+              <div class="row mt-20">
+                <!-- Set Discount -->
+                <div class="col-6">
+                  <h6 class="text-start text-primary text-500">Set Discount</h6>
+                  <input type="text" class="form-control form-control-custom text-12 text-start" placeholder="00.00%" />
+                </div>
+
+                <!-- Set Timeframe -->
+                <div class="col-6">
+                  <h6 class="text-start text-primary text-500">Set Timeframe</h6>
+                  <select class="form-select form-control-custom text-12 text-start">
+                    <option selected >Select option</option>
+                    <option>1 Week</option>
+                    <option>2 Weeks</option>
+                    <option>1 Month</option>
+                    <option>3 Months</option>
+                  </select>
+                </div>
+                <p class="freeze-note text-12 pt-20 text-dark w-80">
+                  <strong>NOTE:</strong>You can cancel this promotion by
+                  clicking the notification banner at the top of the screen
+                  and clicking ‘End Promotion’.
+                </p>
+              </div>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Cancel
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-primary">
+                Activate Promotion
+              </button>
+            </div>
+          </div>
+
+          <!-- popup 19 -->
+          <h2 class="pt-30">Edit Active Promotion</h2>
+          <div class="freeze-cms-popup">
+            <div class="freeze-cms-cont">
+              <h2 class="text-primary text-center">
+                Edit Active Promotion
+              </h2>
+              <p>
+                Edit, restart or end the current active Motorspace Fee
+                promotion.
+              </p>
+              <div class="row mt-20">
+                <!-- Set Discount -->
+                <div class="col-6">
+                  <h6 class="text-start text-primary text-500">Set Discount</h6>
+                  <input type="text" class="form-control form-control-custom text-12 placeholder-color text-start"
+                    placeholder="50.00%" />
+                </div>
+
+                <!-- Set Timeframe -->
+                <div class="col-6">
+                  <h6 class="text-start text-primary text-500">Set Timeframe</h6>
+                  <select class="form-select form-control-custom text-primary text-12 text-start">
+                    <option selected >7 Days</option>
+                    <option>1 day</option>
+                    <option>2 days</option>
+                    <option>3 days</option>
+                    <option>4 days</option>
+                  </select>
+                </div>
+                <p class="freeze-note text-12 pt-20 text-dark w-80">
+                  <strong>NOTE:</strong>If you end the promotion early, the discount will still apply to all vehicle trades that were initiated during the time that the promotion was active.
+                </p>
+              </div>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Cancel
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-primary">
+                Restart Promotion
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-red">
+                End Promotion
+              </button>
+            </div>
+          </div>
+
+          <!-- popup 20 -->
+          <h2 class="pt-30">Edit Custom Promotion</h2>
+          <div class="freeze-cms-popup">
+            <div class="freeze-cms-cont">
+              <h2 class="text-primary text-center">
+                Edit Custom Promotion
+              </h2>
+              <p>
+                Edit, restart or end the current active Motorspace Fee
+                promotion.
+              </p>
+              <!-- Selected Accounts -->
+              <div class="row mt-20">
+                <div class="col-6">
+                  <h6 class="text-start text-primary text-500">Selected Accounts</h6>
+                  <input type="text" class="form-control form-control-custom text-12 placeholder-color text-start"
+                    placeholder="(38) Accounts" />
+                </div>
+              </div>
+              <div class="row mt-20">
+                <!-- Set Discount -->
+                <div class="col-6">
+                  <h6 class="text-start text-primary text-500">Set Discount</h6>
+                  <input type="text" class="form-control form-control-custom text-12 placeholder-color text-start"
+                    placeholder="50.00%" />
+                </div>
+
+                <!-- Set Timeframe -->
+                <div class="col-6">
+                  <h6 class="text-start text-primary text-500">Set Timeframe</h6>
+                  <select class="form-select form-control-custom text-primary text-12 text-start">
+                    <option selected >14 Days</option>
+                    <option>1 day</option>
+                    <option>2 days</option>
+                    <option>3 days</option>
+                    <option>4 days</option>
+                  </select>
+                </div>
+                <p class="freeze-note text-12 pt-20 text-dark w-80">
+                  <strong>NOTE:</strong>If you end the promotion early, the
+                  discount will still apply to all vehicle trades that were
+                  initiated during the time that the promotion was active.
+                </p>
+              </div>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Cancel
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-primary">
+                Restart Promotion
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-red">
+                End Promotion
+              </button>
+            </div>
+          </div>
+
+          <!-- popup 21 -->
+          <h2 class="pt-30">Custom Promotion</h2>
+          <div class="freeze-cms-popup">
+            <div class="freeze-cms-cont">
+              <h2 class="text-primary text-center">Custom Promotion</h2>
+              <p>
+                Specify the discount and timeframe for the selected
+                accounts.
+              </p>
+              <!-- Selected Accounts -->
+              <div class="d-flex mt-20">
+                <div class="w-50 me-20">
+                  <h6 class="text-start text-primary text-500">Selected Accounts</h6>
+                  <input type="text" class="form-control form-control-custom text-12 placeholder-color text-start"
+                    placeholder="(38) Accounts" />
+                </div>
+                <div>
+                  <button type="button" class="btn mt-0 text-primary cp-edit-btn py-6">
+                    Edit
+                  </button>
+                </div>
+              </div>
+              <div class="row mt-20">
+                <!-- Set Discount -->
+                <div class="col-6">
+                  <h6 class="text-start text-primary text-500">Set Discount</h6>
+                  <input type="text" class="form-control form-control-custom text-12 text-start" placeholder="00.00%" />
+                </div>
+
+                <!-- Set Timeframe -->
+                <div class="col-6">
+                  <h6 class="text-start text-primary text-500">Set Timeframe</h6>
+                  <select class="form-select form-control-custom text-12 text-start">
+                    <option selected >Select option</option>
+                    <option>1 day</option>
+                    <option>2 days</option>
+                    <option>3 days</option>
+                    <option>4 days</option>
+                  </select>
+                </div>
+                <p class="freeze-note text-12 pt-20 text-dark">
+                  <strong>NOTE:</strong> The accounts selected for this
+                  custom promotion are eligible for this specific promotion
+                  only. You can change their future promotion eligibility
+                  from within their profile settings. You can cancel this
+                  promotion by clicking the notification banner at the top
+                  of the screen and clicking ‘End Promotion’.
+                </p>
+              </div>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Cancel
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-primary">
+                Activate Custom Promotion
+              </button>
+            </div>
+          </div>
+
+          <!-- popup 22 -->
+
+          <h2 class="pt-30">Account Created</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 class="text-blue">Account Created</h2>
+              <p class="w-80">
+                All members will receive their log in credentials via email
+                and will be able to activate their accounts instantly.
+              </p>
+              <p class="w-80">
+                If you have made a mistake, you can edit, freeze or delete
+                the account from the Accounts Profile.
+              </p>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-submit-btn w-100 text-primary">
+                Okay
+              </button>
+            </div>
+          </div>
+          <!-- popup 23-->
+          <h2 class="pt-30">Freeze Motorspace Account</h2>
+          <div class="freeze-cms-popup text-center">
+            <div class="freeze-cms-cont">
+              <h2 >Freeze Motorspace Account</h2>
+              <div class="w-70 mx-auto bg-account-manager p-3 rounded-1 text-md-end" style="background-color: rgba(80, 129, 255, 0.05)">
+                <div class="d-flex align-items-center gap-10 ">
+                  <img src="../../assets/images/Vector (3).png" alt="freeze" class="rounded fs-1" />
+                  <div class="d-flex text-start">
+                    <div>
+                      <div class="d-flex align-items-center gap-10">
+                        <h3 class="fw-bold text-primary text-nowrap mb-0 text-18">
+                          Harry Cavell
+                        </h3>
+                        <span class="blue-badge text-10 mb-2 py-1 min-w-70"><img src="../../assets/images/snow.png"
+                            alt="" />
+                          Frozen</span>
+                      </div>
+                      <span class="text-info-main text-12 fw-semibold">
+                        Cavell Cars UK</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="text-start text-12 mt-20 align-items-center mx-auto">
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="checkbox" id="freezeLead" />
+                <label class="form-check-label ms-15 text-500" for="freezeLead">
+                  Freeze the Lead Trader only
+                </label>
+              </div>
+
+              <div class="form-check mt-3">
+                <input class="form-check-input" type="checkbox" id="freezeEntire" />
+                <label class="form-check-label ms-15 text-500" for="freezeEntire">
+                  Freeze the entire account (including Team Members)
+                </label>
+              </div>
+            </div>
+            <div class="freeze-popup-actions d-flex gap-10">
+              <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                Go Back
+              </button>
+              <button type="button" class="btn freeze-submit-btn w-50 text-blue opacity-100" >
+                Freeze Account
+              </button>
+            </div>
+          </div>
+
+          <!-- popup 24 Transfer motorspace account--> 
+            <h2 class="text-primary-700 mt-20">Transfer Motorspace Account New</h2> 
+            <div class="freeze-cms-popup text-center">
+              <div class="freeze-cms-cont">
+
+                <h2 class="text-primary-700">Transfer Motorspace Account</h2>
+
+                <p>
+                  Transfer a Motorspace Account to a new Account Manager by selecting an Account and then selecting the Account Manager you wish to transfer it to.
+                  This will transfer all responsibility and data access to the selected Account Manager and remove it from the Accounts previous Account Manager.
+                </p>
+
+                <!-- ACCOUNT FIELD -->
+                <div class="freeze-search-wrap" id="adminTransAccountWrap1">
+
+                  <h6 class="text-start mt-3 text-14-primary">Select Motorspace Account to Transfer</h6>
+
+                  <input type="text"
+                    class="form-control text-12"
+                    id="adminTransAccountSearch1"
+                    placeholder="Search here..." />
+
+                  <div class="freeze-search-results d-none" id="adminTransAccountResults1">
+                    <table class="table mb-0 freeze-results-table">
+                      <thead>
+                        <tr>
+                          <th>#</th>
+                          <th>Lead Trader</th>
+                          <th>Business Name</th>
+                          <th>Account Manager</th>
+                        </tr>
+                      </thead>
+                      <tbody id="adminTransAccountBody1"></tbody>
+                    </table>
+                  </div>
+
+                  <!-- Current Manager -->
+                  <div class="current-ac-manager d-flex align-items-center mt-0 px-3 py-2 d-none" id="adminTransAccountManagerBox">
+                    <span class="me-0 text-12 fw-normal d-flex align-items-center">Current Account Manager:
+                      <div class="managed-icon pe-1 ps-1">
+                        <img src="../../assets/images/super-admin.png" alt="managed accounts icon">
+                      </div>
+                    </span>
+                    <h6 class="mb-0 text-12 fw-semibold text-dark" id="adminTransAccountManagerName"></h6>
+                  </div>
+
+                </div>
+
+                <!-- NEW MANAGER FIELD (VISIBLE BY DEFAULT) -->
+                <div class="freeze-search-wrap mt-3" id="adminTransAccountWrap2">
+                  <h6 class="text-start text-14-primary">Select New Account Manager</h6>
+                  <input type="text"
+                    class="form-control text-12"
+                    id="adminTransAccountSearch2"
+                    placeholder="Search here..." />
+
+                  <div class="freeze-search-results-new d-none" id="adminTransAccountResults2">
+                        <div class="assign-account-item d-flex align-items-center gap-10 pb-1" data-value="Jac Ferrier" ><img src="../../assets/images/super-admin.png" width="16" height="16">Jac Ferrier</div>
+                        <div class="assign-account-item d-flex align-items-center gap-10 pb-1" data-value="Jack Singleton" ><img src="../../assets/images/super-admin.png" width="16" height="16">Jack Singleton</div>
+                        <div class="assign-account-item d-flex align-items-center gap-10" data-value="Jacob Carlsely" ><img src="../../assets/images/super-admin.png" width="16" height="16">Jacob Carlsely</div>
+                  </div>
+                </div>
+
+              </div>
               <div class="freeze-popup-actions d-flex gap-10">
                 <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
                   Cancel
                 </button>
 
-                <button type="button" class="btn freeze-submit-btn w-50 text-blue" id="AdminUser1Confirm" disabled>
-                  Freeze User
+                <button type="button" class="btn freeze-submit-btn w-50 text-blue" id="adminTransAccountConfirm" disabled>
+                  Confirm Transfer
                 </button>
               </div>
             </div>
             <script>
               document.addEventListener("DOMContentLoaded", function () {
 
-                  const users = [
-                    { name: "Harry Cavell", id: "1075" },
-                    { name: "Harry Carter", id: "0278" },
-                    { name: "Harry Franklin", id: "2687" },
-                    { name: "Harry Potting", id: "0619" }
-                  ];
+                // ---------------- DATA ----------------
+                const accounts = [
+                  { id: "1075", name: "Harriet Cavell", business: "Wheeler Dealer UK", manager: "James Smith" },
+                  { id: "0658", name: "James Carter", business: "Harrow Auto Sales", manager: "Poppy Carlton" },
+                  { id: "2414", name: "Harry Franklin", business: "Pelican Car Sales", manager: "Orla O'Leary" },
+                  { id: "0953", name: "Harry Potting", business: "Elephant Motors Ltd", manager: "Kyle Jones" }
+                ];
 
-                  const searchInput = document.getElementById("AdminUser1Search");
-                  const resultsWrap = document.getElementById("AdminUser1ResultsWrap");
-                  const resultsBody = document.getElementById("AdminUser1ResultsBody");
-                  const popup = document.getElementById("AdminUser1Wrap");
-                  const confirmBtn = document.getElementById("AdminUser1Confirm");
+                // ---------------- ELEMENTS ----------------
+                const accInput = document.getElementById("adminTransAccountSearch1");
+                const accResults = document.getElementById("adminTransAccountResults1");
+                const accBody = document.getElementById("adminTransAccountBody1");
+                const accWrap = document.getElementById("adminTransAccountWrap1");
 
-                  let selectedUser = null;
+                const managerBox = document.getElementById("adminTransAccountManagerBox");
+                const managerName = document.getElementById("adminTransAccountManagerName");
 
-                  function renderRows(data) {
-                    resultsBody.innerHTML = ";
+                const managerInput = document.getElementById("adminTransAccountSearch2");
+                const managerDropdown = document.getElementById("adminTransAccountResults2");
+                const managerItems = managerDropdown.querySelectorAll(".assign-account-item");
+                const managerWrap = document.getElementById("adminTransAccountWrap2");
 
-                    data.forEach(user => {
-                      const tr = document.createElement("tr");
+                const confirmBtn = document.getElementById("adminTransAccountConfirm");
 
-                      const first = user.name.split(" ")[0];
-                      const rest = user.name.split(" ").slice(1).join(" ");
+                let selectedAccount = null;
+                let selectedManager = null;
 
-                      tr.innerHTML = `
-                        <td><strong>${first}</strong> ${rest}</td>
-                        <td>${user.id}</td>
-                      `;
+                // ---------------- ACCOUNT SEARCH ----------------
+                accInput.addEventListener("input", function () {
+                  const term = accInput.value.toLowerCase();
 
-                      tr.addEventListener("click", function () {
-                        document.querySelectorAll("#AdminUser1ResultsBody tr").forEach(row => {
-                          row.classList.remove("active");
-                        });
+                  const filtered = accounts.filter(a =>
+                    a.name.toLowerCase().includes(term) || a.id.includes(term)
+                  );
 
-                        tr.classList.add("active");
-
-                        selectedUser = user;
-                        searchInput.value = user.name;
-                        confirmBtn.disabled = false;
-
-                        resultsWrap.classList.add("d-none");
-                      });
-
-                      resultsBody.appendChild(tr);
-                    });
-                  }
-
-                  function handleSearch() {
-                    const term = searchInput.value.trim().toLowerCase();
-
-                    if (!term) {
-                      closeDropdown();
-                      confirmBtn.disabled = true;
-                      selectedUser = null;
-                      return;
-                    }
-
-                    const filtered = users.filter(user =>
-                      user.name.toLowerCase().includes(term) ||
-                      user.id.includes(term)
-                    );
-
-                    renderRows(filtered);
-
-                    resultsWrap.classList.toggle("d-none", filtered.length === 0);
-
-                    confirmBtn.disabled = true;
-                    selectedUser = null;
-                  }
-
-                  function closeDropdown() {
-                    resultsWrap.classList.add("d-none");
-                  }
-
-                  // outside click
-                  document.addEventListener("click", function (e) {
-                    if (!popup.contains(e.target)) {
-                      closeDropdown();
-                    }
-                  });
-
-                  // prevent close inside
-                  popup.addEventListener("click", function (e) {
-                    e.stopPropagation();
-                  });
-
-                  searchInput.addEventListener("input", handleSearch);
-
+                  renderAccounts(filtered);
+                  accResults.classList.toggle("d-none", filtered.length === 0);
                 });
-            </script>
 
-            <!-- popup2 -->
-            <h2 class="pt-30">Unfreeze CMS User Name</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <!-- Title -->
-                <h2 class="freeze-title">Freeze CMS User</h2>
+                function renderAccounts(data) {
+                  accBody.innerHTML = "";
 
-                <!-- Subtitle -->
-                <p class="freeze-subtitle">
-                  Do you wish to Freeze the following user?
-                </p>
+                  data.forEach(acc => {
+                    const tr = document.createElement("tr");
 
-                <!-- User Info Box -->
+                    tr.innerHTML = `
+                      <td>${acc.id}</td>
+                      <td><strong>${acc.name}</strong></td>
+                      <td>${acc.business}</td>
+                      <td>${acc.manager}</td>
+                    `;
 
-                <div class="w-70 mx-auto p-3 mt-2 mb-2 rounded-1" style="background-color: rgba(151, 71, 255, 0.05);">
-                  <div class="d-flex align-items-center gap-10">
-                    <img src="../../assets/images/office-manager2.png" alt="Office Manager" class="rounded" width="40" />
-                    <div class="d-flex text-start">
-                      <div>
-                        <div class="d-flex align-items-center gap-10">
-                          <h3 class="fw-bold text-primary text-nowrap mb-0 text-18">
-                            User Name
-                          </h3>
-                          <span class="blue-badge text-10 mb-2 py-1 min-w-70"><img src="../../assets/images/snow.png"
-                              alt=" />
-                            Frozen</span>
-                        </div>
-                        <span class="violet-badge text-12 fw-semibold">
-                          <img src="../../assets/images/violet-bage-img.png" alt=" />
-                          Office Manager</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+                    tr.addEventListener("click", function () {
+                      selectedAccount = acc;
 
-                <p class="freeze-note text-12 pt-20 text-dark w-50">
-                  <strong>NOTE:</strong> Freezing a CMS User will not freeze
-                  the accounts they manage.
-                </p>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Go Back
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50" >
-                  Freeze User
-                </button>
-              </div>
-            </div>
+                      accInput.value = acc.name;
+                      accResults.classList.add("d-none");
 
-            <!-- popup3 -->
-            <h2 class="pt-30">Freeze CMS User</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2>CMS User Frozen</h2>
-                <p>User frozen successfully.</p>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-submit-btn w-100 text-blue" >
-                  Okay
-                </button>
-              </div>
-            </div>
-
-            <!-- popup4 -->
-            <h2 class="pt-30">Delete CMS User</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 class="text-danger-main text-red">Delete CMS User</h2>
-                <p>
-                  Deleting this user will remove them, and all of their data
-                  from the Motorspace CMS.
-                </p>
-                <p>
-                  Any accounts managed by this user at the time of its
-                  deletion will need to be re-assigned to a new user first.
-                </p>
-
-                <div class="freeze-search-wrap">
-                  <input type="text" class="form-control freeze-search-input text-12" id="freezeCmsSearchw"
-                    placeholder="Search here..." />
-                  <div class="freeze-search-results d-none" id="freezeCmsResultsWrapsd">
-                    <table class="table mb-0 freeze-results-table">
-                      <thead>
-                        <tr>
-                          <th>Name</th>
-                          <th>#</th>
-                        </tr>
-                      </thead>
-                      <tbody id="freezeCmsResultsBody"></tbody>
-                    </table>
-                  </div>
-                </div>
-                <p class="freeze-note text-12 pt-20 text-dark w-50">
-                  <strong>NOTE:</strong> This action cannot be undone.
-                </p>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Cancel
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-red" >
-                  Delete User
-                </button>
-              </div>
-            </div>
-
-            <!-- popup5 -->
-            <h2 class="pt-30">Delete CMS User</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 class="text-danger-main text-red">Delete CMS User</h2>
-                <p>
-                  Deleting this user will remove them, and all of their data
-                  from the Motorspace CMS. Any accounts managed by this user
-                  at the time of its deletion will need to be re-assigned to a
-                  new user first.
-                </p>
-
-                <div class="w-70 mx-auto p-3 mt-2 mb-2 rounded-1" style="background-color: rgba(151, 71, 255, 0.05);">
-                  <div class="d-flex align-items-center gap-10">
-                    <img src="../../assets/images/office-manager2.png" alt="Office Manager" class="rounded" width="40" />
-                    <div class="d-flex text-start">
-                      <div>
-                        <div class="d-flex align-items-center gap-10">
-                          <h3 class="fw-bold text-primary mb-0 text-18">
-                            User Name
-                          </h3>
-                        </div>
-                        <span class="violet-badge text-12 fw-semibold">
-                          <img src="../../assets/images/violet-bage-img.png" alt=" />Office Manager</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <p class="freeze-note text-12 pt-20 text-dark">
-                  <strong>NOTE:</strong> This action CANNOT be reversed.
-                </p>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Cancel
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-red opacity-100" >
-                  Continue
-                </button>
-              </div>
-            </div>
-
-            <!-- popup6 -->
-            <h2 class="pt-30">Transfer Motorspace Accounts</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 class="text-primary">Transfer Motorspace Accounts</h2>
-                <p>
-                  Before deleting this user, transfer their existing managed
-                  accounts to a new Account Manager.
-                </p>
-
-                <!-- Managed Accounts Title -->
-                <div class="managed-accounts-title d-flex align-items-center gap-10 mt-4">
-                  <div class="managed-icon">
-                    <img src="../../assets/images/super-admin.png" alt="managed accounts icon" />
-                  </div>
-                  <h6 class="mb-0">User Name's Managed Accounts</h6>
-                </div>
-
-                <!-- Accounts Table -->
-                <div class="managed-accounts-table mt-3">
-                  <table class="table mb-0">
-                    <thead>
-                      <tr>
-                        <th>#</th>
-                        <th>Lead Trader</th>
-                        <th>Business Name</th>
-                        <th>Join Date</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr>
-                        <td>3421</td>
-                        <td>Adam Lavelle</td>
-                        <td>Solihull Motors Ltd.</td>
-                        <td>12/03/2025</td>
-                      </tr>
-                      <tr>
-                        <td>2287</td>
-                        <td>Brian Johnson</td>
-                        <td>Car Castle Ltd.</td>
-                        <td>12/03/2025</td>
-                      </tr>
-                      <tr>
-                        <td>1654</td>
-                        <td>Cara Danvers</td>
-                        <td>Cash4Vans Battersea</td>
-                        <td>12/03/2025</td>
-                      </tr>
-                      <tr>
-                        <td>1435</td>
-                        <td>Dave Rowe</td>
-                        <td>MotorMan Sales</td>
-                        <td>12/03/2025</td>
-                      </tr>
-                      <tr>
-                        <td>0932</td>
-                        <td>Elliot Freeman</td>
-                        <td>Luxury Rides Ltd.</td>
-                        <td>12/03/2025</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </div>
-
-                <!-- Select New Manager -->
-                <div class="select-manager-section mt-20 text-start">
-                  <label for=" class="select-manager-label mb-2">
-                    Select New Account Manager
-                  </label>
-                  <input type="text" class="form-control select-manager-input text-12" placeholder="Start typing..." />
-                </div>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal" >
-                  Cancel
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50" style="color: rgba(1, 55, 161, 0.3)">
-                  Confirm Transfer
-                </button>
-              </div>
-            </div>
-
-            <!-- popup7 -->
-            <h2 class="pt-30">Delete CMS User</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 class="text-danger-main text-red">
-                  Confirm User Deletion
-                </h2>
-                <p>
-                  Are you sure you wish to delete this CMS User?
-                  <strong>This cannot be undone.</strong>
-                </p>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Cancel
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-red opacity-100" >
-                  Delete User
-                </button>
-              </div>
-            </div>
-
-            <!-- popup3 -->
-            <h2 class="pt-30">Freeze CMS User</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 class="text-red">CMS User Deleted</h2>
-                <p>User deleted successfully.</p>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-submit-btn w-100 text-blue" >
-                  Okay
-                </button>
-              </div>
-            </div>
-
-            <!--popup 9-->
-            <h2 class="pt-30">Transfer Motorspace Account</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 class="text-primary-700">Transfer Motorspace Account</h2>
-                <p>
-                  Transfer a Motorspace Account to a new Account Manager by
-                  selecting an Account and then selecting the Account Manager
-                  you wish to transfer it to. This will transfer all
-                  responsibility and data access to the selected Account
-                  Manager and remove it from the Accounts previous Account
-                  Manager.
-                </p>
-                <div class="freeze-search-wrap">
-                  <h6 class="text-start mt-3">Select Motorspace Account to Transfer</h6>
-                  <input type="text" class="form-control text-start text-12" id="freezeCmsAccountSearch"
-                    placeholder="Search here..." />
-                  <div class="freeze-search-results d-none" id="freezeCmsResultsWrapd">
-                    <div class="freeze-search-results d-none" id="freezeCmsResultsWrapdd">
-                      <table class="table mb-0 freeze-results-table">
-                        <thead>
-                          <tr>
-                            <th>#</th>
-                            <th>Lead Trader</th>
-                            <th>Business Name</th>
-                            <th>Account Manager</th>
-                          </tr>
-                        </thead>
-                        <tbody id="freezeCmsResultsBodyty"></tbody>
-                      </table>
-                    </div>
-                  </div>
-                </div>
-                <h6 class="text-start mt-3">Select New Account Manager</h6>
-                <input type="text" class="form-control freeze-search-input text-12" id="freezeCmsSearchd"
-                  placeholder="Search here..." />
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Cancel
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-blue" >
-                  Confirm Transfer
-                </button>
-              </div>
-            </div>
-            <!--popup 10-->
-            <h2 class="pt-30">Transfer Motorspace Account</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 class="text-primary">Transfer Motorspace Account</h2>
-                <p>
-                  Transfer a Motorspace Account to a new Account Manager by
-                  selecting an Account and then selecting the Account Manager
-                  you wish to transfer it to. This will transfer all
-                  responsibility and data access to the selected Account
-                  Manager and remove it from the Accounts previous Account
-                  Manager.
-                </p>
-                <div class="freeze-search-wrap">
-                  <h6 class="text-start mt-3 text-500">Select Account to Transfer</h6>
-                  <input type="text" class="form-control freeze-search-input text-start text-12" id="freezeCmsSearchh"
-                    placeholder="Search here..." />
-                  <div class="px-3 py-2 d-inline-flex text-12 align-items-center current-ac-manager">
-                    <span class="me-2 text-dark">
-                      Current Account Manager:
-                    </span>
-
-                    <div class="d-flex align-items-center fw-semibold text-dark">
-                      <div class="managed-icon pe-1">
-                        <img src="../../assets/images/super-admin.png" alt="managed accounts icon" />
-                      </div>
-                      James Smith
-                    </div>
-                  </div>
-                  <h6 class="text-start mt-3 text-500">Select Account to Transfer</h6>
-                  <input type="text" class="form-control freeze-search-input text-12" id="freezeCmsSearche"
-                    placeholder="Search here..." />
-                  <div class="freeze-search-results d-none" id="freezeCmsResultsWrapr">
-                    <table class="table mb-0 freeze-results-table">
-                      <thead>
-                        <tr>
-                          <th>Name</th>
-                          <th>#</th>
-                        </tr>
-                      </thead>
-                      <tbody id="freezeCmsResultsBodyt"></tbody>
-                    </table>
-                  </div>
-                </div>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Cancel
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-blue" >
-                  Confirm Transfer
-                </button>
-              </div>
-            </div>
-            <!-- popup 11 -->
-            <h2 class="pt-30">Account Transferred!</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 class="text-primary">Account Transferred!</h2>
-                <p>Motorspace Account was successfully transferred.</p>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-submit-btn w-100 text-primary">
-                  Okay
-                </button>
-              </div>
-            </div>
-          </div>
-          <div class="col-6">
-            <!-- popup 12 -->
-            <h2 class="pt-30">Freeze Motorspace Account</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2>Freeze Motorspace Account</h2>
-                <p>
-                  Freezing this Account will pause all activity. The user can
-                  still access their account but cannot perform any actions
-                  until you unfreeze them. To unfreeze the account, go to
-                  'Account Options' and reactivate it from there.
-                </p>
-
-                <div class="freeze-search-wrap">
-                  <input type="text" class="form-control freeze-search-input text-12" id="freezeCmsSearch45"
-                    placeholder="Search here..." />
-                  <div class="freeze-search-results d-none" id="freezeCmsResultsWrap23">
-                    <table class="table mb-0 freeze-results-table">
-                      <thead>
-                        <tr>
-                          <th>Name</th>
-                          <th>#</th>
-                        </tr>
-                      </thead>
-                      <tbody id="freezeCmsResultsBodyc"></tbody>
-                    </table>
-                  </div>
-                </div>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Cancel
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-blue" >
-                  Freeze User
-                </button>
-              </div>
-            </div>
-
-            <!-- popup 13 -->
-            <h2 class="pt-30">Motorspace Account Frozen</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 class="text-blue">Motorspace Account Frozen</h2>
-                <p>Entire account successfully frozen.</p>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-submit-btn w-100 text-primary">
-                  Okay
-                </button>
-              </div>
-            </div>
-
-            <!-- popup 14 -->
-            <h2 class="pt-30">Delete Motorspace Account</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 class="text-danger-main text-red">
-                  Delete Motorspace Account
-                </h2>
-                <p>
-                  Deleting this account will also delete all connected
-                  subaccounts. The account will be removed from the system
-                  indefinitely, along with their listed vehicles. Any active
-                  trades taking place will be cancelled and their parties will
-                  be notified accordingly.
-                </p>
-
-                <div class="freeze-search-wrap">
-                  <input type="text" class="form-control freeze-search-input text-12" id="freezeCmsSearchse"
-                    placeholder="Search here..." />
-                  <div class="freeze-search-results d-none" id="freezeCmsResultsW">
-                    <table class="table mb-0 freeze-results-table">
-                      <thead>
-                        <tr>
-                          <th>Name</th>
-                          <th>#</th>
-                        </tr>
-                      </thead>
-                      <tbody id="freezeCmsResultsBod"></tbody>
-                    </table>
-                  </div>
-                </div>
-                <p class="freeze-note text-12 pt-20 text-dark w-50">
-                  <strong>NOTE:</strong> This action cannot be undone..
-                </p>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Cancel
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-red" >
-                  Delete Account
-                </button>
-              </div>
-            </div>
-
-            <!-- popup 15 -->
-            <h2 class="pt-30">Confirm Account Deletion</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 class="text-danger-main text-red">
-                  Confirm Account Deletion
-                </h2>
-                <p>
-                  Are you sure you wish to delete this account?
-                  <strong>This cannot be undone.</strong>
-                </p>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Cancel
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-red opacity-100" >
-                  Delete Account
-                </button>
-              </div>
-            </div>
-
-            <!-- popup 16 -->
-            <h2 class="pt-30">Account Deleted</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 class="text-red">Account Deleted</h2>
-                <p>Account successfully deleted.</p>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-submit-btn w-100 text-blue">
-                  Okay
-                </button>
-              </div>
-            </div>
-
-            <!-- popup 17 -->
-            <h2 class="pt-30">Motorspace Discounts</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 class="text-primary">Motorspace Discounts</h2>
-                <p>Select an option:</p>
-              </div>
-              <div>
-                <p class="text-primary p-3 fw-semibold ms-discount bg-light discount-btn-1">
-                  Create a Promotion for Eligible Accounts only
-                </p>
-                <p class="text-primary p-3 fw-semibold ms-discount bg-light discount-btn-2">
-                  Manually Select Accounts for a Custom Promotion
-                </p>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-submit-btn w-100 text-secondary">
-                  Cancel
-                </button>
-              </div>
-            </div>
-
-            <!-- popup 18 -->
-            <h2 class="pt-30">Promotion for Eligible Accounts</h2>
-            <div class="freeze-cms-popup">
-              <div class="freeze-cms-cont">
-                <h2 class="text-primary text-center">
-                  Promotion for Eligible Accounts
-                </h2>
-                <p>
-                  Create a site-wide discount on Motorspace Fees for all
-                  qualifying Accounts.
-                </p>
-                <div class="row mt-20">
-                  <!-- Set Discount -->
-                  <div class="col-6">
-                    <h6 class="text-start text-primary text-500">Set Discount</h6>
-                    <input type="text" class="form-control form-control-custom text-12 text-start" placeholder="00.00%" />
-                  </div>
-
-                  <!-- Set Timeframe -->
-                  <div class="col-6">
-                    <h6 class="text-start text-primary text-500">Set Timeframe</h6>
-                    <select class="form-select form-control-custom text-12 text-start">
-                      <option selected >Select option</option>
-                      <option>1 Week</option>
-                      <option>2 Weeks</option>
-                      <option>1 Month</option>
-                      <option>3 Months</option>
-                    </select>
-                  </div>
-                  <p class="freeze-note text-12 pt-20 text-dark w-80">
-                    <strong>NOTE:</strong>You can cancel this promotion by
-                    clicking the notification banner at the top of the screen
-                    and clicking ‘End Promotion’.
-                  </p>
-                </div>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Cancel
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-primary">
-                  Activate Promotion
-                </button>
-              </div>
-            </div>
-
-            <!-- popup 19 -->
-            <h2 class="pt-30">Edit Active Promotion</h2>
-            <div class="freeze-cms-popup">
-              <div class="freeze-cms-cont">
-                <h2 class="text-primary text-center">
-                  Edit Active Promotion
-                </h2>
-                <p>
-                  Edit, restart or end the current active Motorspace Fee
-                  promotion.
-                </p>
-                <div class="row mt-20">
-                  <!-- Set Discount -->
-                  <div class="col-6">
-                    <h6 class="text-start text-primary text-500">Set Discount</h6>
-                    <input type="text" class="form-control form-control-custom text-12 placeholder-color text-start"
-                      placeholder="50.00%" />
-                  </div>
-
-                  <!-- Set Timeframe -->
-                  <div class="col-6">
-                    <h6 class="text-start text-primary text-500">Set Timeframe</h6>
-                    <select class="form-select form-control-custom text-primary text-12 text-start">
-                      <option selected >7 Days</option>
-                      <option>1 day</option>
-                      <option>2 days</option>
-                      <option>3 days</option>
-                      <option>4 days</option>
-                    </select>
-                  </div>
-                  <p class="freeze-note text-12 pt-20 text-dark w-80">
-                    <strong>NOTE:</strong>If you end the promotion early, the discount will still apply to all vehicle trades that were initiated during the time that the promotion was active.
-                  </p>
-                </div>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Cancel
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-primary">
-                  Restart Promotion
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-red">
-                  End Promotion
-                </button>
-              </div>
-            </div>
-
-            <!-- popup 20 -->
-            <h2 class="pt-30">Edit Custom Promotion</h2>
-            <div class="freeze-cms-popup">
-              <div class="freeze-cms-cont">
-                <h2 class="text-primary text-center">
-                  Edit Custom Promotion
-                </h2>
-                <p>
-                  Edit, restart or end the current active Motorspace Fee
-                  promotion.
-                </p>
-                <!-- Selected Accounts -->
-                <div class="row mt-20">
-                  <div class="col-6">
-                    <h6 class="text-start text-primary text-500">Selected Accounts</h6>
-                    <input type="text" class="form-control form-control-custom text-12 placeholder-color text-start"
-                      placeholder="(38) Accounts" />
-                  </div>
-                </div>
-                <div class="row mt-20">
-                  <!-- Set Discount -->
-                  <div class="col-6">
-                    <h6 class="text-start text-primary text-500">Set Discount</h6>
-                    <input type="text" class="form-control form-control-custom text-12 placeholder-color text-start"
-                      placeholder="50.00%" />
-                  </div>
-
-                  <!-- Set Timeframe -->
-                  <div class="col-6">
-                    <h6 class="text-start text-primary text-500">Set Timeframe</h6>
-                    <select class="form-select form-control-custom text-primary text-12 text-start">
-                      <option selected >14 Days</option>
-                      <option>1 day</option>
-                      <option>2 days</option>
-                      <option>3 days</option>
-                      <option>4 days</option>
-                    </select>
-                  </div>
-                  <p class="freeze-note text-12 pt-20 text-dark w-80">
-                    <strong>NOTE:</strong>If you end the promotion early, the
-                    discount will still apply to all vehicle trades that were
-                    initiated during the time that the promotion was active.
-                  </p>
-                </div>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Cancel
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-primary">
-                  Restart Promotion
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-red">
-                  End Promotion
-                </button>
-              </div>
-            </div>
-
-            <!-- popup 21 -->
-            <h2 class="pt-30">Custom Promotion</h2>
-            <div class="freeze-cms-popup">
-              <div class="freeze-cms-cont">
-                <h2 class="text-primary text-center">Custom Promotion</h2>
-                <p>
-                  Specify the discount and timeframe for the selected
-                  accounts.
-                </p>
-                <!-- Selected Accounts -->
-                <div class="d-flex mt-20">
-                  <div class="w-50 me-20">
-                    <h6 class="text-start text-primary text-500">Selected Accounts</h6>
-                    <input type="text" class="form-control form-control-custom text-12 placeholder-color text-start"
-                      placeholder="(38) Accounts" />
-                  </div>
-                  <div>
-                    <button type="button" class="btn mt-0 text-primary cp-edit-btn py-6">
-                      Edit
-                    </button>
-                  </div>
-                </div>
-                <div class="row mt-20">
-                  <!-- Set Discount -->
-                  <div class="col-6">
-                    <h6 class="text-start text-primary text-500">Set Discount</h6>
-                    <input type="text" class="form-control form-control-custom text-12 text-start" placeholder="00.00%" />
-                  </div>
-
-                  <!-- Set Timeframe -->
-                  <div class="col-6">
-                    <h6 class="text-start text-primary text-500">Set Timeframe</h6>
-                    <select class="form-select form-control-custom text-12 text-start">
-                      <option selected >Select option</option>
-                      <option>1 day</option>
-                      <option>2 days</option>
-                      <option>3 days</option>
-                      <option>4 days</option>
-                    </select>
-                  </div>
-                  <p class="freeze-note text-12 pt-20 text-dark">
-                    <strong>NOTE:</strong> The accounts selected for this
-                    custom promotion are eligible for this specific promotion
-                    only. You can change their future promotion eligibility
-                    from within their profile settings. You can cancel this
-                    promotion by clicking the notification banner at the top
-                    of the screen and clicking ‘End Promotion’.
-                  </p>
-                </div>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Cancel
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-primary">
-                  Activate Custom Promotion
-                </button>
-              </div>
-            </div>
-
-            <!-- popup 22 -->
-
-            <h2 class="pt-30">Account Created</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 class="text-blue">Account Created</h2>
-                <p class="w-80">
-                  All members will receive their log in credentials via email
-                  and will be able to activate their accounts instantly.
-                </p>
-                <p class="w-80">
-                  If you have made a mistake, you can edit, freeze or delete
-                  the account from the Accounts Profile.
-                </p>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-submit-btn w-100 text-primary">
-                  Okay
-                </button>
-              </div>
-            </div>
-            <!-- popup 23-->
-            <h2 class="pt-30">Freeze Motorspace Account</h2>
-            <div class="freeze-cms-popup text-center">
-              <div class="freeze-cms-cont">
-                <h2 >Freeze Motorspace Account</h2>
-                <div class="w-70 mx-auto bg-account-manager p-3 rounded-1 text-md-end" style="background-color: rgba(80, 129, 255, 0.05)">
-                  <div class="d-flex align-items-center gap-10 ">
-                    <img src="../../assets/images/Vector (3).png" alt="freeze" class="rounded fs-1" />
-                    <div class="d-flex text-start">
-                      <div>
-                        <div class="d-flex align-items-center gap-10">
-                          <h3 class="fw-bold text-primary text-nowrap mb-0 text-18">
-                            Harry Cavell
-                          </h3>
-                          <span class="blue-badge text-10 mb-2 py-1 min-w-70"><img src="../../assets/images/snow.png"
-                              alt=" />
-                            Frozen</span>
-                        </div>
-                        <span class="text-info-main text-12 fw-semibold">
-                          Cavell Cars UK</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="text-start text-12 mt-20 align-items-center mx-auto">
-                <div class="form-check mb-2">
-                  <input class="form-check-input" type="checkbox" id="freezeLead" />
-                  <label class="form-check-label ms-15 text-500" for="freezeLead">
-                    Freeze the Lead Trader only
-                  </label>
-                </div>
-
-                <div class="form-check mt-3">
-                  <input class="form-check-input" type="checkbox" id="freezeEntire" />
-                  <label class="form-check-label ms-15 text-500" for="freezeEntire">
-                    Freeze the entire account (including Team Members)
-                  </label>
-                </div>
-              </div>
-              <div class="freeze-popup-actions d-flex gap-10">
-                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                  Go Back
-                </button>
-                <button type="button" class="btn freeze-submit-btn w-50 text-blue opacity-100" >
-                  Freeze Account
-                </button>
-              </div>
-            </div>
-
-            <!-- popup 24 Transfer motorspace account--> 
-             <h2 class="text-primary-700 mt-20">Transfer Motorspace Account New</h2> 
-             <div class="freeze-cms-popup text-center">
-                <div class="freeze-cms-cont">
-
-                  <h2 class="text-primary-700">Transfer Motorspace Account</h2>
-
-                  <p>
-                    Transfer a Motorspace Account to a new Account Manager by selecting an Account and then selecting the Account Manager you wish to transfer it to.
-                    This will transfer all responsibility and data access to the selected Account Manager and remove it from the Accounts previous Account Manager.
-                  </p>
-
-                  <!-- ACCOUNT FIELD -->
-                  <div class="freeze-search-wrap" id="adminTransAccountWrap1">
-
-                    <h6 class="text-start mt-3 text-14-primary">Select Motorspace Account to Transfer</h6>
-
-                    <input type="text"
-                      class="form-control text-12"
-                      id="adminTransAccountSearch1"
-                      placeholder="Search here..." />
-
-                    <div class="freeze-search-results d-none" id="adminTransAccountResults1">
-                      <table class="table mb-0 freeze-results-table">
-                        <thead>
-                          <tr>
-                            <th>#</th>
-                            <th>Lead Trader</th>
-                            <th>Business Name</th>
-                            <th>Account Manager</th>
-                          </tr>
-                        </thead>
-                        <tbody id="adminTransAccountBody1"></tbody>
-                      </table>
-                    </div>
-
-                    <!-- Current Manager -->
-                    <div class="current-ac-manager d-flex align-items-center mt-0 px-3 py-2 d-none" id="adminTransAccountManagerBox">
-                      <span class="me-0 text-12 fw-normal d-flex align-items-center">Current Account Manager:
-                        <div class="managed-icon pe-1 ps-1">
-                          <img src="../../assets/images/super-admin.png" alt="managed accounts icon">
-                        </div>
-                      </span>
-                      <h6 class="mb-0 text-12 fw-semibold text-dark" id="adminTransAccountManagerName"></h6>
-                    </div>
-
-                  </div>
-
-                  <!-- NEW MANAGER FIELD (VISIBLE BY DEFAULT) -->
-                  <div class="freeze-search-wrap mt-3" id="adminTransAccountWrap2">
-                    <h6 class="text-start text-14-primary">Select New Account Manager</h6>
-                    <input type="text"
-                      class="form-control text-12"
-                      id="adminTransAccountSearch2"
-                      placeholder="Search here..." />
-
-                    <div class="freeze-search-results-new d-none" id="adminTransAccountResults2">
-                          <div class="assign-account-item d-flex align-items-center gap-10 pb-1" data-value="Jac Ferrier" ><img src="../../assets/images/super-admin.png" width="16" height="16">Jac Ferrier</div>
-                          <div class="assign-account-item d-flex align-items-center gap-10 pb-1" data-value="Jack Singleton" ><img src="../../assets/images/super-admin.png" width="16" height="16">Jack Singleton</div>
-                          <div class="assign-account-item d-flex align-items-center gap-10" data-value="Jacob Carlsely" ><img src="../../assets/images/super-admin.png" width="16" height="16">Jacob Carlsely</div>
-                    </div>
-                  </div>
-
-                </div>
-                <div class="freeze-popup-actions d-flex gap-10">
-                  <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
-                    Cancel
-                  </button>
-
-                  <button type="button" class="btn freeze-submit-btn w-50 text-blue" id="adminTransAccountConfirm" disabled>
-                    Confirm Transfer
-                  </button>
-                </div>
-              </div>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-
-                  // ---------------- DATA ----------------
-                  const accounts = [
-                    { id: "1075", name: "Harriet Cavell", business: "Wheeler Dealer UK", manager: "James Smith" },
-                    { id: "0658", name: "James Carter", business: "Harrow Auto Sales", manager: "Poppy Carlton" },
-                    { id: "2414", name: "Harry Franklin", business: "Pelican Car Sales", manager: "Orla O'Leary" },
-                    { id: "0953", name: "Harry Potting", business: "Elephant Motors Ltd", manager: "Kyle Jones" }
-                  ];
-
-                  // ---------------- ELEMENTS ----------------
-                  const accInput = document.getElementById("adminTransAccountSearch1");
-                  const accResults = document.getElementById("adminTransAccountResults1");
-                  const accBody = document.getElementById("adminTransAccountBody1");
-                  const accWrap = document.getElementById("adminTransAccountWrap1");
-
-                  const managerBox = document.getElementById("adminTransAccountManagerBox");
-                  const managerName = document.getElementById("adminTransAccountManagerName");
-
-                  const managerInput = document.getElementById("adminTransAccountSearch2");
-                  const managerDropdown = document.getElementById("adminTransAccountResults2");
-                  const managerItems = managerDropdown.querySelectorAll(".assign-account-item");
-                  const managerWrap = document.getElementById("adminTransAccountWrap2");
-
-                  const confirmBtn = document.getElementById("adminTransAccountConfirm");
-
-                  let selectedAccount = null;
-                  let selectedManager = null;
-
-                  // ---------------- ACCOUNT SEARCH ----------------
-                  accInput.addEventListener("input", function () {
-                    const term = accInput.value.toLowerCase();
-
-                    const filtered = accounts.filter(a =>
-                      a.name.toLowerCase().includes(term) || a.id.includes(term)
-                    );
-
-                    renderAccounts(filtered);
-                    accResults.classList.toggle("d-none", filtered.length === 0);
-                  });
-
-                  function renderAccounts(data) {
-                    accBody.innerHTML = ";
-
-                    data.forEach(acc => {
-                      const tr = document.createElement("tr");
-
-                      tr.innerHTML = `
-                        <td>${acc.id}</td>
-                        <td><strong>${acc.name}</strong></td>
-                        <td>${acc.business}</td>
-                        <td>${acc.manager}</td>
-                      `;
-
-                      tr.addEventListener("click", function () {
-                        selectedAccount = acc;
-
-                        accInput.value = acc.name;
-                        accResults.classList.add("d-none");
-
-                        // show current manager
-                        managerBox.classList.remove("d-none");
-                        managerName.textContent = acc.manager;
-
-                        checkEnable();
-                      });
-
-                      accBody.appendChild(tr);
-                    });
-                  }
-
-                  // ---------------- MANAGER SEARCH (CUSTOM DIV) ----------------
-                  managerInput.addEventListener("input", function () {
-                    const term = this.value.toLowerCase();
-                    let hasMatch = false;
-
-                    managerItems.forEach(item => {
-                      const text = item.dataset.value.toLowerCase();
-
-                      if (text.includes(term)) {
-                        item.style.display = "flex";
-                        hasMatch = true;
-                      } else {
-                        item.style.display = "none";
-                      }
-                    });
-
-                    managerDropdown.classList.toggle("d-none", !hasMatch);
-                  });
-
-                  // ---------------- MANAGER SELECT ----------------
-                  managerItems.forEach(item => {
-                    item.addEventListener("click", function () {
-
-                      selectedManager = this.dataset.value;
-                      managerInput.value = selectedManager;
-
-                      // highlight
-                      managerItems.forEach(i => i.classList.remove("active"));
-                      this.classList.add("active");
-
-                      managerDropdown.classList.add("d-none");
+                      // show current manager
+                      managerBox.classList.remove("d-none");
+                      managerName.textContent = acc.manager;
 
                       checkEnable();
                     });
+
+                    accBody.appendChild(tr);
+                  });
+                }
+
+                // ---------------- MANAGER SEARCH (CUSTOM DIV) ----------------
+                managerInput.addEventListener("input", function () {
+                  const term = this.value.toLowerCase();
+                  let hasMatch = false;
+
+                  managerItems.forEach(item => {
+                    const text = item.dataset.value.toLowerCase();
+
+                    if (text.includes(term)) {
+                      item.style.display = "flex";
+                      hasMatch = true;
+                    } else {
+                      item.style.display = "none";
+                    }
                   });
 
-                  // ---------------- BUTTON ENABLE ----------------
-                  function checkEnable() {
-                    confirmBtn.disabled = !(selectedAccount && selectedManager);
+                  managerDropdown.classList.toggle("d-none", !hasMatch);
+                });
+
+                // ---------------- MANAGER SELECT ----------------
+                managerItems.forEach(item => {
+                  item.addEventListener("click", function () {
+
+                    selectedManager = this.dataset.value;
+                    managerInput.value = selectedManager;
+
+                    // highlight
+                    managerItems.forEach(i => i.classList.remove("active"));
+                    this.classList.add("active");
+
+                    managerDropdown.classList.add("d-none");
+
+                    checkEnable();
+                  });
+                });
+
+                // ---------------- BUTTON ENABLE ----------------
+                function checkEnable() {
+                  confirmBtn.disabled = !(selectedAccount && selectedManager);
+                }
+
+                // ---------------- OUTSIDE CLICK ----------------
+                document.addEventListener("click", function (e) {
+
+                  if (!accWrap.contains(e.target)) {
+                    accResults.classList.add("d-none");
                   }
 
-                  // ---------------- OUTSIDE CLICK ----------------
-                  document.addEventListener("click", function (e) {
-
-                    if (!accWrap.contains(e.target)) {
-                      accResults.classList.add("d-none");
-                    }
-
-                    if (!managerWrap.contains(e.target)) {
-                      managerDropdown.classList.add("d-none");
-                    }
-
-                  });
+                  if (!managerWrap.contains(e.target)) {
+                    managerDropdown.classList.add("d-none");
+                  }
 
                 });
-              </script>
-            <!--Transfer motorspace account  end -->
 
-          </div>
+              });
+            </script>
+          <!--Transfer motorspace account  end -->
+
         </div>
-      
       </div>
+    
+    </div>
   
   <div class="row g-30">
     <!-- popup 1 -->
@@ -1672,6 +1669,7 @@
                       </div>
                     </div>
 
+
                     <div class="col-auto">
                       <div class="dropdown custom-filter text-gray">
                         <button class="btn filter-btn dropdown-toggle min-w-140" data-bs-toggle="dropdown">
@@ -1685,12 +1683,13 @@
                       </div>
                     </div>
 
+
                     <div class="col-auto">
                       <div class="dropdown custom-filter text-gray">
                         <button class="btn filter-btn dropdown-toggle min-w-140" data-bs-toggle="dropdown" aria-expanded="false">
                           Business Name
                         </button>
-                        <ul class="dropdown-menu custom-menu" style=">
+                        <ul class="dropdown-menu custom-menu" style="">
                           <li><a class="dropdown-item selected" href="#">Business Name</a></li>
                           <li><a class="dropdown-item" href="#">Sale Team</a></li>
                           <li><a class="dropdown-item" href="#">Company Name</a></li>
@@ -1777,6 +1776,7 @@
                     <td class="text-black text-14">Account Manager</td>
                   </tr>
 
+
                   <tr>
                     <td class="text-center"><input class="custom-promotion-row-checkbox" type="checkbox"></td>
 
@@ -1822,6 +1822,8 @@
                     <td class="text-black text-14">Account Manager</td>
                   </tr>
 
+
+
                 </tbody>
               </table>
             </div>
@@ -1833,7 +1835,8 @@
       </div>
     </div>
   </div>
-
+</div>
+  </main>
   
    <!-- jQuery library js -->
   <script src="../../assets/js/jquery-3.7.1.min.js"></script>

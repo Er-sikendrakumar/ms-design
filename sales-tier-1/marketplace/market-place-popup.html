@@ -1,28 +1,24 @@
 <!-- meta tags and other links -->
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" data-theme="light">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Motor Space</title>
-  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16">
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.svg" sizes="16x16" />
   <!-- Fontawesome css -->
   <link rel="stylesheet" href="../../assets/css/fontawesome.all.min.css" />
-  <link rel="stylesheet" href="../../assets/css/flatpickr.min.css">
+
   <!-- BootStrap css -->
-  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="../../assets/css/data-tables.css" />
   <!-- main css -->
-  <link rel="stylesheet" href="../../assets/css/data-tables.css">
-  <link rel="stylesheet" href="../../assets/css/style.css">
-  
+  <link rel="stylesheet" href="../../assets/css/style.css" />
   <link rel="stylesheet" href="../../assets/css/lead-center.css">
   <link rel="stylesheet" href="../../assets/css/lead-trader.css">
-  <link rel="stylesheet" href="../../assets/css/create-form.css">
-  <link rel="stylesheet" href="../../assets/css/account-admin.css">
-  <link rel="stylesheet" href="../../assets/css/popup.css">
-  <link rel="stylesheet" href="../../assets/css/responsive.css">
-
+  <link rel="stylesheet" href="../../assets/css/popup.css" />
+  <link rel="stylesheet" href="../../assets/css/responsive.css" />
 </head>
 
 <body>
@@ -31,12 +27,12 @@
       <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
     </button>
     <div>
-      <a href="../management/location-marketplace.html" class="sidebar-logo">
+      <a href="#" class="sidebar-logo">
         <img src="../../assets/images/logo.png" alt="site logo" class="light-logo">
         <img src="../../assets/images/logo-icon.svg" alt="site logo" class="logo-icon">
       </a>
     </div>
-    <div class="sidebar-menu-area d-flex flex-column justify-content-between gap-5">
+    <div class="sidebar-menu-area d-flex flex-column justify-content-between  gap-5">
       <div class="accordion" id="leadTraderMenu">
         <div class="accordion-item">
           <h2 class="accordion-header" id="headingBuyVehicles">
@@ -49,34 +45,34 @@
             <div class="accordion-body">
               <ul class="sidebar-menu" id="sidebar-menu">
                 <li>
-                  <a href="../marketplace/marketplace.html">
+                  <a href="#" class="active">
                     <img src="../../assets/images/side-menu/marketplace.svg" alt="">
                     <span>Marketplace</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../pending-purchases/pending-purchase-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/purchased.svg" alt="">
                     <span>Pending Purchases</span>
                     <span class="count">4</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../offer-sent/offer-sent-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/sent.svg" alt="">
                     <span>Offers Sent</span>
                     <span class="count blue-count">11</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../counteroffer-received/counteroffer-received-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/received.svg" alt="">
                     <span>Counters Received</span>
                     <span class="count">2</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../purchased-vehicles/purchase-vehicles-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/purchased.svg" alt="">
                     <span>Purchased Vehicles</span>
                     <span class="count blue-count">52</span>
@@ -88,8 +84,8 @@
         </div>
         <div class="accordion-item">
           <h2 class="accordion-header" id="headingSellVehicles">
-            <button class="accordion-button" type="button" data-bs-toggle="collapse"
-              data-bs-target="#collapseSellVehicles" aria-expanded="true" aria-controls="collapseSellVehicles">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseSellVehicles" aria-expanded="false" aria-controls="collapseSellVehicles">
               <img src="../../assets/images/sell-cars-white.png" alt="Sell Vehicles"> <span>Sell Vehicles</span>
             </button>
           </h2>
@@ -97,42 +93,42 @@
             <div class="accordion-body">
               <ul class="sidebar-menu" id="sidebar-menu2">
                 <li>
-                  <a href="../active-listing/active-listings-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/vehicle-sales.svg" alt="">
                     <span>Active Listings</span>
                     <span class="count blue-count">12</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../pending-sales/pending-sales-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/purchased.svg" alt="">
                     <span>Pending Purchases</span>
                     <span class="count">4</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../offers-received/offers-received-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/received.svg" alt="">
                     <span>Offers Received</span>
                     <span class="count">9</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../counteroffer-sent/counteroffer-sent-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/sent.svg" alt="">
                     <span>Counters Sent</span>
                     <span class="count">2</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../sold-vehicles/sold-vehicles-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/purchased.svg" alt="">
                     <span>Sold Vehicles</span>
                     <span class="count blue-count">83</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../draft/draft-home.html">
+                  <a href="#">
                     <img src="../../assets/images/side-menu/cars-white.svg" alt="">
                     <span>Draft</span>
                     <span class="count blue-count">9</span>
@@ -144,8 +140,8 @@
         </div>
         <div class="accordion-item">
           <h2 class="accordion-header" id="headingManagement">
-            <button class="accordion-button" type="button" data-bs-toggle="collapse"
-              data-bs-target="#collapseManagement" aria-expanded="true" aria-controls="collapseManagement">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseManagement" aria-expanded="false" aria-controls="collapseManagement">
               <img src="../../assets/images/management-white.png" alt="Management"> <span>Management</span>
             </button>
           </h2>
@@ -153,14 +149,28 @@
             <div class="accordion-body">
               <ul class="sidebar-menu">
                 <li>
-                  <a href="../approvals/approvals.html">
+                  <a href="javascript:void(0)">
+                    <img src="../../assets/images/side-menu/home.svg" alt="">
+                    <span>Locations</span>
+                    <span class="count blue-count">3</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">
                     <img src="../../assets/images/side-menu/approval.svg" alt="">
                     <span>Approvals</span>
                     <span class="count">3</span>
                   </a>
                 </li>
                 <li>
-                  <a href="../settings/setting.html">
+                  <a href="javascript:void(0)">
+                    <img src="../../assets/images/side-menu/file.svg" alt="">
+                    <span>Fees & Invoices</span>
+                    <span class="count">3</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">
                     <img src="../../assets/images/side-menu/settings.svg" alt="">
                     <span>Settings</span>
                   </a>
@@ -184,14 +194,14 @@
             <button type="button" class="sidebar-mobile-toggle">
               <img src="../../assets/images/side-menu/menu-icon.svg" alt="menu icon">
             </button>
-            <h1 class="mb-0 text-26">Market Place Popup</h1>
+            <h1 class="mb-0 text-26">Marketplace</h1>
           </div>
         </div>
         <div class="col-auto">
           <div class="d-flex flex-wrap align-items-center gap-10">
-            <h5 class="mb-0">James Johnson</h5>
-            <a href="#" class="notification notification-trigger">
-              <img src="../../assets/images/notification.svg" alt="notification">
+            <h5 class="mb-0">John Smith | <span class="text-orange">KangarooUK</span></h5>
+            <a href="#" class="notification notification-trigger"><img src="../../assets/images/notification.svg"
+                alt="notification">
               <div class="notification-popup notification-green">
                 <div class="notification-card">
                   <button class="btn-close"></button>
@@ -199,7 +209,8 @@
                     Purchase Request Sent
                   </div>
                   <div class="notification-desc">
-                    <strong> Mercedes-Benz EQA 250 (£12,599)</strong> - you’ve submitted a purchase request for this vehicle.
+                    <strong>Mercedes-Benz EQA 250 (£12,599) - </strong> you’ve submitted a purchase request for this
+                    vehicle.
                   </div>
                 </div>
               </div>
@@ -209,22 +220,262 @@
       </div>
     </div>
 
-lt_render_html_fragment(__DIR__ . '/market-place-popup.html');
+    <div class="dashboard-main-body">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col-6">
+            <!-- popup1  -->
 
+            <h2 class="pt-30">Buy Now ?</h2>
+            <div class="freeze-cms-popup text-center">
+              <div class="freeze-cms-cont">
+                <h2 class="text-green fst-italic fw-bolder text-26">
+                  Buy Now ?
+                </h2>
+                <p class="fw-medium text-14">
+                  Do you wish to purchase of the following vehicle?
+                </p>
+                <h4 class="text-black text-20">Mercedes–Benz EQA 250</h4>
+                <div class="text-12 text-lightblue fw-semibold">
+                  140kW AMG Line Premium 66.5kWh 5dr Auto
+                </div>
+
+                <div class="active-plate-badge m-2">
+                  AB12 CDE
+                </div>
+                <div class="bg-green-10 popup-price-badge my-2">
+                  <span>Sale price:</span>
+                  <span>£18,650</span>
+                </div>
+
+                <div class="popup-mw-badge mt-20">
+                  <label for="assignBuyer1" class="form-label-custom text-12">Vehicle Location *</label>
+                  <select id="assignBuyer1" class="form-select text-12 text-secondary">
+                    <option selected>Select...</option>
+                    <option>Buyer 1</option>
+                    <option>Buyer 2</option>
+                    <option>Buyer 3</option>
+                  </select>
+                </div>
+                <div class="filter-value popup-mw-badge pt-20">
+                  <p class="fw-bold">Please note:</p>
+                  <p class="fw-medium">Once you have clicked BUY NOW you will be locked into the
+                  purchase of this vehicle, as per our terms & conditions.
+                </p>
+                </div>
+
+                <div class="text-start popup-mw-badge pt-20">
+                  <div class="form-check mb-3 custom-option">
+                    <div class="d-flex">
+                      <input class="form-check-input radio-check mt-2" type="radio" name="derivative" id="opt1"
+                        checked />
+                      <label class="form-check-label text-12 fw-medium ps-2" for="opt1">
+                        By ticking this box, you confirm that you’ve read and
+                        agreed to the Motorspace Terms & Conditions
+                      </label>
+                    </div>
+                    <a href="#" class="text-primary text-12 fw-semibold ps-4">
+                      Click for Full T&Cs
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="freeze-popup-actions w-100 d-flex gap-10">
+                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                  Cancel
+                </button>
+                <button type="button" class="btn freeze-submit-btn w-50 fst-italic text-green">
+                  Buy Now
+                </button>
+              </div>
+            </div>
+
+            <!-- left side add -->
+          </div>
+          <div class="col-6">
+            <!-- popup 2 -->
+
+            <h2 class="pt-30">Send Offer</h2>
+            <div class="freeze-cms-popup text-center">
+              <div class="freeze-cms-cont">
+                <h2 class="text-blue fw-bolder text-26">Send Offer</h2>
+
+                <h4 class="text-black text-20">Mercedes–Benz EQA 250</h4>
+                <div class="text-12 text-lightblue fw-semibold">
+                  140kW AMG Line Premium 66.5kWh 5dr Auto
+                </div>
+
+                <div class="active-plate-badge m-2">
+                  AB12 CDE
+                </div>
+                <div class="blue-badge popup-price-badge my-2">
+                  <span>Sale Price:</span>
+                  <span>£12,599</span>
+                </div>
+
+                <div class="popup-price-badge border my-2 py-1">
+                  <label for="updatedPrice" class="mb-0 text-14 text-nowrap fw-medium">Your Offer:</label>
+                  <input id="updatedPrice" type="text"
+                    class="form-control border-0 shadow-none bg-transparent flex-grow-1" />
+                </div>
+
+                <div class="filter-value popup-mw-badge pt-20">
+                  <p class="fw-bold">
+                    Please note:
+                  </p>
+                  <p class="fw-medium">
+                    Once you have clicked BUY NOW you will be locked into the
+                    purchase of this vehicle, as per our terms & conditions.
+                  </p>
+                </div>
+
+                <div class="popup-mw-badge mt-20">
+                  <label for="assignBuyer1" class="form-label-custom text-12">Vehicle Location *</label>
+                  <select id="assignBuyer1" class="form-select text-12 text-secondary">
+                    <option selected>Select...</option>
+                    <option>Buyer 1</option>
+                    <option>Buyer 2</option>
+                    <option>Buyer 3</option>
+                  </select>
+                </div>
+
+                <div class="terms-box d-flex align-items-start gap-3">
+                  <!-- Green Check Circle -->
+                  <div class="check-circle">
+                    <i class="bi bi-check-circle"></i>
+                  </div>
+
+                  <!-- Text Content -->
+                  <div class="text-start popup-mw-badge pt-20">
+                    <div class="form-check mb-3 custom-option">
+                      <div class="d-flex">
+                        <input class="form-check-input radio-check mt-2" type="radio" name="derivative" id="opt1"
+                          checked />
+                        <label class="form-check-label text-12 fw-medium ps-2" for="opt1">
+                          By ticking this box, you confirm that you’ve read
+                          and agreed to the Motorspace Terms & Conditions
+                        </label>
+                      </div>
+                      <a href="#" class="text-primary text-12 fw-semibold ps-4 pt-5">Click for Full T&Cs
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="freeze-popup-actions w-100 d-flex gap-10">
+                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">
+                  Cancel
+                </button>
+                <button type="button" class="btn freeze-submit-btn w-50 text-blue">
+                  Send offer
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div class="notification-panel">
+
+    <!-- Header -->
+    <div class="notification-header d-flex justify-content-between align-items-center">
+      <span><i class="fa fa-bell"></i> Notifications</span>
+      <button class="btn-close btn-close-white notification-panel-close" type="button"></button>
+    </div>
+
+    <!-- Body -->
+    <div class="notification-body">
+
+      <div class="inner-body">
+        <div class="section-label">New</div>
+
+        <div class="notification-card notification-green">
+          <button class="btn-close"></button>
+          <div class="notification-title">Vehicle Sold!</div>
+          <div class="notification-desc">
+            <strong> Make, Model (£12,345)</strong> - you have successfully sold this vehicle.
+          </div>
+        </div>
+
+        <div class="notification-card notification-green">
+          <button class="btn-close"></button>
+          <div class="notification-title">Counteroffer Accepted</div>
+          <div class="notification-desc">
+            <strong> Make, Model (£12,345)</strong> - your counteroffer was accepted.
+          </div>
+        </div>
+
+        <div class="notification-card notification-blue">
+          <button class="btn-close btn-close-white"></button>
+          <div class="notification-title">Offer Submitted!</div>
+          <div class="notification-desc">
+            <strong> Make, Model (£12,345)</strong> - you have submitted a counteroffer.
+          </div>
+        </div>
+
+        <div class="section-label mt-3 text-gray">Read</div>
+
+        <div class="notification-card notification-green notification-muted">
+          <button class="btn-close"></button>
+          <div class="notification-title">Vehicle Sold!</div>
+          <div class="notification-desc">
+            <strong> Make, Model (£12,345)</strong> - you have successfully sold this vehicle.
+          </div>
+        </div>
+
+        <div class="notification-card notification-blue notification-muted">
+          <button class="btn-close btn-close-white"></button>
+          <div class="notification-title">Offer Submitted!</div>
+          <div class="notification-desc">
+            <strong> Make, Model (£12,345)</strong> - you have submitted a counteroffer.
+          </div>
+        </div>
+
+        <div class="notification-card notification-red notification-muted">
+          <button class="btn-close"></button>
+          <div class="notification-title">Offer Declined.</div>
+          <div class="notification-desc">
+            <strong> Make, Model (£12,345)</strong> - you have declined this offer.
+          </div>
+        </div>
+      </div>
+      <div class="clear-all mt-3">
+        Clear All Notifications
+      </div>
+
+    </div>
+
+  </div>
 
   <!-- jQuery library js -->
+  <script>
+    document
+      .querySelectorAll('.custom-option input[type="radio"]')
+      .forEach((radio) => {
+        radio.addEventListener("click", function () {
+          if (this.dataset.checked === "true") {
+            this.checked = false;
+            this.dataset.checked = "false";
+          } else {
+            document
+              .querySelectorAll('.custom-option input[type="radio"]')
+              .forEach((r) => {
+                r.dataset.checked = "false";
+              });
+            this.dataset.checked = "true";
+          }
+        });
+      });
+  </script>
   <script src="../../assets/js/jquery-3.7.1.min.js"></script>
   <script src="../../assets/js/jquery.dataTables.min.js"></script>
   <script src="../../assets/js/data-table.js"></script>
-  <script src="../../assets/js/flatpickr.js"></script>
   <!-- Bootstrap js -->
   <script src="../../assets/js/bootstrap.bundle.min.js"></script>
   <!-- main js -->
-  <script src="../../assets/js/tables.js"></script>
   <script src="../../assets/js/app.js"></script>
-  
-
-  <script src="../../assets/js/routing.js"></script>
+  <script src="../../assets/js/tables.js"></script>
 </body>
 
 </html>
