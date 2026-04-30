@@ -28,22 +28,1058 @@
     $(".sidebar").removeClass("sidebar-open");
     $("body").removeClass("overlay-active");
   });
-  // to keep the current page active
+  // Keep the current sidebar section active, including internal/detail pages.
   $(function () {
-    const nk = window.location;
-    let o = $("ul#sidebar-menu a")
-      .filter(function () {
-        return this.href === nk;
-      })
-      .addClass("active-page")
-      .parent()
-      .addClass("active-page");
+    const sidebarLinks = $(".sidebar .sidebar-menu a[href]");
+    if (!sidebarLinks.length) return;
 
-    while (o.is("li")) {
-      o = o.parent().addClass("show").parent().addClass("open");
+    const routeGroups = {
+      marketplace: ["marketplace"],
+      "pending-purchases": ["pending-purchases"],
+      "offers-sent": ["offer-sent"],
+      "counters-received": ["counteroffer-received"],
+      "purchased-vehicles": ["purchased-vehicles"],
+      "active-listings": ["active-listing"],
+      "pending-sales": ["pending-sales"],
+      "offers-received": ["offers-received"],
+      "counters-sent": ["counteroffer-sent"],
+      "sold-vehicles": ["sold-vehicles"],
+      draft: ["draft"],
+      approvals: ["approvals"],
+      settings: ["settings"],
+      locations: ["management", "locations"],
+      "fees-invoices": ["fees-invoices"],
+      signup: ["signup"],
+      "register-vehicle": ["register-vehicle"]
+    };
+
+    const normalizePath = function (value) {
+      return decodeURIComponent(value || "")
+        .replace(/\\/g, "/")
+        .replace(/\/+/g, "/")
+        .toLowerCase();
+    };
+
+    const currentPath = normalizePath(window.location.pathname);
+
+    const getLinkPath = function (link) {
+      try {
+        return normalizePath(new URL(link.getAttribute("href"), window.location.href).pathname);
+      } catch (error) {
+        return normalizePath(link.getAttribute("href"));
+      }
+    };
+
+    const pathHasSegment = function (path, segment) {
+      return path.split("/").indexOf(segment) > -1;
+    };
+
+    const getRouteGroup = function (path) {
+      let bestMatch = "";
+
+      Object.keys(routeGroups).forEach(function (groupName) {
+        routeGroups[groupName].forEach(function (segment) {
+          if (pathHasSegment(path, segment) && segment.length > bestMatch.length) {
+            bestMatch = groupName;
+          }
+        });
+      });
+
+      return bestMatch;
+    };
+
+    const currentGroup = getRouteGroup(currentPath);
+    let activeLink = sidebarLinks.filter(function () {
+      return getLinkPath(this) === currentPath;
+    }).first();
+
+    if (!activeLink.length && currentGroup) {
+      activeLink = sidebarLinks.filter(function () {
+        const linkGroup = this.getAttribute("data-menu") || getRouteGroup(getLinkPath(this));
+        return linkGroup === currentGroup;
+      }).first();
+    }
+
+    if (!activeLink.length) return;
+
+    sidebarLinks.removeClass("active active-page").parent("li").removeClass("active-page");
+    activeLink.addClass("active active-page").parent("li").addClass("active-page");
+
+    const parentCollapse = activeLink.closest(".accordion-collapse");
+    if (parentCollapse.length) {
+      parentCollapse.addClass("show");
+
+      const collapseId = parentCollapse.attr("id");
+      if (collapseId) {
+        $('[data-bs-target="#' + collapseId + '"]')
+          .removeClass("collapsed")
+          .attr("aria-expanded", "true");
+      }
+    }
+
+    let parentItem = activeLink.parent();
+    while (parentItem.is("li")) {
+      parentItem = parentItem.parent().addClass("show").parent().addClass("open");
     }
   });
 })(jQuery);
+
+(function () {
+  "use strict";
+
+  document.addEventListener("DOMContentLoaded", function () {
+    const toolButtons = Array.from(document.querySelectorAll(".admin-tool-btn"));
+    if (!toolButtons.length) return;
+
+    const cmsUsers = [
+      { name: "Harry Cavell", id: "1075" },
+      { name: "Harry Carter", id: "0278" },
+      { name: "Harry Franklin", id: "2687" },
+      { name: "Harry Potting", id: "0619" }
+    ];
+
+    const accounts = [
+      { name: "Harry Cavell", id: "1075", role: "Lead Trader", business: "Wheeler Dealer UK" },
+      { name: "Harry Carter", id: "0278", role: "Lead Trader", business: "Pelican Cars Surrey" },
+      { name: "Harry Franklin", id: "2687", role: "Lead Trader", business: "Harrow Auto Sales" },
+      { name: "Harry Potting", id: "0619", role: "Lead Trader", business: "Elephant Motors Ltd" }
+    ];
+
+    const popupConfigs = [
+      {
+        buttonText: "Freeze CMS User",
+        id: "freezeCmsUserToolModal",
+        labelId: "freezeCmsUserToolLabel",
+        title: "Freeze CMS User",
+        titleClass: "",
+        body: [
+          "Freezing this User will pause all activity. The user can still access the CMS but cannot perform any actions until you unfreeze them.",
+          "To unfreeze the user, go to 'Edit CMS Users' and reactivate them from there."
+        ],
+        dataset: "cms-users",
+        placeholder: "Search here...",
+        columns: ["Name", "#"],
+        confirmText: "Freeze User",
+        confirmClass: "text-blue"
+      },
+      {
+        buttonText: "Delete CMS User",
+        id: "deleteCmsUserToolModal",
+        labelId: "deleteCmsUserToolLabel",
+        title: "Delete CMS User",
+        titleClass: "text-danger-main text-red",
+        body: [
+          "Deleting this user will remove them, and all of their data from the Motorspace CMS.",
+          "Any accounts managed by this user at the time of its deletion will need to be re-assigned to a new user first."
+        ],
+        dataset: "cms-users",
+        placeholder: "Search here...",
+        columns: ["Name", "#"],
+        note: "<strong>NOTE:</strong> This action cannot be undone.",
+        confirmText: "Delete User",
+        confirmClass: "text-red"
+      },
+      {
+        buttonText: "Freeze Motorspace Account",
+        id: "freezeMotorspaceAccountToolModal",
+        labelId: "freezeMotorspaceAccountToolLabel",
+        title: "Freeze Motorspace Account",
+        titleClass: "",
+        body: [
+          "Freezing this Account will pause all activity. The user can still access their account but cannot perform any actions until you unfreeze them.",
+          "To unfreeze the account, go to 'Account Options' and reactivate it from there."
+        ],
+        dataset: "accounts",
+        placeholder: "Search user...",
+        columns: ["Name", "#", "User Role", "Business Name"],
+        confirmText: "Freeze Account",
+        confirmClass: "text-blue"
+      },
+      {
+        buttonText: "Delete Motorspace Account",
+        id: "deleteMotorspaceAccountToolModal",
+        labelId: "deleteMotorspaceAccountToolLabel",
+        title: "Delete Motorspace Account",
+        titleClass: "text-danger-main text-red",
+        body: [
+          "Deleting this Account will remove the Lead Trader, Team Members, and all associated data from the Motorspace platform.",
+          "The account must be reviewed before deletion. This action cannot be undone."
+        ],
+        dataset: "accounts",
+        placeholder: "Search user...",
+        columns: ["Name", "#", "User Role", "Business Name"],
+        note: "<strong>NOTE:</strong> This action cannot be undone.",
+        confirmText: "Delete Account",
+        confirmClass: "text-red"
+      }
+    ];
+
+    const normalizeText = function (value) {
+      return (value || "").replace(/\s+/g, " ").trim();
+    };
+
+    const escapeHtml = function (value) {
+      return String(value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    };
+
+    const buildModal = function (config) {
+      const paragraphs = config.body.map(function (text) {
+        return "<p>" + escapeHtml(text) + "</p>";
+      }).join("");
+
+      const headers = config.columns.map(function (heading) {
+        return "<th>" + escapeHtml(heading) + "</th>";
+      }).join("");
+
+      const note = config.note
+        ? '<p class="freeze-note text-12 pt-20 text-dark w-50">' + config.note + "</p>"
+        : "";
+
+      return [
+        '<div class="modal fade" id="' + config.id + '" tabindex="-1" aria-labelledby="' + config.labelId + '" aria-hidden="true">',
+        '  <div class="modal-dialog modal-dialog-centered modal-lg">',
+        '    <div class="modal-content border-0 bg-transparent">',
+        '      <div class="freeze-cms-popup text-center">',
+        '        <div class="freeze-cms-cont">',
+        '          <h2 class="' + config.titleClass + '" id="' + config.labelId + '">' + escapeHtml(config.title) + "</h2>",
+        paragraphs,
+        '          <div class="freeze-search-wrap" data-admin-tool-search="' + config.dataset + '">',
+        '            <input type="text" class="form-control freeze-search-input text-12" placeholder="' + escapeHtml(config.placeholder) + '" data-admin-tool-input>',
+        '            <div class="freeze-search-results d-none" data-admin-tool-results>',
+        '              <table class="table mb-0 freeze-results-table">',
+        '                <thead><tr>' + headers + "</tr></thead>",
+        '                <tbody data-admin-tool-body></tbody>',
+        "              </table>",
+        "            </div>",
+        "          </div>",
+        note,
+        "        </div>",
+        '        <div class="freeze-popup-actions d-flex gap-10">',
+        '          <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">Cancel</button>',
+        '          <button type="button" class="btn freeze-submit-btn w-50 ' + config.confirmClass + '" disabled data-admin-tool-confirm>' + escapeHtml(config.confirmText) + "</button>",
+        "        </div>",
+        "      </div>",
+        "    </div>",
+        "  </div>",
+        "</div>"
+      ].join("");
+    };
+
+    const injectedModalIds = [];
+
+    popupConfigs.forEach(function (config) {
+      const matchingButtons = toolButtons.filter(function (button) {
+        return normalizeText(button.textContent) === config.buttonText;
+      });
+
+      if (!matchingButtons.length) return;
+
+      matchingButtons.forEach(function (button) {
+        button.setAttribute("type", "button");
+        button.setAttribute("data-bs-toggle", "modal");
+        button.setAttribute("data-bs-target", "#" + config.id);
+      });
+
+      if (!document.getElementById(config.id)) {
+        document.body.insertAdjacentHTML("beforeend", buildModal(config));
+        injectedModalIds.push(config.id);
+      }
+    });
+
+    if (!injectedModalIds.length) return;
+
+    const datasets = {
+      "cms-users": cmsUsers,
+      accounts: accounts
+    };
+
+    const renderName = function (name) {
+      const parts = name.split(" ");
+      return "<strong>" + escapeHtml(parts[0]) + "</strong> " + escapeHtml(parts.slice(1).join(" "));
+    };
+
+    injectedModalIds.forEach(function (modalId) {
+      const modal = document.getElementById(modalId);
+      if (!modal) return;
+
+      modal.querySelectorAll("[data-admin-tool-search]").forEach(function (wrap) {
+        const input = wrap.querySelector("[data-admin-tool-input]");
+        const results = wrap.querySelector("[data-admin-tool-results]");
+        const body = wrap.querySelector("[data-admin-tool-body]");
+        const confirmButton = modal.querySelector("[data-admin-tool-confirm]");
+        const datasetName = wrap.getAttribute("data-admin-tool-search");
+        const items = datasets[datasetName] || [];
+
+        const closeResults = function () {
+          results.classList.add("d-none");
+        };
+
+        const renderRows = function (rows) {
+          body.innerHTML = "";
+
+          rows.forEach(function (item) {
+            const tr = document.createElement("tr");
+            tr.innerHTML = datasetName === "accounts"
+              ? "<td>" + renderName(item.name) + "</td><td>" + escapeHtml(item.id) + "</td><td>" + escapeHtml(item.role) + "</td><td>" + escapeHtml(item.business) + "</td>"
+              : "<td>" + renderName(item.name) + "</td><td>" + escapeHtml(item.id) + "</td>";
+
+            tr.addEventListener("click", function () {
+              body.querySelectorAll("tr").forEach(function (row) {
+                row.classList.remove("active");
+              });
+              tr.classList.add("active");
+              input.value = item.name;
+              confirmButton.disabled = false;
+              closeResults();
+            });
+
+            body.appendChild(tr);
+          });
+        };
+
+        input.addEventListener("input", function () {
+          const term = input.value.trim().toLowerCase();
+
+          if (!term) {
+            confirmButton.disabled = true;
+            closeResults();
+            return;
+          }
+
+          const filtered = items.filter(function (item) {
+            return item.name.toLowerCase().includes(term) ||
+              item.id.includes(term) ||
+              (item.business && item.business.toLowerCase().includes(term));
+          });
+
+          renderRows(filtered);
+          results.classList.toggle("d-none", filtered.length === 0);
+          confirmButton.disabled = true;
+        });
+
+        wrap.addEventListener("click", function (event) {
+          event.stopPropagation();
+        });
+      });
+
+      modal.addEventListener("hidden.bs.modal", function () {
+        modal.querySelectorAll("[data-admin-tool-input]").forEach(function (input) {
+          input.value = "";
+        });
+        modal.querySelectorAll("[data-admin-tool-body]").forEach(function (body) {
+          body.innerHTML = "";
+        });
+        modal.querySelectorAll("[data-admin-tool-results]").forEach(function (results) {
+          results.classList.add("d-none");
+        });
+        modal.querySelectorAll("[data-admin-tool-confirm]").forEach(function (button) {
+          button.disabled = true;
+        });
+      });
+    });
+
+    document.addEventListener("click", function () {
+      injectedModalIds.forEach(function (modalId) {
+        const modal = document.getElementById(modalId);
+        if (!modal) return;
+
+        modal.querySelectorAll("[data-admin-tool-results]").forEach(function (results) {
+          results.classList.add("d-none");
+        });
+      });
+    });
+  });
+})();
+
+(function () {
+  "use strict";
+
+  document.addEventListener("DOMContentLoaded", function () {
+    const actionButtons = Array.from(document.querySelectorAll("button"));
+    if (!actionButtons.length) return;
+
+    const normalizeText = function (value) {
+      return (value || "").replace(/\s+/g, " ").trim();
+    };
+
+    const escapeHtml = function (value) {
+      return String(value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    };
+
+    const vehicleSummary = [
+      '<h4 class="text-dark pt-15">Mercedes-Benz EQA 250</h4>',
+      '<div class="text-12 text-secondary-light fw-semibold">140kW AMG Line Premium 66.5kWh 5dr Auto</div>',
+      '<div class="active-plate-badge m-2">AB12 CDE</div>'
+    ].join("");
+
+    const popupConfigs = [
+      {
+        buttonText: "Deny User",
+        id: "denyLeadApprovalModal",
+        title: "Deny Approval?",
+        titleClass: "text-red",
+        body: [
+          "By denying approval, you are stating that this account does not meet the requirements to trade on Motorspace. The user will have to re-register and re-submit an account for approval if they wish to try again."
+        ],
+        note: "<strong>NOTE:</strong>This action CANNOT be reversed. Do you wish to continue?",
+        confirmText: "Deny approval",
+        confirmClass: "text-red opacity-100"
+      },
+      {
+        buttonText: "Freeze User",
+        id: "quickFreezeUserModal",
+        title: "Freeze CMS User",
+        titleClass: "",
+        body: [
+          "Freezing this User will pause all activity. The user can still access the CMS but cannot perform any actions until you unfreeze them.",
+          "To unfreeze the user, go to 'Edit CMS Users' and reactivate them from there."
+        ],
+        note: "<strong>NOTE:</strong> Freezing a CMS User will not freeze the accounts they manage.",
+        confirmText: "Freeze User",
+        confirmClass: "text-blue"
+      },
+      {
+        buttonText: "Delete User",
+        id: "quickDeleteUserModal",
+        title: "Delete CMS User",
+        titleClass: "text-red",
+        body: [
+          "Deleting this user will remove them, and all of their data from the Motorspace CMS.",
+          "Any accounts managed by this user at the time of its deletion will need to be re-assigned to a new user first."
+        ],
+        note: "<strong>NOTE:</strong> This action CANNOT be reversed.",
+        confirmText: "Delete User",
+        confirmClass: "text-red"
+      },
+      {
+        buttonText: "Transfer Account",
+        id: "transferAccountModal",
+        title: "Transfer Account",
+        titleClass: "text-primary-700",
+        body: ["Transfer this Motorspace Account to a new Account Manager."],
+        extra: [
+          '<div class="managed-accounts-title d-flex align-items-center gap-10 mt-4">',
+          '  <div class="managed-icon"><img src="../../assets/images/super-admin.png" alt="managed accounts icon"></div>',
+          "  <h6 class=\"mb-0\">Selected Account for Transfer</h6>",
+          "</div>",
+          '<div class="select-manager-section mt-20 text-start">',
+          '  <label for="transferAccountManagerInput" class="select-manager-label mb-2">Select Account Manager for Transfer</label>',
+          '  <input type="text" id="transferAccountManagerInput" class="form-control select-manager-input text-12" placeholder="Start typing...">',
+          "</div>"
+        ].join(""),
+        confirmText: "Confirm Account Transfer",
+        confirmClass: "text-primary-700"
+      },
+      {
+        buttonText: "Freeze Account",
+        id: "freezeAccountModal",
+        title: "Freeze Account",
+        titleClass: "text-blue",
+        body: [
+          "Freezing this Account will pause all activity. The user can still access their account but cannot perform any actions until you unfreeze them.",
+          "To unfreeze the account, go to 'Account Options' and reactivate it from there."
+        ],
+        note: "<strong>NOTE:</strong> This will affect the selected Motorspace account.",
+        confirmText: "Freeze Account",
+        confirmClass: "text-blue"
+      },
+      {
+        buttonText: "Delete Account",
+        id: "deleteAccountModal",
+        title: "Delete Account",
+        titleClass: "text-red",
+        body: [
+          "Deleting this Account will remove the Lead Trader, Team Members, and all associated data from the Motorspace platform.",
+          "The account must be reviewed before deletion. This action cannot be undone."
+        ],
+        note: "<strong>NOTE:</strong> This action CANNOT be reversed.",
+        confirmText: "Delete Account",
+        confirmClass: "text-red"
+      },
+      {
+        buttonText: "Start Approval",
+        id: "assignAccountManagerModal",
+        title: "Assign Account Manager",
+        titleClass: "text-primary-700",
+        body: [
+          "Before approving, assign an Account Manager to this account. They will take full responsibility for this accounts trade activity, finances and performance for the foreseeable."
+        ],
+        extra: [
+          '<div class="freeze-cms-popup mt-4 text-start px-0">',
+          '  <label for="assignManagerInput" class="select-manager-label mb-2">Select New Account Manager</label>',
+          '  <input type="text" id="assignManagerInput" class="form-control select-manager-input" placeholder="Start typing...">',
+          "</div>",
+          '<div class="form-check mb-3 d-flex align-items-center gap-10">',
+          '  <input class="form-check-input" type="checkbox" id="assignToSelfCheck">',
+          '  <label class="checkbox-label text-primary text-500" for="assignToSelfCheck">Register Account to myself</label>',
+          "</div>"
+        ].join(""),
+        note: "<strong>NOTE:</strong> Once granted approval, this account will have complete access to the Motorspace App. Do you wish to continue?",
+        confirmText: "Approve Account",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "Approve",
+        id: "approveRequestModal",
+        title: "Approve Request?",
+        titleClass: "text-green",
+        body: ["Are you sure you wish to approve this request?"],
+        note: "<strong>NOTE:</strong> This action will update the request status.",
+        confirmText: "Approve",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "Decline",
+        id: "declineRequestModal",
+        title: "Decline Request?",
+        titleClass: "text-red",
+        body: ["Are you sure you wish to decline this request?"],
+        note: "<strong>NOTE:</strong> This action CANNOT be reversed.",
+        confirmText: "Decline",
+        confirmClass: "text-red"
+      },
+      {
+        buttonText: "Decline Listing",
+        id: "declineListingModal",
+        title: "Decline Listing?",
+        titleClass: "text-red",
+        body: [
+          "Do you wish to decline this vehicle listing?",
+          "<strong>This will remove it from the system.</strong>"
+        ],
+        extra: vehicleSummary,
+        note: "<strong>NOTE:</strong>This action CANNOT be reversed.",
+        confirmText: "Decline Listing",
+        confirmClass: "text-red"
+      },
+      {
+        buttonText: "Approve Listing",
+        id: "approveListingModal",
+        title: "Approve Listing?",
+        titleClass: "text-green",
+        body: [
+          "Do you wish to approve this vehicle listing?",
+          "If confirmed, this vehicle will be listed for sale on the Motorspace Marketplace."
+        ],
+        extra: vehicleSummary + '<div class="bg-neutral-200 popup-price-badge my-2"><span>Listing Price:</span><span>&pound;18,650</span></div>',
+        note: "<strong>NOTE:</strong>This action CANNOT be reversed.",
+        confirmText: "Approve Listing",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "List Vehicle for Sale",
+        id: "listVehicleModal",
+        title: "List Vehicle?",
+        titleClass: "text-green",
+        body: ["Do you wish to list this vehicle for sale?"],
+        extra: vehicleSummary + '<div class="bg-neutral-200 popup-price-badge my-2"><span>Listing Price:</span><span>&pound;15,550</span></div>',
+        note: "<strong>NOTE:</strong> The vehicles seller will be notified.",
+        confirmText: "List Vehicle",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "Edit Listing Price",
+        id: "setListingPriceModal",
+        title: "Set Listing Price",
+        titleClass: "",
+        body: ["Set a reasonable listing price for this vehicle."],
+        extra: [
+          vehicleSummary,
+          '<h5 class="text-dark fs-6 mt-3 fw-semibold">CAP Valuation</h5>',
+          '<div class="cap-box w-50 m-auto">',
+          '  <div class="w-100 p-4 cap-clean">',
+          '    <div class="fw-semibold">Clean</div>',
+          '    <div class="text-12 mb-5">(01/10/2025)</div>',
+          '    <div class="fs-5 fw-bold">&pound;15,599</div>',
+          "  </div>",
+          "</div>",
+          '<div class="popup-price-badge border my-2 py-1 text-14">',
+          '  <label for="listingPriceInput" class="mb-0 d-inline fw-semibold text-nowrap">Listing Price:</label>',
+          '  <input id="listingPriceInput" type="text" class="form-control border-0 shadow-none bg-transparent flex-grow-1">',
+          "</div>"
+        ].join(""),
+        confirmText: "Update",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "Delete Draft",
+        id: "deleteDraftModal",
+        title: "Delete Draft?",
+        titleClass: "text-red",
+        body: [
+          "Do you wish to delete this draft?",
+          "<strong>This will remove it from the system.</strong>"
+        ],
+        extra: vehicleSummary,
+        note: "<strong>NOTE:</strong>This action CANNOT be reversed.",
+        confirmText: "Delete Draft",
+        confirmClass: "text-red"
+      },
+      {
+        buttonText: "Update Price",
+        id: "updatePriceModal",
+        title: "Update Price",
+        titleClass: "",
+        body: ["Review and submit the updated listing price."],
+        extra: [
+          vehicleSummary,
+          '<div class="popup-price-badge border my-2 py-1 text-14">',
+          '  <label for="requestPriceInput" class="mb-0 d-inline fw-semibold text-nowrap">Updated Price:</label>',
+          '  <input id="requestPriceInput" type="text" class="form-control border-0 shadow-none bg-transparent flex-grow-1">',
+          "</div>"
+        ].join(""),
+        confirmText: "Submit",
+        confirmClass: "text-primary-700"
+      },
+      {
+        buttonText: "Remove Listing",
+        id: "removeListingModal",
+        title: "Remove Listing?",
+        titleClass: "text-red",
+        body: [
+          "Do you wish to remove this vehicle listing?",
+          "<strong>This will remove it from the marketplace.</strong>"
+        ],
+        extra: vehicleSummary,
+        note: "<strong>NOTE:</strong>This action CANNOT be reversed.",
+        confirmText: "Remove Listing",
+        confirmClass: "text-red"
+      },
+      {
+        buttonText: "Mark as Resolved",
+        id: "markResolvedModal",
+        title: "Everything Resolved?",
+        titleClass: "text-green",
+        body: ["Are you sure you wish to mark this report as 'Resolved'?"],
+        note: "<strong>NOTE:</strong> This will close the report.",
+        confirmText: "Mark as Resolved",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "Cancel Sale",
+        id: "cancelSaleModal",
+        title: "Cancel Sale?",
+        titleClass: "text-red",
+        body: ["Are you sure you wish to cancel this sale?"],
+        note: "<strong>NOTE:</strong> This action CANNOT be reversed.",
+        confirmText: "Cancel Sale",
+        confirmClass: "text-red"
+      },
+      {
+        buttonText: "Cancel Sales",
+        id: "cancelSaleModal",
+        title: "Cancel Sale?",
+        titleClass: "text-red",
+        body: ["Are you sure you wish to cancel this sale?"],
+        note: "<strong>NOTE:</strong> This action CANNOT be reversed.",
+        confirmText: "Cancel Sale",
+        confirmClass: "text-red"
+      },
+      {
+        buttonText: "Freeze Sale",
+        id: "freezeSaleModal",
+        title: "Freeze Sale?",
+        titleClass: "text-light-blue",
+        body: ["Freeze this sale while the issue is being reviewed."],
+        note: "<strong>NOTE:</strong> The sale will remain frozen until it is resolved.",
+        confirmText: "Freeze Sale",
+        confirmClass: "text-blue"
+      },
+      {
+        buttonText: "Retract Sale",
+        id: "retractSaleModal",
+        title: "Retract Sale?",
+        titleClass: "text-red",
+        body: ["Are you sure you wish to retract this sale?"],
+        note: "<strong>NOTE:</strong> This action CANNOT be reversed.",
+        confirmText: "Retract Sale",
+        confirmClass: "text-red"
+      },
+      {
+        buttonText: "Price Adjustment",
+        id: "priceAdjustmentModal",
+        title: "Price Adjustment",
+        titleClass: "",
+        body: ["Review and update the sale price adjustment."],
+        extra: [
+          vehicleSummary,
+          '<div class="popup-price-badge border my-2 py-1 text-14">',
+          '  <label for="priceAdjustmentInput" class="mb-0 d-inline fw-semibold text-nowrap">Adjusted Price:</label>',
+          '  <input id="priceAdjustmentInput" type="text" class="form-control border-0 shadow-none bg-transparent flex-grow-1">',
+          "</div>"
+        ].join(""),
+        confirmText: "Update",
+        confirmClass: "text-primary-700"
+      },
+      {
+        buttonText: "BUY NOW",
+        id: "buyNowModal",
+        title: "Buy Now?",
+        titleClass: "text-green fst-italic",
+        body: ["Confirm that you want to purchase this vehicle now."],
+        extra: vehicleSummary + '<div class="bg-neutral-200 popup-price-badge my-2"><span>Sale price:</span><span>&pound;15,550</span></div>',
+        confirmText: "Buy Now",
+        confirmClass: "text-green fst-italic"
+      },
+      {
+        buttonText: "Send Offer",
+        id: "leadTraderSendOfferModal",
+        title: "Send Offer",
+        titleClass: "text-blue",
+        body: ["Send an offer for this vehicle."],
+        extra: [
+          vehicleSummary,
+          '<div class="bg-neutral-200 popup-price-badge my-2"><span>Sale Price:</span><span>&pound;15,550</span></div>',
+          '<div class="popup-price-badge border my-2 py-1 text-14">',
+          '  <label for="leadTraderOfferInput" class="mb-0 d-inline fw-semibold text-nowrap">Your Offer:</label>',
+          '  <input id="leadTraderOfferInput" type="text" class="form-control border-0 shadow-none bg-transparent flex-grow-1">',
+          "</div>"
+        ].join(""),
+        confirmText: "Send offer",
+        confirmClass: "text-blue"
+      },
+      {
+        buttonText: "View/Accept Offer",
+        id: "leadTraderIncomingOfferModal",
+        title: "Incoming Offer",
+        titleClass: "",
+        body: ["Review this incoming offer and choose whether to accept, decline, or counter."],
+        extra: vehicleSummary + '<div class="bg-neutral-200 popup-price-badge my-2"><span>Incoming Offer:</span><span>&pound;15,550</span></div>',
+        confirmText: "Accept Offer",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "View/Accept Offers",
+        id: "leadTraderIncomingOffersModal",
+        title: "Incoming Offers",
+        titleClass: "",
+        body: ["Review incoming offers for this vehicle."],
+        extra: [
+          vehicleSummary,
+          '<div class="bg-neutral-200 popup-price-badge my-2"><span>Incoming Offer:</span><span>&pound;15,550</span></div>',
+          '<div class="bg-neutral-200 popup-price-badge my-2"><span>Incoming Offer:</span><span>&pound;16,250</span></div>'
+        ].join(""),
+        confirmText: "Accept Offer",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "View/Accept Counter",
+        id: "leadTraderIncomingCounterModal",
+        title: "Incoming Counteroffer",
+        titleClass: "text-blue",
+        body: ["Review this incoming counteroffer."],
+        extra: vehicleSummary + '<div class="bg-neutral-200 popup-price-badge my-2"><span>Incoming Counter:</span><span>&pound;15,950</span></div>',
+        confirmText: "Accept Counter",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "Counteroffer",
+        id: "leadTraderCounterofferModal",
+        title: "Send Counteroffer",
+        titleClass: "text-blue",
+        body: ["Send a counteroffer for this vehicle."],
+        extra: [
+          vehicleSummary,
+          '<div class="popup-price-badge border my-2 py-1 text-14">',
+          '  <label for="leadTraderCounterInput" class="mb-0 d-inline fw-semibold text-nowrap">Your Counteroffer:</label>',
+          '  <input id="leadTraderCounterInput" type="text" class="form-control border-0 shadow-none bg-transparent flex-grow-1">',
+          "</div>"
+        ].join(""),
+        confirmText: "Send Counter",
+        confirmClass: "text-blue"
+      },
+      {
+        buttonText: "Remove Listings",
+        id: "leadTraderRemoveListingModal",
+        title: "Remove Listing?",
+        titleClass: "text-orange",
+        body: ["Do you wish to remove this listing?"],
+        extra: vehicleSummary,
+        confirmText: "Remove",
+        confirmClass: "text-orange"
+      },
+      {
+        buttonText: "Edit Price",
+        id: "leadTraderReducePriceModal",
+        title: "Reduce Price",
+        titleClass: "",
+        body: ["Update the listing price for this vehicle."],
+        extra: [
+          vehicleSummary,
+          '<div class="bg-neutral-200 popup-price-badge my-2"><span>Listing Price:</span><span>&pound;15,550</span></div>',
+          '<div class="popup-price-badge border my-2 py-1 text-14">',
+          '  <label for="leadTraderPriceInput" class="mb-0 d-inline fw-semibold text-nowrap">New Price:</label>',
+          '  <input id="leadTraderPriceInput" type="text" class="form-control border-0 shadow-none bg-transparent flex-grow-1">',
+          "</div>"
+        ].join(""),
+        confirmText: "Update",
+        confirmClass: "text-primary-700"
+      },
+      {
+        buttonText: "Accept Purchase",
+        id: "leadTraderAcceptPurchaseModal",
+        title: "Accept Purchase?",
+        titleClass: "text-green",
+        body: ["Do you wish to accept this purchase request?"],
+        extra: vehicleSummary,
+        confirmText: "Accept Purchase",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "Decline Purchase",
+        id: "leadTraderDeclinePurchaseModal",
+        title: "Decline Purchase?",
+        titleClass: "text-red",
+        body: ["Do you wish to decline this purchase request?"],
+        note: "<strong>NOTE:</strong> This action CANNOT be reversed.",
+        extra: vehicleSummary,
+        confirmText: "Decline Purchase",
+        confirmClass: "text-red"
+      },
+      {
+        buttonText: "Finalise Sale",
+        id: "leadTraderFinaliseSaleModal",
+        title: "Finalise Sale?",
+        titleClass: "text-green",
+        body: ["Confirm that all sale details and documents are complete."],
+        note: "<strong>NOTE:</strong> This will complete the sale workflow.",
+        confirmText: "Finalise Sale",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "View Documents",
+        id: "leadTraderVehicleDocumentsModal",
+        title: "Sent Vehicle Documents",
+        titleClass: "",
+        body: ["Review the sent vehicle documents for this sale."],
+        extra: '<div class="active-notes-box h-80 mb-0 border-0 min-h-auto"><div class="active-notes-box-inner"><a href="#" class="text-14 text-blue fw-medium">file_name_v5_pages_nissanqashqai</a></div></div>',
+        confirmText: "Okay",
+        confirmClass: "text-primary-700"
+      },
+      {
+        buttonText: "Vehicle Option",
+        id: "leadTraderVehicleOptionsModal",
+        title: "Vehicle Options",
+        titleClass: "text-primary",
+        body: ["Choose what you want to do for this sold vehicle."],
+        extra: '<div class="d-grid gap-2"><button type="button" class="btn btn-view">Have a problem?</button><button type="button" class="btn btn-orange">Pay Fee Invoice</button></div>',
+        confirmText: "Okay",
+        confirmClass: "text-primary-700"
+      },
+      {
+        buttonText: "Pay Fee Invoice",
+        id: "leadTraderPayFeeInvoiceModal",
+        title: "Pay Fee Invoice",
+        titleClass: "text-orange",
+        body: ["Review and pay the outstanding Motorspace fee invoice."],
+        extra: '<div class="bg-neutral-200 popup-price-badge my-2"><span>Fee Invoice:</span><span>&pound;180.00</span></div>',
+        confirmText: "Pay Invoice",
+        confirmClass: "text-orange"
+      },
+      {
+        buttonText: "View Invoices",
+        id: "leadTraderViewInvoicesModal",
+        title: "Statement Options",
+        titleClass: "text-primary-700",
+        body: ["Choose how you want to view or export invoices."],
+        extra: '<div class="d-grid gap-2"><button type="button" class="btn btn-view">download as pdf</button><button type="button" class="btn btn-view">Print File</button></div>',
+        confirmText: "Okay",
+        confirmClass: "text-primary-700"
+      },
+      {
+        buttonText: "Create",
+        id: "leadTraderCreateTeamMemberModal",
+        title: "Create a Team Member",
+        titleClass: "text-primary-700",
+        body: ["Create a new team member and assign their role and locations."],
+        extra: '<div class="row g-2 text-start"><div class="col-6"><input class="form-control" placeholder="First name"></div><div class="col-6"><input class="form-control" placeholder="Last name"></div><div class="col-12"><input class="form-control" placeholder="Email address"></div></div>',
+        confirmText: "Create",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "Role Breakdowns",
+        id: "leadTraderRoleBreakdownsModal",
+        title: "Team Role Breakdowns",
+        titleClass: "text-primary-700",
+        body: ["Review the permissions available for each team role."],
+        extra: '<div class="text-start"><h6>Sales Team</h6><p class="text-green text-14">List Vehicles, Sell Vehicles, Purchase Vehicles, Send Offers</p><h6>Sales Team with Approval</h6><p class="text-orange text-14">Actions require approval before completion.</p></div>',
+        confirmText: "Okay",
+        confirmClass: "text-primary-700"
+      },
+      {
+        buttonText: "Delete Account Admin",
+        id: "leadTraderDeleteAccountAdminModal",
+        title: "Delete Account Admin?",
+        titleClass: "text-red",
+        body: ["Do you wish to delete this account admin?"],
+        note: "<strong>NOTE:</strong> This action CANNOT be reversed.",
+        confirmText: "Delete Account Admin",
+        confirmClass: "text-red"
+      },
+      {
+        buttonText: "Confirm & Submit",
+        id: "leadTraderConfirmSubmitModal",
+        title: "Confirm Price?",
+        titleClass: "",
+        body: ["Confirm the vehicle details and submit the listing."],
+        extra: vehicleSummary + '<div class="bg-neutral-200 popup-price-badge my-2"><span>Listing Price:</span><span>&pound;15,550</span></div>',
+        confirmText: "Accept & Continue",
+        confirmClass: "text-orange"
+      },
+      {
+        buttonText: "View Incoming Offer",
+        id: "incomingOffersModal",
+        title: "Incoming Offers",
+        titleClass: "",
+        body: ["Review the incoming offers on this vehicle and choose the next action."],
+        extra: [
+          vehicleSummary,
+          '<div class="bg-lightblue text-blue popup-price-badge mw-100 my-2"><span>Incoming Offer:</span><span>&pound;15,550</span></div>',
+          '<div class="bg-lightblue text-blue popup-price-badge mw-100 my-2"><span>Incoming Counteroffer:</span><span>&pound;16,250</span></div>',
+          '<div class="bg-lightblue text-blue popup-price-badge mw-100 my-2"><span>Incoming Offer:</span><span>&pound;15,950</span></div>',
+          '<div class="freeze-popup-actions mt-20 d-flex gap-10">',
+          '  <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">Go Back</button>',
+          '  <button type="button" class="btn freeze-submit-btn w-50 text-red" data-bs-toggle="modal" data-bs-target="#declineAllOffersModal">Decline All Offers</button>',
+          "</div>"
+        ].join(""),
+        confirmText: "Accept Offer",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "View Purchase Request",
+        id: "approvePurchaseModal",
+        title: "Approve Purchase?",
+        titleClass: "text-green",
+        body: ["The buyer wants to purchase this vehicle. Approve the purchase request to continue the sale."],
+        extra: vehicleSummary + '<div class="green-badge text-green popup-price-badge my-2 mt-3"><span>Purchase Offer:</span><span>&pound;15,550</span></div>',
+        confirmText: "Approve Purchase",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "Accept Offer",
+        id: "acceptOfferModal",
+        title: "Accept Offer?",
+        titleClass: "text-green",
+        body: ["Do you wish to accept this offer?"],
+        extra: vehicleSummary + '<div class="green-badge text-green popup-price-badge my-2"><span>Accept Offer:</span><span>&pound;15,550</span></div>',
+        confirmText: "Accept Offer",
+        confirmClass: "text-green"
+      },
+      {
+        buttonText: "Counter",
+        id: "submitCounterofferModal",
+        title: "Submit Counteroffer?",
+        titleClass: "",
+        body: ["Submit a counteroffer for this vehicle."],
+        extra: [
+          vehicleSummary,
+          '<div class="bg-lightblue popup-price-badge my-2 mt-3"><span>Incoming Offer:</span><span>&pound;15,550</span></div>',
+          '<div class="popup-price-badge border my-2 py-1 text-14">',
+          '  <label for="counterofferInput" class="mb-0 d-inline fw-semibold text-nowrap">Counteroffer:</label>',
+          '  <input id="counterofferInput" type="text" class="form-control border-0 shadow-none bg-transparent flex-grow-1">',
+          "</div>"
+        ].join(""),
+        confirmText: "Send Counteroffer",
+        confirmClass: "text-blue fw-bold"
+      },
+      {
+        buttonText: "Decline Offer",
+        id: "declineOfferModal",
+        title: "Decline Offer?",
+        titleClass: "text-red",
+        body: ["Do you wish to decline this offer?"],
+        extra: vehicleSummary + '<div class="red-badge text-red popup-price-badge my-2"><span>Decline Offer:</span><span>&pound;15,550</span></div>',
+        confirmText: "Decline Offer",
+        confirmClass: "text-red"
+      },
+      {
+        buttonText: "Decline All Offers",
+        id: "declineAllOffersModal",
+        title: "Decline All Offers?",
+        titleClass: "text-red",
+        body: ["Do you wish to decline all active offers for this vehicle?"],
+        extra: vehicleSummary,
+        note: "<strong>NOTE:</strong>This action CANNOT be reversed.",
+        confirmText: "Decline All",
+        confirmClass: "text-red"
+      },
+      {
+        buttonText: "Approve Purchase",
+        id: "approvePurchaseModal",
+        title: "Approve Purchase?",
+        titleClass: "text-green",
+        body: ["Do you wish to approve this purchase?"],
+        extra: vehicleSummary + '<div class="green-badge text-green popup-price-badge my-2 mt-3"><span>Purchase Offer:</span><span>&pound;15,550</span></div>',
+        confirmText: "Approve Purchase",
+        confirmClass: "text-green"
+      }
+    ];
+
+    const buildParagraphs = function (items) {
+      return items.map(function (text) {
+        return text.indexOf("<") > -1
+          ? '<p class="fw-medium text-14">' + text + "</p>"
+          : '<p class="fw-medium text-14">' + escapeHtml(text) + "</p>";
+      }).join("");
+    };
+
+    const buildModal = function (config) {
+      const note = config.note
+        ? '<p class="freeze-note text-12 pt-20 text-dark">' + config.note + "</p>"
+        : "";
+
+      return [
+        '<div class="modal fade" id="' + config.id + '" tabindex="-1" aria-labelledby="' + config.id + 'Label" aria-hidden="true">',
+        '  <div class="modal-dialog modal-dialog-centered modal-lg">',
+        '    <div class="modal-content border-0 bg-transparent">',
+        '      <div class="freeze-cms-popup text-center">',
+        '        <div class="freeze-cms-cont">',
+        '          <h2 class="' + config.titleClass + '" id="' + config.id + 'Label">' + escapeHtml(config.title) + "</h2>",
+        buildParagraphs(config.body),
+        config.extra || "",
+        note,
+        "        </div>",
+        '        <div class="freeze-popup-actions w-100 d-flex gap-10">',
+        '          <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">Cancel</button>',
+        '          <button type="button" class="btn freeze-submit-btn w-50 ' + config.confirmClass + '">' + escapeHtml(config.confirmText) + "</button>",
+        "        </div>",
+        "      </div>",
+        "    </div>",
+        "  </div>",
+        "</div>"
+      ].join("");
+    };
+
+    popupConfigs.forEach(function (config) {
+      const matchingButtons = actionButtons.filter(function (button) {
+        return normalizeText(button.textContent) === config.buttonText;
+      });
+
+      if (!matchingButtons.length) return;
+
+      matchingButtons.forEach(function (button) {
+        if (button.classList.contains("opacity-25")) return;
+        button.setAttribute("type", "button");
+        button.setAttribute("data-bs-toggle", "modal");
+        button.setAttribute("data-bs-target", "#" + config.id);
+      });
+
+      if (!document.getElementById(config.id)) {
+        document.body.insertAdjacentHTML("beforeend", buildModal(config));
+      }
+    });
+  });
+})();
 
 // upload profile picture preview js (only on pages that have these elements)
 const uploadPhotoInput = document.getElementById("uploadPhoto");
@@ -1201,5 +2237,3 @@ document.querySelectorAll('.biz-hover').forEach(function (wrapper) {
 
   popup.addEventListener('mouseenter', showPopup);
 });
-
-

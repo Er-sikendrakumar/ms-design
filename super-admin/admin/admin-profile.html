@@ -286,11 +286,11 @@
                     <img src="../../assets/images/user/new-user.svg" alt="new user icon">
                     New CMS User
                   </button>
-                  <button class="admin-tool-btn btn-blue">
+                  <button class="admin-tool-btn btn-blue" type="button" data-bs-toggle="modal" data-bs-target="#freezeCmsUserToolModal">
                     <img src="../../assets/images/user/freeze-user.svg" alt="freeze user icon">
                     Freeze CMS User
                   </button>
-                  <button class="admin-tool-btn btn-blue">
+                  <button class="admin-tool-btn btn-blue" type="button" data-bs-toggle="modal" data-bs-target="#deleteCmsUserToolModal">
                     <img src="../../assets/images/user/delete-user.svg" alt="delete user icon">
                     Delete CMS User
                   </button>
@@ -312,11 +312,11 @@
                     <img src="../../assets/images/user/new-account.svg" alt="new account icon">
                     New Motorspace Account
                   </button>
-                  <button class="admin-tool-btn btn-orange">
+                  <button class="admin-tool-btn btn-orange" type="button" data-bs-toggle="modal" data-bs-target="#freezeMotorspaceAccountToolModal">
                     <img src="../../assets/images/user/freeze-user.svg" alt="freeze account icon">
                     Freeze Motorspace Account
                   </button>
-                  <button class="admin-tool-btn btn-orange">
+                  <button class="admin-tool-btn btn-orange" type="button" data-bs-toggle="modal" data-bs-target="#deleteMotorspaceAccountToolModal">
                     <img src="../../assets/images/user/delete-user.svg" alt="delete account icon">
                     Delete Motorspace Account
                   </button>
@@ -345,6 +345,160 @@
         </div>
       </div>
 
+      <div class="modal fade" id="freezeCmsUserToolModal" tabindex="-1" aria-labelledby="freezeCmsUserToolLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content border-0 bg-transparent">
+            <div class="freeze-cms-popup text-center">
+              <div class="freeze-cms-cont">
+                <h2 id="freezeCmsUserToolLabel">Freeze CMS User</h2>
+                <p>
+                  Freezing this User will pause all activity. The user can still access the CMS but cannot perform any actions until you unfreeze them.
+                </p>
+                <p>
+                  To unfreeze the user, go to 'Edit CMS Users' and reactivate them from there.
+                </p>
+                <div class="freeze-search-wrap" data-admin-tool-search="cms-users">
+                  <input type="text" class="form-control freeze-search-input text-12" placeholder="Search here..." data-admin-tool-input>
+                  <div class="freeze-search-results d-none" data-admin-tool-results>
+                    <table class="table mb-0 freeze-results-table">
+                      <thead>
+                        <tr>
+                          <th>Name</th>
+                          <th>#</th>
+                        </tr>
+                      </thead>
+                      <tbody data-admin-tool-body></tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+              <div class="freeze-popup-actions d-flex gap-10">
+                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn freeze-submit-btn w-50 text-blue" disabled data-admin-tool-confirm>Freeze User</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade" id="deleteCmsUserToolModal" tabindex="-1" aria-labelledby="deleteCmsUserToolLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content border-0 bg-transparent">
+            <div class="freeze-cms-popup text-center">
+              <div class="freeze-cms-cont">
+                <h2 class="text-danger-main text-red" id="deleteCmsUserToolLabel">Delete CMS User</h2>
+                <p>
+                  Deleting this user will remove them, and all of their data from the Motorspace CMS.
+                </p>
+                <p>
+                  Any accounts managed by this user at the time of its deletion will need to be re-assigned to a new user first.
+                </p>
+                <div class="freeze-search-wrap" data-admin-tool-search="cms-users">
+                  <input type="text" class="form-control freeze-search-input text-12" placeholder="Search here..." data-admin-tool-input>
+                  <div class="freeze-search-results d-none" data-admin-tool-results>
+                    <table class="table mb-0 freeze-results-table">
+                      <thead>
+                        <tr>
+                          <th>Name</th>
+                          <th>#</th>
+                        </tr>
+                      </thead>
+                      <tbody data-admin-tool-body></tbody>
+                    </table>
+                  </div>
+                </div>
+                <p class="freeze-note text-12 pt-20 text-dark w-50">
+                  <strong>NOTE:</strong> This action cannot be undone.
+                </p>
+              </div>
+              <div class="freeze-popup-actions d-flex gap-10">
+                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn freeze-submit-btn w-50 text-red" disabled data-admin-tool-confirm>Delete User</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade" id="freezeMotorspaceAccountToolModal" tabindex="-1" aria-labelledby="freezeMotorspaceAccountToolLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content border-0 bg-transparent">
+            <div class="freeze-cms-popup text-center">
+              <div class="freeze-cms-cont">
+                <h2 id="freezeMotorspaceAccountToolLabel">Freeze Motorspace Account</h2>
+                <p>
+                  Freezing this Account will pause all activity. The user can still access their account but cannot perform any actions until you unfreeze them.
+                </p>
+                <p>
+                  To unfreeze the account, go to 'Account Options' and reactivate it from there.
+                </p>
+                <div class="freeze-search-wrap" data-admin-tool-search="accounts">
+                  <input type="text" class="form-control freeze-search-input text-12" placeholder="Search user..." data-admin-tool-input>
+                  <div class="freeze-search-results d-none" data-admin-tool-results>
+                    <table class="table mb-0 freeze-results-table">
+                      <thead>
+                        <tr>
+                          <th>Name</th>
+                          <th>#</th>
+                          <th>User Role</th>
+                          <th>Business Name</th>
+                        </tr>
+                      </thead>
+                      <tbody data-admin-tool-body></tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+              <div class="freeze-popup-actions d-flex gap-10">
+                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn freeze-submit-btn w-50 text-blue" disabled data-admin-tool-confirm>Freeze Account</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade" id="deleteMotorspaceAccountToolModal" tabindex="-1" aria-labelledby="deleteMotorspaceAccountToolLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content border-0 bg-transparent">
+            <div class="freeze-cms-popup text-center">
+              <div class="freeze-cms-cont">
+                <h2 class="text-danger-main text-red" id="deleteMotorspaceAccountToolLabel">Delete Motorspace Account</h2>
+                <p>
+                  Deleting this Account will remove the Lead Trader, Team Members, and all associated data from the Motorspace platform.
+                </p>
+                <p>
+                  The account must be reviewed before deletion. This action cannot be undone.
+                </p>
+                <div class="freeze-search-wrap" data-admin-tool-search="accounts">
+                  <input type="text" class="form-control freeze-search-input text-12" placeholder="Search user..." data-admin-tool-input>
+                  <div class="freeze-search-results d-none" data-admin-tool-results>
+                    <table class="table mb-0 freeze-results-table">
+                      <thead>
+                        <tr>
+                          <th>Name</th>
+                          <th>#</th>
+                          <th>User Role</th>
+                          <th>Business Name</th>
+                        </tr>
+                      </thead>
+                      <tbody data-admin-tool-body></tbody>
+                    </table>
+                  </div>
+                </div>
+                <p class="freeze-note text-12 pt-20 text-dark w-50">
+                  <strong>NOTE:</strong> This action cannot be undone.
+                </p>
+              </div>
+              <div class="freeze-popup-actions d-flex gap-10">
+                <button type="button" class="btn freeze-cancel-btn w-50" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn freeze-submit-btn w-50 text-red" disabled data-admin-tool-confirm>Delete Account</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
   
    <!-- jQuery library js -->
   <script src="../../assets/js/jquery-3.7.1.min.js"></script>
@@ -356,6 +510,107 @@
   <!-- main js -->
   <script src="../../assets/js/tables.js"></script>
   <script src="../../assets/js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const datasets = {
+        "cms-users": [
+          { name: "Harry Cavell", id: "1075" },
+          { name: "Harry Carter", id: "0278" },
+          { name: "Harry Franklin", id: "2687" },
+          { name: "Harry Potting", id: "0619" }
+        ],
+        accounts: [
+          { name: "Harry Cavell", id: "1075", role: "Lead Trader", business: "Wheeler Dealer UK" },
+          { name: "Harry Carter", id: "0278", role: "Lead Trader", business: "Pelican Cars Surrey" },
+          { name: "Harry Franklin", id: "2687", role: "Lead Trader", business: "Harrow Auto Sales" },
+          { name: "Harry Potting", id: "0619", role: "Lead Trader", business: "Elephant Motors Ltd" }
+        ]
+      };
+
+      document.querySelectorAll("[data-admin-tool-search]").forEach(function (wrap) {
+        const input = wrap.querySelector("[data-admin-tool-input]");
+        const results = wrap.querySelector("[data-admin-tool-results]");
+        const body = wrap.querySelector("[data-admin-tool-body]");
+        const modal = wrap.closest(".modal");
+        const confirmButton = modal ? modal.querySelector("[data-admin-tool-confirm]") : null;
+        const datasetName = wrap.getAttribute("data-admin-tool-search");
+        const items = datasets[datasetName] || [];
+
+        function closeResults() {
+          results.classList.add("d-none");
+        }
+
+        function setSelected(item) {
+          input.value = item.name;
+          if (confirmButton) confirmButton.disabled = false;
+          closeResults();
+        }
+
+        function renderRows(rows) {
+          body.innerHTML = "";
+
+          rows.forEach(function (item) {
+            const tr = document.createElement("tr");
+            const nameParts = item.name.split(" ");
+            const displayName = "<strong>" + nameParts[0] + "</strong> " + nameParts.slice(1).join(" ");
+
+            tr.innerHTML = datasetName === "accounts"
+              ? "<td>" + displayName + "</td><td>" + item.id + "</td><td>" + item.role + "</td><td>" + item.business + "</td>"
+              : "<td>" + displayName + "</td><td>" + item.id + "</td>";
+
+            tr.addEventListener("click", function () {
+              body.querySelectorAll("tr").forEach(function (row) {
+                row.classList.remove("active");
+              });
+              tr.classList.add("active");
+              setSelected(item);
+            });
+
+            body.appendChild(tr);
+          });
+        }
+
+        input.addEventListener("input", function () {
+          const term = input.value.trim().toLowerCase();
+
+          if (!term) {
+            if (confirmButton) confirmButton.disabled = true;
+            closeResults();
+            return;
+          }
+
+          const filtered = items.filter(function (item) {
+            return item.name.toLowerCase().includes(term) ||
+              item.id.includes(term) ||
+              (item.business && item.business.toLowerCase().includes(term));
+          });
+
+          renderRows(filtered);
+          results.classList.toggle("d-none", filtered.length === 0);
+          if (confirmButton) confirmButton.disabled = true;
+        });
+
+        wrap.addEventListener("click", function (event) {
+          event.stopPropagation();
+        });
+
+        if (modal) {
+          modal.addEventListener("hidden.bs.modal", function () {
+            input.value = "";
+            body.innerHTML = "";
+            closeResults();
+            if (confirmButton) confirmButton.disabled = true;
+          });
+        }
+      });
+
+      document.addEventListener("click", function () {
+        document.querySelectorAll("[data-admin-tool-results]").forEach(function (results) {
+          results.classList.add("d-none");
+        });
+      });
+    });
+  </script>
   <script src="../../assets/js/routing.js"></script>
 </body>
 
